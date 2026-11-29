@@ -11,6 +11,7 @@
     ],
     "cooking_time_min": 25,
     "servings": 4,
+    "ingredients": {
         "Fish": [
             {
                 "item": "cod fillets (6 Oz each, about 1 inch thick)",
