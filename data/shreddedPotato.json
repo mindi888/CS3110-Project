@@ -63,8 +63,8 @@
         "Optional": [
             {
                 "item": "red pepper flakes",
-                "amount": 1,
-                "unit": "Pinch"
+                "amount": 0.0625,
+                "unit": "TSP"
             },
             {
                 "item": "chili oil",

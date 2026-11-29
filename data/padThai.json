@@ -55,9 +55,9 @@
                 "unit": ""
             },
             {
-                "item": "garlic, finely chopped",
+                "item": "garlic cloves, finely chopped",
                 "amount": 2,
-                "unit": "Cloves"
+                "unit": ""
             },
             {
                 "item": "chicken breast or thigh, thinly sliced",
@@ -98,8 +98,8 @@
             },
             {
                 "item": "ground chili or cayenne pepper",
-                "amount": 1,
-                "unit": "Pinch"
+                "amount": 0.0625,
+                "unit": "TSP"
             },
             {
                 "item": "extra bean sprouts",

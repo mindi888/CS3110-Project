@@ -63,9 +63,9 @@
                 "unit": "Cup"
             },
             {
-                "item": "whole garlic",
+                "item": "whole garlic cloves",
                 "amount": 3,
-                "unit": "Cloves"
+                "unit": ""
             },
             {
                 "item": "green onions, coarsely chopped",
@@ -98,8 +98,8 @@
         "Optional": [
             {
                 "item": "shichimi togarashi",
-                "amount": 1,
-                "unit": "Pinch"
+                "amount": 0.0625,
+                "unit": "TSP"
             }
         ]
     },

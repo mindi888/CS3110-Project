@@ -12,14 +12,14 @@
     "ingredients": {
         "Broth": [
             {
-                "item": "Little Sheep hot pot soup base (hot)",
+                "item": "Little Sheep hot pot soup base packet (hot)",
                 "amount": 1,
-                "unit": "Packet"
+                "unit": ""
             },
             {
-                "item": "Haidilao hot pot seasoning",
+                "item": "Haidilao hot pot seasoning packet",
                 "amount": 1,
-                "unit": "Packet"
+                "unit": ""
             },
             {
                 "item": "chicken broth",
@@ -42,14 +42,14 @@
                 "unit": ""
             },
             {
-                "item": "garlic",
+                "item": "garlic cloves",
                 "amount": 6,
-                "unit": "Cloves"
+                "unit": ""
             },
             {
-                "item": "ginger (1 inch)",
+                "item": "ginger (1 inch pieces)",
                 "amount": 2,
-                "unit": "Pieces"
+                "unit": ""
             }
         ],
         "Proteins": [
@@ -71,7 +71,7 @@
             {
                 "item": "frozen dumplings or wontons",
                 "amount": 1,
-                "unit": "Bag"
+                "unit": "lbs"
             },
             {
                 "item": "assorted fish balls",
@@ -81,9 +81,9 @@
         ],
         "Carbs and Vegetables": [
             {
-                "item": "noodles, udon, or cooked rice",
+                "item": "cooked noodles, udon, or rice",
                 "amount": 6,
-                "unit": "Servings"
+                "unit": "Cup"
             },
             {
                 "item": "kabocha squash",
@@ -97,8 +97,8 @@
             },
             {
                 "item": "enoki mushrooms",
-                "amount": 1,
-                "unit": "Pack"
+                "amount": 7,
+                "unit": "Oz"
             },
             {
                 "item": "bok choy",
@@ -107,8 +107,8 @@
             },
             {
                 "item": "fried tofu puffs",
-                "amount": 1,
-                "unit": "Pack"
+                "amount": 4,
+                "unit": "Oz"
             }
         ],
         "Dipping Sauce (per person)": [
@@ -133,9 +133,9 @@
                 "unit": "TSP"
             },
             {
-                "item": "garlic, minced",
+                "item": "garlic cloves, minced",
                 "amount": 1,
-                "unit": "Cloves"
+                "unit": ""
             },
             {
                 "item": "green onions, chopped",
