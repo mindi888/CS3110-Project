@@ -1,0 +1,71 @@
+{
+    "name": "Lemon Butter Baked Cod",
+    "flavor": "savory",
+    "allergens": [
+        "fish",
+        "dairy"
+    ],
+    "restrictions": [
+        "halal",
+        "kosher"
+    ],
+    "cooking_time_min": 25,
+    "servings": 4,
+        "Fish": [
+            {
+                "item": "cod fillets (6 Oz each, about 1 inch thick)",
+                "amount": 4,
+                "unit": ""
+            },
+            {
+                "item": "nonstick spray",
+                "amount": 1,
+                "unit": "Spray"
+            },
+            {
+                "item": "paprika",
+                "amount": 0.5,
+                "unit": "TSP"
+            }
+        ],
+        "Sauce": [
+            {
+                "item": "unsalted butter, melted",
+                "amount": 2,
+                "unit": "TBSP"
+            },
+            {
+                "item": "lemon juice",
+                "amount": 1,
+                "unit": "TBSP"
+            },
+            {
+                "item": "minced garlic",
+                "amount": 1,
+                "unit": "TBSP"
+            },
+            {
+                "item": "sea salt",
+                "amount": 0.5,
+                "unit": "TSP"
+            },
+            {
+                "item": "red pepper flakes",
+                "amount": 0.5,
+                "unit": "TSP"
+            },
+            {
+                "item": "capers, drained",
+                "amount": 2,
+                "unit": "TBSP"
+            }
+        ]
+    },
+    "directions": [
+        "Preheat oven to 425° F and lightly grease a baking dish with nonstick spray",
+        "In a small bowl, whisk together the butter, lemon juice, garlic, salt, and red pepper flakes. Stir in the capers",
+        "Place the cod in the baking dish, pour the sauce over, brush to coat, and sprinkle with paprika",
+        "Bake uncovered for about 15 minutes (25 minutes if frozen) until the fish is opaque, flakes easily, and reaches 145° F inside",
+        "Serve immediately"
+    ]
+}

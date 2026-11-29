@@ -1,0 +1,90 @@
+{
+    "name": "Tomato and Eggs",
+    "flavor": "savory",
+    "allergens": [
+        "eggs"
+    ],
+    "restrictions": [
+        "halal",
+        "kosher",
+        "vegetarian"
+    ],
+    "cooking_time_min": 15,
+    "servings": 4,
+    "ingredients": {
+        "Eggs": [
+            {
+                "item": "eggs",
+                "amount": 4,
+                "unit": ""
+            },
+            {
+                "item": "salt",
+                "amount": 0.5,
+                "unit": "TSP"
+            },
+            {
+                "item": "oil",
+                "amount": 2,
+                "unit": "TBSP"
+            }
+        ],
+        "Stir-fry": [
+            {
+                "item": "tomatoes",
+                "amount": 1.5,
+                "unit": "lbs"
+            },
+            {
+                "item": "ginger",
+                "amount": 5,
+                "unit": "Slices"
+            },
+            {
+                "item": "water",
+                "amount": 3,
+                "unit": "TBSP"
+            },
+            {
+                "item": "salt",
+                "amount": 0.5,
+                "unit": "TSP"
+            },
+            {
+                "item": "brown sugar",
+                "amount": 2,
+                "unit": "TBSP"
+            },
+            {
+                "item": "ketchup",
+                "amount": 2,
+                "unit": "TBSP"
+            }
+        ],
+        "Slurry": [
+            {
+                "item": "corn starch",
+                "amount": 1,
+                "unit": "TBSP"
+            },
+            {
+                "item": "water",
+                "amount": 4,
+                "unit": "TBSP"
+            }
+        ]
+    },
+    "directions": [
+        "(Optional) Score an X on each tomato, soak in boiling water for about 2 minutes, then peel off the skins",
+        "Halve each tomato, remove the stem core, and cut each half into 4 wedges",
+        "Thinly slice the ginger, then julienne it",
+        "Season the eggs with salt and beat well",
+        "Mix the corn starch and water together to make a slurry",
+        "Heat a pan on high, add oil, and scramble the eggs until about 80% cooked (around 35 seconds). Take them out and set aside",
+        "Add a little more oil and the ginger, then the tomatoes. Stir fry for 30 seconds",
+        "Add water, salt, and brown sugar and cook for about 2.5 minutes",
+        "Stir the slurry again and add it a little at a time until the sauce is as thick as you like",
+        "Return the eggs to the pan and cook for 50 seconds",
+        "Turn off the heat, stir in the ketchup, adjust seasoning to taste, and serve hot"
+    ]
+}

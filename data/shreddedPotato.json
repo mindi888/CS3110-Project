@@ -1,0 +1,86 @@
+{
+    "name": "Stir-Fried Shredded Potatoes",
+    "flavor": "savory",
+    "allergens": [],
+    "restrictions": [
+        "halal",
+        "kosher",
+        "vegan",
+        "vegetarian"
+    ],
+    "cooking_time_min": 20,
+    "servings": 4,
+    "ingredients": {
+        "Vegetables": [
+            {
+                "item": "russet potatoes",
+                "amount": 12.5,
+                "unit": "Oz"
+            },
+            {
+                "item": "carrot",
+                "amount": 1,
+                "unit": ""
+            },
+            {
+                "item": "thinly sliced green bell pepper",
+                "amount": 0.5,
+                "unit": "Cup"
+            }
+        ],
+        "Seasoning": [
+            {
+                "item": "canola or vegetable oil",
+                "amount": 2.5,
+                "unit": "TBSP"
+            },
+            {
+                "item": "minced garlic",
+                "amount": 2,
+                "unit": "TBSP"
+            },
+            {
+                "item": "minced ginger",
+                "amount": 1,
+                "unit": "TBSP"
+            },
+            {
+                "item": "Sichuan peppercorns",
+                "amount": 1.5,
+                "unit": "TSP"
+            },
+            {
+                "item": "white pepper",
+                "amount": 0.25,
+                "unit": "TSP"
+            },
+            {
+                "item": "kosher salt",
+                "amount": 1.5,
+                "unit": "TSP"
+            }
+        ],
+        "Optional": [
+            {
+                "item": "red pepper flakes",
+                "amount": 1,
+                "unit": "Pinch"
+            },
+            {
+                "item": "chili oil",
+                "amount": 1,
+                "unit": "TSP"
+            }
+        ]
+    },
+    "directions": [
+        "Fill a bowl with cold water for soaking the potatoes",
+        "Halve the potato, slice into planks under 1/8 inch thick, stack the planks, and cut into thin slivers. Put the slivers into the water",
+        "Peel the carrot, cut into 3 inch sections, and slice into matchsticks",
+        "Drain the potatoes",
+        "Heat oil in a wok over medium-high heat. Add garlic, ginger, Sichuan peppercorns, and (optional) red pepper flakes and cook for 30 seconds until fragrant",
+        "Add the potatoes and cook for about 2 minutes, stirring occasionally",
+        "Add the carrot, bell pepper, white pepper, and salt and cook 2 to 3 more minutes until the potatoes are slightly soft outside but still crisp inside",
+        "Transfer to a plate and drizzle with (optional) chili oil"
+    ]
+}

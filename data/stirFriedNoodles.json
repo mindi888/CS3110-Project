@@ -1,0 +1,96 @@
+{
+    "name": "Shanghai Stir-Fried Noodles",
+    "flavor": "savory",
+    "allergens": [
+        "gluten"
+    ],
+    "restrictions": [],
+    "cooking_time_min": 20,
+    "servings": 4,
+    "ingredients": {
+        "Pork Marinade": [
+            {
+                "item": "ground pork",
+                "amount": 1,
+                "unit": "lbs"
+            },
+            {
+                "item": "dark soy sauce",
+                "amount": 1,
+                "unit": "TSP"
+            },
+            {
+                "item": "light soy sauce",
+                "amount": 1,
+                "unit": "TSP"
+            },
+            {
+                "item": "Shaoxing wine",
+                "amount": 1,
+                "unit": "TSP"
+            },
+            {
+                "item": "sugar",
+                "amount": 0.5,
+                "unit": "TSP"
+            },
+            {
+                "item": "corn starch",
+                "amount": 1,
+                "unit": "TSP"
+            }
+        ],
+        "Noodles": [
+            {
+                "item": "neutral oil",
+                "amount": 2,
+                "unit": "TBSP"
+            },
+            {
+                "item": "shiitake mushrooms",
+                "amount": 6,
+                "unit": ""
+            },
+            {
+                "item": "thick wheat noodles (or udon)",
+                "amount": 14,
+                "unit": "Oz"
+            },
+            {
+                "item": "dark soy sauce",
+                "amount": 2,
+                "unit": "TBSP"
+            },
+            {
+                "item": "light soy sauce",
+                "amount": 2,
+                "unit": "TBSP"
+            },
+            {
+                "item": "sugar",
+                "amount": 1,
+                "unit": "TSP"
+            },
+            {
+                "item": "white pepper",
+                "amount": 0.5,
+                "unit": "TSP"
+            },
+            {
+                "item": "bok choy",
+                "amount": 1,
+                "unit": "Bunch"
+            }
+        ]
+    },
+    "directions": [
+        "Marinate the ground pork with the dark and light soy sauce, Shaoxing wine, sugar, and corn starch. Let sit while you prep",
+        "Trim the stems off the mushrooms and slice the caps. Wash and prep the bok choy",
+        "Boil the noodles until al dente, rinse with cold water, and set aside in a sieve",
+        "Heat 1 TBSP oil and brown the pork. Take it out and set aside",
+        "Heat the remaining 1 TBSP oil and sauté the mushrooms for 2 to 3 minutes",
+        "Add the noodles, then season with both soy sauces, sugar, and white pepper. Stir to coat",
+        "Add the bok choy and stir until the leaves soften",
+        "Add the pork back into the pan and toss everything together"
+    ]
+}
