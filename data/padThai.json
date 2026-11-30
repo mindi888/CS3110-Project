@@ -1,13 +1,7 @@
 {
     "name": "Chicken Pad Thai",
     "flavor": "savory",
-    "allergens": [
-        "gluten",
-        "eggs",
-        "fish",
-        "shellfish",
-        "nuts"
-    ],
+    "allergens" : ["gluten", "eggs", "fish", "shellfish", "nuts", "soy"],
     "restrictions": [
         "halal"
     ],

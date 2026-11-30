@@ -1,7 +1,7 @@
 {"name": "Chocolate Chip Cookies",
     "flavor": "sweet",
     "allergens" : ["gluten", "dairy", "eggs"],
-    "restrictions": ["vegetarian"],
+    "restrictions": ["vegetarian", "kosher"],
     "occasions": ["dessert", "party"],
     "cooking_time_min": 82,
     "servings": 32, 

@@ -1,6 +1,6 @@
 {"name" : "Vegan Mac and Cheese",
     "flavor": "savory",
-    "allergens" : ["gluten", "nuts"],
+    "allergens" : ["gluten", "nuts", "soy"],
     "restrictions": ["kosher", "vegan", "vegetarian", "halal"],
     "occasions": ["dinner","party"],
     "cooking_time_min": 45,

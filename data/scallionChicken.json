@@ -1,7 +1,7 @@
 
     {"name": "Scallion Chicken",
     "flavor": "savory",
-    "allergens" : ["gluten", "shellfish", "gluten"],
+    "allergens" : ["gluten", "shellfish", "soy"],
     "restrictions": ["halal"],
     "occasions": ["dinner"],
     "cooking_time_min": 35,

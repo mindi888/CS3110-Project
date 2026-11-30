@@ -1,6 +1,6 @@
 {"name": "Feta Tomato Pasta",
     "flavor": "savory",
-    "allergens" : ["dairy"],
+    "allergens" : ["dairy", "gluten"],
     "restrictions": ["vegetarian", "halal", "kosher"],
     "occasions": ["lunch", "dinner", "party"],
     "cooking_time_min": 35,

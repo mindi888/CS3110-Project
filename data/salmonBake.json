@@ -1,7 +1,7 @@
 
     {"name" : "Salmon Bake",
     "flavor": "savory",
-    "allergens" : ["fish", "dairy", "shellfish", "sesame", "gluten"],
+    "allergens" : ["fish", "dairy", "shellfish", "sesame", "gluten", "eggs"],
     "restrictions": ["halal"],
     "occasions": ["lunch", "dinner", "party"],
     "cooking_time_min": 35,

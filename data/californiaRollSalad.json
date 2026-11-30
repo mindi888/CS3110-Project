@@ -1,11 +1,7 @@
 {
     "name": "California Roll Salad",
     "flavor": "savory",
-    "allergens": [
-        "fish",
-        "sesame",
-        "gluten"
-    ],
+    "allergens" : ["fish", "sesame", "gluten", "soy"],
     "restrictions": [
         "halal",
         "kosher"
