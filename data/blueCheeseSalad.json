@@ -2,6 +2,7 @@
     "flavor": "savory",
     "allergens" : ["dairy"],
     "restrictions": ["vegetarian", "halal", "kosher"],
+    "occasions": ["lunch", "side dish"],
     "cooking_time_min": 15,
     "servings": 4, 
     "ingredients": {

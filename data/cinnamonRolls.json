@@ -2,6 +2,7 @@
     "flavor": "sweet",
     "allergens" : ["dairy", "eggs"],
     "restrictions": ["vegetarian"],
+    "occasions": ["dessert", "breakfast", "party"],
     "cooking_time_min": 125,
     "servings": 10, 
     "ingredients": {

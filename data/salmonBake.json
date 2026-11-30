@@ -3,6 +3,7 @@
     "flavor": "savory",
     "allergens" : ["fish", "dairy", "shellfish", "sesame", "gluten"],
     "restrictions": ["halal"],
+    "occasions": ["lunch", "dinner"],
     "cooking_time_min": 35,
     "servings": 6, 
     "ingredients": {

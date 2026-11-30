@@ -2,6 +2,7 @@
     "flavor": "savory",
     "allergens" : ["gluten"],
     "restrictions": ["vegetarian", "vegan", "halal", "kosher"],
+    "occasions": ["side dish"],
     "cooking_time_min": 435,
     "servings": 1, 
     "ingredients": {
