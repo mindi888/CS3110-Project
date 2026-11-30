@@ -1,0 +1,131 @@
+{
+    "name": "California Roll Salad",
+    "flavor": "savory",
+    "allergens": [
+        "fish",
+        "sesame",
+        "gluten"
+    ],
+    "restrictions": [
+        "halal",
+        "kosher"
+    ],
+    "occasions": ["dinner", "lunch"],
+    "cooking_time_min": 45,
+    "servings": 4,
+    "ingredients": {
+        "Rice": [
+            {
+                "item": "long grain rice",
+                "amount": 1.5,
+                "unit": "Cup"
+            },
+            {
+                "item": "rice vinegar",
+                "amount": 0.25,
+                "unit": "Cup"
+            },
+            {
+                "item": "sugar",
+                "amount": 0.25,
+                "unit": "Cup"
+            },
+            {
+                "item": "salt",
+                "amount": 1.5,
+                "unit": "TSP"
+            }
+        ],
+        "Salad": [
+            {
+                "item": "sesame seeds",
+                "amount": 1,
+                "unit": "TBSP"
+            },
+            {
+                "item": "unseasoned rice vinegar",
+                "amount": 3,
+                "unit": "TBSP"
+            },
+            {
+                "item": "oil",
+                "amount": 3,
+                "unit": "TBSP"
+            },
+            {
+                "item": "pickled ginger, finely chopped",
+                "amount": 2,
+                "unit": "TBSP"
+            },
+            {
+                "item": "scallions",
+                "amount": 4,
+                "unit": ""
+            },
+            {
+                "item": "carrot, finely shredded",
+                "amount": 0.5,
+                "unit": "Cup"
+            },
+            {
+                "item": "cucumber",
+                "amount": 1,
+                "unit": ""
+            },
+            {
+                "item": "nori sheets",
+                "amount": 2,
+                "unit": ""
+            },
+            {
+                "item": "avocado",
+                "amount": 1,
+                "unit": ""
+            },
+            {
+                "item": "mock crab (surimi)",
+                "amount": 4,
+                "unit": "Oz"
+            }
+        ],
+        "Dressing": [
+            {
+                "item": "wasabi powder",
+                "amount": 2,
+                "unit": "TSP"
+            },
+            {
+                "item": "hot water",
+                "amount": 1,
+                "unit": "TBSP"
+            },
+            {
+                "item": "cold water",
+                "amount": 2,
+                "unit": "TBSP"
+            },
+            {
+                "item": "soy sauce",
+                "amount": 2,
+                "unit": "TBSP"
+            },
+            {
+                "item": "ginger juice (from freshly grated ginger)",
+                "amount": 2,
+                "unit": "TSP"
+            }
+        ]
+    },
+    "directions": [
+        "Boil the rice in salted water for 10 minutes, then drain and rinse",
+        "Steam the rice in a covered sieve over simmering water for 10 to 15 minutes until fluffy and dry",
+        "While the rice steams, heat the 1/4 cup rice vinegar with the sugar and salt until dissolved",
+        "Toast the sesame seeds in a dry pan until golden and fragrant",
+        "Mix the vinegar mixture into the hot rice and let cool",
+        "Stir in the sesame seeds, remaining 3 TBSP vinegar, oil, pickled ginger, scallions, carrot, and cucumber",
+        "Toast each nori sheet over a burner for 30 to 60 seconds until bright green, then cut into thin 2 inch strips",
+        "Peel, pit, and thinly slice the avocado. Add the avocado, mock crab, and 2/3 of the nori strips to the salad and toss",
+        "For the dressing, stir the wasabi powder into the hot water, then add the cold water, soy sauce, and ginger juice",
+        "Top the salad with the remaining nori strips and drizzle with the dressing"
+    ]
+}

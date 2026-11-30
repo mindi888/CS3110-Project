@@ -2,6 +2,7 @@
     "flavor": "savory",
     "allergens" : ["eggs", "soy"],
     "restrictions": ["halal", "kosher", "vegetarian"],
+    "occasions": ["dinner", "lunch"],
     "cooking_time_min": 15,
     "servings": 2, 
     "ingredients": {

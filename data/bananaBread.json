@@ -2,7 +2,7 @@
     "flavor": "sweet",
     "allergens" : ["gluten", "dairy", "eggs"],
     "restrictions": ["vegetarian", "halal", "kosher"],
-    "occasions": ["dessert", "party"],
+    "occasions": ["breakfast", "dessert"],
     "cooking_time_min": 100,
     "servings": 1, 
     "ingredients": {

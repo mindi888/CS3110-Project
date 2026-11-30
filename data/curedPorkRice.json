@@ -2,6 +2,7 @@
     "flavor": "savory",
     "allergens" : ["meat", "soy"],
     "restrictions": [],
+    "occasions": ["dinner", "party"],
     "cooking_time_min": 90,
     "servings": 6, 
     "ingredients": {
