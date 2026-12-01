@@ -12,6 +12,7 @@
     ],
     "cooking_time_min": 45,
     "servings": 4,
+    "occasions": ["lunch", "side dish", "party"],
     "ingredients": {
         "Rice": [
             {

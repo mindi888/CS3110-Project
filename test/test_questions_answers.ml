@@ -4,8 +4,8 @@ open Recipebook
 (** [ans ()] is [Questions.to_answers] with default labels, so each test only
     has to name the label it is checking. *)
 let ans ?(flavor = "Sweet") ?(allergens = []) ?(restrict = [])
-    ?(time = "Under 1 hour") ?(serving = "4") () =
-  Questions.to_answers ~flavor ~allergens ~restrict ~time ~serving
+    ?(time = "Under 1 hour") ?(serving = "4") ?(occasion = []) () =
+  Questions.to_answers ~flavor ~allergens ~restrict ~time ~serving ~occasion
 
 let string_list = List.fold_left (fun acc s -> acc ^ "\"" ^ s ^ "\"; ") ""
 let print_list l = "[ " ^ string_list l ^ "]"
@@ -14,8 +14,8 @@ let print_list l = "[ " ^ string_list l ^ "]"
 
 let question_tests =
   [
-    ( "there are 5 questions" >:: fun _ ->
-      assert_equal ~printer:string_of_int 5 (List.length Questions.questions) );
+    ( "there are 6 questions" >:: fun _ ->
+      assert_equal ~printer:string_of_int 6 (List.length Questions.questions) );
     ( "flavor choices come from Answers.flavor_options" >:: fun _ ->
       assert_equal ~printer:print_list
         [ "Sweet"; "Savory"; "No preference" ]
@@ -23,8 +23,8 @@ let question_tests =
     ( "allergen choices include None of these" >:: fun _ ->
       assert_equal ~printer:print_list
         [
-          "Gluten"; "Dairy"; "Eggs"; "Shellfish"; "Fish"; "Sesame"; "Nuts";
-          "None of these";
+          "Gluten"; "Dairy"; "Meat"; "Poultry"; "Eggs"; "Shellfish"; "Fish";
+          "Sesame"; "Nuts"; "Soy"; "None of these";
         ]
         (Questions.get_choices Questions.allergens_q) );
     ( "restriction choices include None of these" >:: fun _ ->
@@ -131,21 +131,22 @@ let answers_tests =
     ( "make stores what it is given" >:: fun _ ->
       let a =
         Answers.make ~flavor:Answers.Sweet ~allergens:[ "nuts" ]
-          ~restrict:[ "vegan" ] ~time:30 ~serving:2
+          ~restrict:[ "vegan" ] ~time:30 ~serving:2 ~occasion:[ "party" ]
       in
       assert_equal Answers.Sweet (Answers.get_flavor a);
       assert_equal [ "nuts" ] (Answers.get_allergens a);
       assert_equal [ "vegan" ] (Answers.get_restrict a);
       assert_equal 30 (Answers.get_time a);
-      assert_equal 2 (Answers.get_serving a) );
+      assert_equal 2 (Answers.get_serving a);
+      assert_equal [ "party" ] (Answers.get_occasion a) );
     ( "make rejects time 0" >:: fun _ ->
       assert_raises (Invalid_argument "Time must be positive") (fun () ->
           Answers.make ~flavor:Answers.Sweet ~allergens:[] ~restrict:[] ~time:0
-            ~serving:1) );
+            ~serving:1 ~occasion:[]) );
     ( "make rejects serving 0" >:: fun _ ->
       assert_raises (Invalid_argument "Serving must be positive") (fun () ->
           Answers.make ~flavor:Answers.Sweet ~allergens:[] ~restrict:[] ~time:30
-            ~serving:0) );
+            ~serving:0 ~occasion:[]) );
     ( "all time and serving options are positive" >:: fun _ ->
       List.iter
         (fun (label, n) -> assert_bool label (n > 0))
@@ -157,7 +158,13 @@ let answers_tests =
           List.iter
             (fun t -> assert_equal ~msg:label (String.lowercase_ascii t) t)
             tags)
-        (Answers.allergens_options @ Answers.restrict_options) );
+        (Answers.allergens_options @ Answers.restrict_options
+       @ Answers.occasion_options) );
+    ( "occasion labels map to tags" >:: fun _ ->
+      assert_equal ~printer:print_list [ "dessert"; "party" ]
+        (Answers.get_occasion (ans ~occasion:[ "Dessert"; "Party" ] ()));
+      assert_equal ~printer:print_list []
+        (Answers.get_occasion (ans ~occasion:[ "Doesn't matter" ] ())) );
   ]
 
 (* ---------- selections_to_answers: (question, labels) pairs -> answers ---- *)
@@ -165,13 +172,14 @@ let answers_tests =
 (** [sel ()] is a full selection with one entry per question, using the same
     defaults as [ans], so each test only names the selection it is checking. *)
 let sel ?(flavor = [ "Sweet" ]) ?(allergens = []) ?(restrict = [])
-    ?(time = [ "Under 1 hour" ]) ?(serving = [ "4" ]) () =
+    ?(time = [ "Under 1 hour" ]) ?(serving = [ "4" ]) ?(occasion = []) () =
   [
     (Questions.flavor_q, flavor);
     (Questions.allergens_q, allergens);
     (Questions.restrict_q, restrict);
     (Questions.time_q, time);
     (Questions.serving_q, serving);
+    (Questions.occasion_q, occasion);
   ]
 
 let selections_tests =

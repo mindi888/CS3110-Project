@@ -11,6 +11,7 @@
     ],
     "cooking_time_min": 25,
     "servings": 4,
+    "occasions": ["lunch", "dinner", "party"],
     "ingredients": {
         "Fish": [
             {

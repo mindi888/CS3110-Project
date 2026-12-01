@@ -8,6 +8,7 @@
     "restrictions": [],
     "cooking_time_min": 750,
     "servings": 4,
+    "occasions": ["lunch", "dinner"],
     "ingredients": {
         "Ramen": [
             {

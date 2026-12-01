@@ -13,6 +13,7 @@
     ],
     "cooking_time_min": 25,
     "servings": 48,
+    "occasions": ["dessert", "snack", "party"],
     "ingredients": {
         "Dry": [
             {

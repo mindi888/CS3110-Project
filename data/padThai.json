@@ -13,6 +13,7 @@
     ],
     "cooking_time_min": 30,
     "servings": 2,
+    "occasions": ["lunch", "dinner", "party"],
     "ingredients": {
         "Noodles": [
             {

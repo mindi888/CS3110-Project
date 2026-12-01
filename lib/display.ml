@@ -112,7 +112,10 @@ let collect_answers () =
   let restrict = ask_multi Questions.restrict_q Answers.restrict_options in
   let time = ask_single Questions.time_q Answers.time_options in
   let serving = ask_single Questions.serving_q Answers.serving_options in
-  let answers = Answers.make ~flavor ~restrict ~time ~serving ~allergens in
+  let occasion = ask_multi Questions.occasion_q Answers.occasion_options in
+  let answers =
+    Answers.make ~flavor ~restrict ~time ~serving ~allergens ~occasion
+  in
 
   if ask_yes_no "Save these answers as your preferences? (y/n): " then (
     Preferences.save "preferences.dat" answers;

@@ -11,6 +11,7 @@
     ],
     "cooking_time_min": 27,
     "servings": 18,
+    "occasions": ["snack", "side dish", "party"],
     "ingredients": {
         "Filling": [
             {

@@ -12,6 +12,7 @@
     ],
     "cooking_time_min": 20,
     "servings": 1,
+    "occasions": ["lunch", "dinner", "party"],
     "ingredients": {
         "Fish and Batter": [
             {
