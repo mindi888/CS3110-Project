@@ -2,6 +2,7 @@
     "flavor": "sweet",
     "allergens" : [],
     "restrictions": ["vegetarian", "vegan", "halal", "kosher"],
+    "occasions": ["snack"],
     "cooking_time_min": 30,
     "servings": 4, 
     "ingredients": {

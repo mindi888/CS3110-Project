@@ -2,6 +2,7 @@
     "flavor": "savory",
     "allergens" : ["sesame", "soy"],
     "restrictions": ["halal", "kosher", "vegan", "vegetarian"],
+    "occasions": ["side dish"],
     "cooking_time_min": 5,
     "servings": 3, 
     "ingredients": {

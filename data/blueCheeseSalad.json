@@ -1,7 +1,8 @@
 {"name": "Blue Cheese Salad",
     "flavor": "savory",
-    "allergens" : ["dairy"],
-    "restrictions": ["vegetarian", "halal", "kosher"],
+    "allergens" : ["dairy", "nuts", "fish"],
+    "restrictions": ["halal", "kosher"],
+    "occasions": ["lunch", "side dish"],
     "cooking_time_min": 15,
     "servings": 4, 
     "ingredients": {

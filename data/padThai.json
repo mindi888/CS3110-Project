@@ -1,0 +1,117 @@
+{
+    "name": "Chicken Pad Thai",
+    "flavor": "savory",
+    "allergens" : ["gluten", "eggs", "fish", "shellfish", "nuts", "soy"],
+    "restrictions": [
+        "halal"
+    ],
+    "occasions": ["lunch", "dinner"],
+    "cooking_time_min": 30,
+    "servings": 2,
+    "ingredients": {
+        "Noodles": [
+            {
+                "item": "dried pad thai rice sticks",
+                "amount": 4,
+                "unit": "Oz"
+            }
+        ],
+        "Sauce": [
+            {
+                "item": "tamarind puree",
+                "amount": 1.5,
+                "unit": "TBSP"
+            },
+            {
+                "item": "brown sugar, packed",
+                "amount": 3,
+                "unit": "TBSP"
+            },
+            {
+                "item": "fish sauce",
+                "amount": 2,
+                "unit": "TBSP"
+            },
+            {
+                "item": "oyster sauce",
+                "amount": 1.5,
+                "unit": "TBSP"
+            }
+        ],
+        "Stir Fry": [
+            {
+                "item": "vegetable or canola oil",
+                "amount": 2.5,
+                "unit": "TBSP"
+            },
+            {
+                "item": "onion, sliced",
+                "amount": 0.5,
+                "unit": ""
+            },
+            {
+                "item": "garlic cloves, finely chopped",
+                "amount": 2,
+                "unit": ""
+            },
+            {
+                "item": "chicken breast or thigh, thinly sliced",
+                "amount": 5,
+                "unit": "Oz"
+            },
+            {
+                "item": "eggs, lightly whisked",
+                "amount": 2,
+                "unit": ""
+            },
+            {
+                "item": "bean sprouts",
+                "amount": 1.5,
+                "unit": "Cup"
+            },
+            {
+                "item": "firm tofu, cut into batons",
+                "amount": 0.5,
+                "unit": "Cup"
+            },
+            {
+                "item": "garlic chives, cut into pieces",
+                "amount": 0.25,
+                "unit": "Cup"
+            },
+            {
+                "item": "finely chopped peanuts",
+                "amount": 0.25,
+                "unit": "Cup"
+            }
+        ],
+        "Optional": [
+            {
+                "item": "lime wedges",
+                "amount": 1,
+                "unit": ""
+            },
+            {
+                "item": "ground chili or cayenne pepper",
+                "amount": 0.0625,
+                "unit": "TSP"
+            },
+            {
+                "item": "extra bean sprouts",
+                "amount": 0.5,
+                "unit": "Cup"
+            }
+        ]
+    },
+    "directions": [
+        "Soak the noodles in boiling water for 5 minutes, drain, and rinse briefly in cold water. Use within 5 to 10 minutes",
+        "In a small bowl, whisk all sauce ingredients together",
+        "Heat 2 TBSP oil in a large non-stick pan over high heat. Fry the garlic and onion for about 30 seconds",
+        "Add the chicken and cook for about 1.5 minutes until mostly cooked through",
+        "Push the chicken to one side, pour the eggs into the empty space, and scramble. Then mix into the chicken",
+        "Add the bean sprouts, tofu, and noodles, then pour in the sauce",
+        "Toss for about 1.5 minutes until the noodles absorb the sauce",
+        "Add the garlic chives and half the peanuts, toss briefly, and remove from heat",
+        "Serve immediately topped with the remaining peanuts, with lime wedges, (optional) chili, and extra bean sprouts on the side"
+    ]
+}

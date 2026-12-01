@@ -2,6 +2,7 @@
     "flavor": "savory",
     "allergens" : ["gluten"],
     "restrictions": ["vegetarian", "vegan", "halal", "kosher"],
+    "occasions": ["breakfast"],
     "cooking_time_min": 435,
     "servings": 1, 
     "ingredients": {

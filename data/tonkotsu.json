@@ -1,0 +1,121 @@
+{
+    "name": "Tonkotsu Ramen",
+    "flavor": "savory",
+    "allergens": [
+        "gluten",
+        "eggs",
+        "soy",
+        "meat"
+    ],
+    "restrictions": [],
+    "occasions": ["dinner"],
+    "cooking_time_min": 750,
+    "servings": 4,
+    "ingredients": {
+        "Ramen": [
+            {
+                "item": "tonkotsu pork broth",
+                "amount": 8,
+                "unit": "Cup"
+            },
+            {
+                "item": "dried ramen noodles",
+                "amount": 12,
+                "unit": "Oz"
+            },
+            {
+                "item": "large eggs",
+                "amount": 4,
+                "unit": ""
+            },
+            {
+                "item": "enoki or other mushrooms",
+                "amount": 2.5,
+                "unit": "Oz"
+            },
+            {
+                "item": "green onions, thinly sliced",
+                "amount": 2,
+                "unit": ""
+            }
+        ],
+        "Chashu Pork Belly": [
+            {
+                "item": "pork belly, rolled and tied",
+                "amount": 2,
+                "unit": "lbs"
+            },
+            {
+                "item": "soy sauce",
+                "amount": 0.25,
+                "unit": "Cup"
+            },
+            {
+                "item": "sake",
+                "amount": 0.5,
+                "unit": "Cup"
+            },
+            {
+                "item": "mirin",
+                "amount": 0.5,
+                "unit": "Cup"
+            },
+            {
+                "item": "sugar",
+                "amount": 0.25,
+                "unit": "Cup"
+            },
+            {
+                "item": "whole garlic cloves",
+                "amount": 3,
+                "unit": ""
+            },
+            {
+                "item": "green onions, coarsely chopped",
+                "amount": 2,
+                "unit": ""
+            }
+        ],
+        "Miso Tare": [
+            {
+                "item": "shiro miso",
+                "amount": 0.5,
+                "unit": "Cup"
+            },
+            {
+                "item": "sake",
+                "amount": 0.25,
+                "unit": "Cup"
+            },
+            {
+                "item": "mirin",
+                "amount": 0.25,
+                "unit": "Cup"
+            },
+            {
+                "item": "kosher salt",
+                "amount": 1.5,
+                "unit": "TSP"
+            }
+        ],
+        "Optional": [
+            {
+                "item": "shichimi togarashi",
+                "amount": 0.0625,
+                "unit": "TSP"
+            }
+        ]
+    },
+    "directions": [
+        "Put the soy sauce, sake, mirin, sugar, garlic, and green onions in a large zip-top bag with the pork belly. Press out the air and seal",
+        "Sous vide the pork at 170° F for 10 to 11 hours",
+        "Discard the bag and marinade, let the pork cool completely, then slice into 8 to 12 thin pieces",
+        "Make the tare by simmering the miso, sake, mirin, salt, and (optional) shichimi on the lowest heat for about 5 minutes",
+        "Boil the eggs for 6 minutes 30 seconds (7 minutes 30 seconds for extra-large), then move to ice water and peel. Halve just before serving",
+        "Cook the noodles in plenty of unsalted water according to the package (about 4 minutes). Add the mushrooms to the same pot until softened",
+        "Lightly brown the sliced chashu in a nonstick pan",
+        "Add 1/4 of the tare to each bowl, ladle in about 1/2 cup of broth, and stir",
+        "Add the noodles, then pour in about 1.5 cups more broth",
+        "Top with egg, mushrooms, pork, and green onions"
+    ]
+}

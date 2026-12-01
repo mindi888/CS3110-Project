@@ -1,0 +1,108 @@
+{
+    "name": "Fried Shrimp Gyoza",
+    "flavor": "savory",
+    "allergens": [
+        "gluten",
+        "shellfish",
+        "sesame",
+        "soy"
+    ],
+    "restrictions": [
+        "halal"
+    ],
+    "occasions": ["dinner", "lunch"],
+    "cooking_time_min": 27,
+    "servings": 18,
+    "ingredients": {
+        "Filling": [
+            {
+                "item": "cabbage, finely chopped",
+                "amount": 1,
+                "unit": "Cup"
+            },
+            {
+                "item": "salt (for the cabbage)",
+                "amount": 0.5,
+                "unit": "TSP"
+            },
+            {
+                "item": "scallions, finely chopped",
+                "amount": 4,
+                "unit": ""
+            },
+            {
+                "item": "garlic cloves, minced",
+                "amount": 2,
+                "unit": ""
+            },
+            {
+                "item": "shrimp, peeled and finely chopped",
+                "amount": 8,
+                "unit": "Oz"
+            },
+            {
+                "item": "dried baby shrimp",
+                "amount": 1,
+                "unit": "TBSP"
+            },
+            {
+                "item": "soy sauce",
+                "amount": 0.5,
+                "unit": "TSP"
+            },
+            {
+                "item": "sesame oil",
+                "amount": 1,
+                "unit": "TSP"
+            },
+            {
+                "item": "sugar",
+                "amount": 0.5,
+                "unit": "TSP"
+            },
+            {
+                "item": "potato starch or corn starch",
+                "amount": 0.5,
+                "unit": "TBSP"
+            },
+            {
+                "item": "salt",
+                "amount": 0.25,
+                "unit": "TSP"
+            },
+            {
+                "item": "black pepper",
+                "amount": 0.25,
+                "unit": "TSP"
+            }
+        ],
+        "Wrapping and Frying": [
+            {
+                "item": "2 inch wonton or gyoza wrappers",
+                "amount": 18,
+                "unit": ""
+            },
+            {
+                "item": "neutral oil",
+                "amount": 1,
+                "unit": "TBSP"
+            },
+            {
+                "item": "water",
+                "amount": 0.25,
+                "unit": "Cup"
+            }
+        ]
+    },
+    "directions": [
+        "Toss the cabbage with salt and let sit for 15 minutes",
+        "Squeeze out as much liquid as possible from the cabbage and put it back in the bowl",
+        "Add scallions, garlic, shrimp, dried shrimp, soy sauce, sesame oil, sugar, starch, salt, and pepper and mix by hand",
+        "Place about 1 TBSP of filling in the center of each wrapper and wet the edges with water",
+        "Fold into half-moons and pinch the edges to seal",
+        "Heat oil in a large pan over high heat and add the dumplings in a single layer, in batches if needed",
+        "Fry for 1 minute, add the water, shake the pan, and cover",
+        "Cook for 5 to 6 minutes until the bottoms are golden and the water has evaporated",
+        "Turn off the heat, transfer to a plate, and serve with a dipping sauce of your choice"
+    ]
+}

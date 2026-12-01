@@ -1,7 +1,8 @@
  {"name" : "Vegan Raspberry Cookies",
     "flavor": "sweet",
     "allergens" : ["gluten"],
-    "restrictions": ["vegan", "vegetarian"],
+    "restrictions": ["vegan", "vegetarian", "kosher"],
+    "occasions": ["dessert", "party"],
     "cooking_time_min": 90,
     "servings": 9, 
     "ingredients": {

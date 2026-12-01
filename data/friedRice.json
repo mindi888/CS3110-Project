@@ -2,6 +2,7 @@
     "flavor": "savory",
     "allergens" : [],
     "restrictions": ["halal", "kosher", "vegan", "vegetarian"],
+    "occasions": ["lunch", "dinner", "party"],
     "cooking_time_min": 15,
     "servings": 4, 
     "ingredients": {

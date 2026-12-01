@@ -1,7 +1,8 @@
 {"name": "Oven Baked Salmon",
     "flavor": "savory",
-    "allergens" : ["fish"],
+    "allergens" : ["fish", "dairy"],
     "restrictions": ["halal", "kosher"],
+    "occasions": ["lunch", "dinner"],
     "cooking_time_min": 25,
     "servings": 4, 
     "ingredients": {
