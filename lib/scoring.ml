@@ -14,6 +14,19 @@ type filter_type =
       (** The type of filtering performed by the meets_criteria helper method.
           Not exposed to clients. *)
 
+type score_weights = {
+  flavor_weight : int;
+  cook_time_weight : int;
+  occasion_weight : int;
+}
+(** Type representation of the user's chosen category weights, in which each
+    scoring category is given an "importance" rating between 1-10, which acts as
+    the category's weight in score calculation. For example, scoring a recipe
+    with a weighting scheme where flavor_weight = 4, cook_time_weight = 10, and
+    occasion_weight = 1 will produce the overall score (4 * flavor_score + 10 *
+    cook_time_score + 1 * occasion_score)/(4 + 10 + 15), given the recipe's
+    scores in each category. *)
+
 (** [meets_criteria filt_type rec_criter criteria] returns true if a single
     recipe's [rec_criter] [filt_type] ("includes all" or "excludes all") of the
     criteria listed in [criteria] *)
@@ -56,11 +69,18 @@ let filter responses recipes =
     [rec_flavor], returning a numerical score and reason for the score. *)
 let score_flavor resp_flavor rec_flavor =
   match (resp_flavor, rec_flavor) with
-  | Answers.Either, _ -> (1, "Matches preferred flavor")
+  | Answers.Either, _ -> (100.0, "Matches preferred flavor")
   | Answers.Sweet, "sweet" | Answers.Savory, "savory" ->
-      (1, "Matches preferred flavor")
+      (100.0, "Matches preferred flavor")
   | Answers.Sweet, _ | Answers.Savory, _ ->
-      (0, "Does not match preferred flavor")
+      (0.0, "Does not match preferred flavor")
+
+(** [score_time_adv resp_time rec_time] compares [resp_time] and [rec_time], returning a numerical score between 0 to 1.5 inclusive and a reason for the score. Recipes that meet or go below [resp_time] are automatically awarded 1 point, while recipes that fail to meet it are given 0 points. Bonus points (up to 0.5) are awarded to recipes that meet the criteria depending on how fast their cook times are. *)
+let score_time_adv resp_time rec_time =
+  if rec_time <= resp_time then
+    let score_bonus = 50.0 *. (float_of_int (resp_time - rec_time)) /. float_of_int resp_time in
+    (100.0 +. score_bonus, Printf.sprintf "Cook time under %d minutes by %d minutes" resp_time (resp_time - rec_time))
+  else (0.0, Printf.sprintf "Cook time over %d minutes" resp_time)
 
 (** [score_time resp_time rec_time] compares [resp_time] and [rec_time],
     returning a numerical score and reason for the score. *)
@@ -79,11 +99,11 @@ let score_and_explain responses recipe =
     score_flavor (Answers.get_flavor responses) (Recipe.get_flavor recipe)
   in
   let time_score, time_reason =
-    score_time (Answers.get_time responses) (Recipe.cook_time recipe)
+    score_time_adv (Answers.get_time responses) (Recipe.cook_time recipe)
   in
   {
     recipe;
-    score = flavor_score + time_score;
+    score = int_of_float ((flavor_score +. time_score) /. 2.0);
     reason = flavor_reason ^ ", " ^ time_reason;
   }
 
