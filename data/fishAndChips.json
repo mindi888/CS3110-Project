@@ -1,0 +1,123 @@
+{
+    "name": "Fish and Chips",
+    "flavor": "savory",
+    "allergens": [
+        "gluten",
+        "eggs",
+        "fish",
+        "dairy"
+    ],
+    "restrictions": [
+        "kosher"
+    ],
+    "cooking_time_min": 20,
+    "servings": 1,
+    "occasions": ["lunch", "dinner", "party"],
+    "ingredients": {
+        "Fish and Batter": [
+            {
+                "item": "cod or other white fish",
+                "amount": 6,
+                "unit": "Oz"
+            },
+            {
+                "item": "self-raising flour (plus extra for coating)",
+                "amount": 1,
+                "unit": "Cup"
+            },
+            {
+                "item": "egg white",
+                "amount": 1,
+                "unit": ""
+            },
+            {
+                "item": "light beer or lager",
+                "amount": 0.66,
+                "unit": "Cup"
+            },
+            {
+                "item": "baking powder",
+                "amount": 1,
+                "unit": "TSP"
+            },
+            {
+                "item": "curry powder",
+                "amount": 1,
+                "unit": "TSP"
+            },
+            {
+                "item": "salt",
+                "amount": 0.5,
+                "unit": "TSP"
+            },
+            {
+                "item": "sunflower oil",
+                "amount": 2,
+                "unit": "Cup"
+            }
+        ],
+        "Chips": [
+            {
+                "item": "large waxy potato, peeled",
+                "amount": 1,
+                "unit": ""
+            },
+            {
+                "item": "sunflower oil",
+                "amount": 2,
+                "unit": "Cup"
+            },
+            {
+                "item": "salt",
+                "amount": 0.5,
+                "unit": "TSP"
+            }
+        ],
+        "Tartar Sauce": [
+            {
+                "item": "gherkins, chopped",
+                "amount": 1,
+                "unit": "TBSP"
+            },
+            {
+                "item": "crème fraîche",
+                "amount": 0.25,
+                "unit": "Cup"
+            },
+            {
+                "item": "mayonnaise",
+                "amount": 0.875,
+                "unit": "Cup"
+            },
+            {
+                "item": "shallot, diced",
+                "amount": 0.75,
+                "unit": ""
+            },
+            {
+                "item": "lemon juice",
+                "amount": 1,
+                "unit": "TSP"
+            }
+        ],
+        "Optional": [
+            {
+                "item": "hot sauce",
+                "amount": 0.5,
+                "unit": "TSP"
+            }
+        ]
+    },
+    "directions": [
+        "Heat oil in a large pan over medium-high heat. A deep pan isn't needed",
+        "Whisk the flour, baking powder, curry powder, and beer in a bowl",
+        "Whisk the egg white to stiff peaks and fold into the batter. Add a little water if it's too thick",
+        "Season the fish with salt, then coat it in extra seasoned flour",
+        "Dip the floured fish into the batter until fully coated, then add it to the oil",
+        "Baste the fish with oil and cook about 3 to 3.5 minutes, flipping once, until golden. Drain on paper towel and keep warm in the oven",
+        "Cut the potato into thin, tall fries and pat dry with paper towel",
+        "Fry the chips in fresh oil over high heat until browned. Drain and salt",
+        "Mix the tartar sauce ingredients and season with salt and (optional) hot sauce to taste",
+        "Serve the fish and chips with the tartar sauce"
+    ]
+}

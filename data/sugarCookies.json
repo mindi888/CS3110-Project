@@ -1,0 +1,68 @@
+{
+    "name": "Easy Sugar Cookies",
+    "flavor": "sweet",
+    "allergens": [
+        "gluten",
+        "dairy",
+        "eggs"
+    ],
+    "restrictions": [
+        "halal",
+        "kosher",
+        "vegetarian"
+    ],
+    "cooking_time_min": 25,
+    "servings": 48,
+    "occasions": ["dessert", "snack", "party"],
+    "ingredients": {
+        "Dry": [
+            {
+                "item": "all purpose flour",
+                "amount": 2.75,
+                "unit": "Cup"
+            },
+            {
+                "item": "baking soda",
+                "amount": 1,
+                "unit": "TSP"
+            },
+            {
+                "item": "baking powder",
+                "amount": 0.5,
+                "unit": "TSP"
+            }
+        ],
+        "Wet": [
+            {
+                "item": "butter, softened",
+                "amount": 1,
+                "unit": "Cup"
+            },
+            {
+                "item": "white sugar",
+                "amount": 1.5,
+                "unit": "Cup"
+            },
+            {
+                "item": "eggs",
+                "amount": 1,
+                "unit": ""
+            },
+            {
+                "item": "vanilla extract",
+                "amount": 1,
+                "unit": "TSP"
+            }
+        ]
+    },
+    "directions": [
+        "Preheat oven to 375° F",
+        "In a small bowl, stir together flour, baking soda, and baking powder",
+        "In a large bowl, cream butter and sugar together until smooth",
+        "Beat in the egg and vanilla",
+        "Gradually blend in the dry ingredients",
+        "Roll rounded teaspoonfuls of dough into balls and place onto ungreased cookie sheets",
+        "Bake for 8 to 10 minutes until golden",
+        "Let stand on the cookie sheet for 2 minutes before moving to a rack to cool"
+    ]
+}

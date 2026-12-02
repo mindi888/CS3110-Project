@@ -3,13 +3,13 @@ type flavor =
   | Savory
   | Either
 
-(* type restriction = | Gluten | Dairy | Meat | Poultry *)
-
+  
 val flavor_options : (string * flavor) list
 val allergens_options : (string * string list) list
 val restrict_options : (string * string list) list
 val time_options : (string * int) list
 val serving_options : (string * int) list
+val occasion_options : (string * string list) list
 
 type answers
 
@@ -19,11 +19,12 @@ val make :
   restrict:string list ->
   time:int ->
   serving:int ->
+  occasion:string list ->
   answers
-(** [make ~flavor ~allergens ~restrict ~time ~serving] is the answers with
+(** [make ~flavor ~allergens ~restrict ~time ~serving ~occasion] is the answers with
     flavor preference [flavor], allergen tags to avoid [allergens], dietary
-    restriction tags [restrict], maximum cooking time [time] in minutes, and
-    [serving] servings.
+    restriction tags [restrict], maximum cooking time [time] in minutes,
+    [serving] servings, and occasion tags [occasion] (empty means any).
     Raises: [Invalid_argument] if [time < 1] or [serving < 1]. *)
 
 val get_flavor : answers -> flavor
@@ -44,5 +45,7 @@ val get_time : answers -> int
 val get_serving : answers -> int
 (** [get_serving a] is the number of servings in [a]. *)
 
-(* val restriction_to_string : restriction -> string
- * Matches the tags in the recipe JSON files, e.g. [Gluten] is "gluten". *)
+val get_occasion : answers -> string list
+(** [get_occasion a] is the occasion tags in [a], e.g. ["dessert"]. Empty
+    means any occasion. *)
+

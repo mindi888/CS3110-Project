@@ -1,0 +1,161 @@
+{
+    "name": "Hot Pot",
+    "flavor": "savory",
+    "allergens": [
+        "gluten",
+        "fish",
+        "sesame"
+    ],
+    "restrictions": [],
+    "cooking_time_min": 30,
+    "servings": 6,
+    "occasions": ["lunch", "dinner", "party"],
+    "ingredients": {
+        "Broth": [
+            {
+                "item": "Little Sheep hot pot soup base packet (hot)",
+                "amount": 1,
+                "unit": ""
+            },
+            {
+                "item": "Haidilao hot pot seasoning packet",
+                "amount": 1,
+                "unit": ""
+            },
+            {
+                "item": "chicken broth",
+                "amount": 8,
+                "unit": "Cup"
+            },
+            {
+                "item": "water",
+                "amount": 4,
+                "unit": "Cup"
+            },
+            {
+                "item": "green onions",
+                "amount": 4,
+                "unit": ""
+            },
+            {
+                "item": "yellow onion",
+                "amount": 1,
+                "unit": ""
+            },
+            {
+                "item": "garlic cloves",
+                "amount": 6,
+                "unit": ""
+            },
+            {
+                "item": "ginger (1 inch pieces)",
+                "amount": 2,
+                "unit": ""
+            }
+        ],
+        "Proteins": [
+            {
+                "item": "thinly sliced beef ribeye",
+                "amount": 1,
+                "unit": "lbs"
+            },
+            {
+                "item": "thinly sliced beef brisket",
+                "amount": 1,
+                "unit": "lbs"
+            },
+            {
+                "item": "thinly sliced lamb shoulder",
+                "amount": 1,
+                "unit": "lbs"
+            },
+            {
+                "item": "frozen dumplings or wontons",
+                "amount": 1,
+                "unit": "lbs"
+            },
+            {
+                "item": "assorted fish balls",
+                "amount": 1,
+                "unit": "lbs"
+            }
+        ],
+        "Carbs and Vegetables": [
+            {
+                "item": "cooked noodles, udon, or rice",
+                "amount": 6,
+                "unit": "Cup"
+            },
+            {
+                "item": "kabocha squash",
+                "amount": 1,
+                "unit": ""
+            },
+            {
+                "item": "napa cabbage",
+                "amount": 1,
+                "unit": ""
+            },
+            {
+                "item": "enoki mushrooms",
+                "amount": 7,
+                "unit": "Oz"
+            },
+            {
+                "item": "bok choy",
+                "amount": 1,
+                "unit": "lbs"
+            },
+            {
+                "item": "fried tofu puffs",
+                "amount": 4,
+                "unit": "Oz"
+            }
+        ],
+        "Dipping Sauce (per person)": [
+            {
+                "item": "ponzu",
+                "amount": 2,
+                "unit": "TBSP"
+            },
+            {
+                "item": "soy sauce",
+                "amount": 1,
+                "unit": "TBSP"
+            },
+            {
+                "item": "sesame oil",
+                "amount": 1,
+                "unit": "TSP"
+            },
+            {
+                "item": "chili oil",
+                "amount": 1,
+                "unit": "TSP"
+            },
+            {
+                "item": "garlic cloves, minced",
+                "amount": 1,
+                "unit": ""
+            },
+            {
+                "item": "green onions, chopped",
+                "amount": 1,
+                "unit": ""
+            },
+            {
+                "item": "cilantro, chopped",
+                "amount": 1,
+                "unit": "TBSP"
+            }
+        ]
+    },
+    "directions": [
+        "Wash and cut the vegetables. Arrange the proteins, carbs, and vegetables on separate plates",
+        "In a split pot over medium heat, add 4 cups chicken broth and 2 cups water to each side",
+        "Add 1/2 yellow onion, a 1 inch piece of ginger, the white parts of 2 green onions, and 3 garlic cloves to each side",
+        "Stir one soup base into each side and bring to a boil",
+        "Mix the dipping sauce ingredients in a small bowl for each person",
+        "Bring the raw ingredients to the table. Add items to the pot, let them cook through, then dip and enjoy"
+    ]
+}
