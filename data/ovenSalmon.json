@@ -1,7 +1,8 @@
 {"name": "Oven Baked Salmon",
     "flavor": "savory",
-    "allergens" : ["fish"],
+    "allergens" : ["fish", "dairy"],
     "restrictions": ["halal", "kosher"],
+    "occasions": ["lunch", "dinner"],
     "cooking_time_min": 25,
     "servings": 4, 
     "ingredients": {
@@ -24,5 +25,6 @@
         "Then place 1 tsp of butter on each piece of salmon and add minced garlic in pan",
         "Place in oven for about 20-25 minutes until internal temp is 145° F",
         "Once done, serve with rice"
-    ]
+    ],
+    "source": "Jennifer's Personal Recipe"
     }

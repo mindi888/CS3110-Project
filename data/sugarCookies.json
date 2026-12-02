@@ -7,13 +7,12 @@
         "eggs"
     ],
     "restrictions": [
-        "halal",
         "kosher",
         "vegetarian"
     ],
+    "occasions": ["dessert", "party"],
     "cooking_time_min": 25,
     "servings": 48,
-    "occasions": ["dessert", "snack", "party"],
     "ingredients": {
         "Dry": [
             {
@@ -64,5 +63,6 @@
         "Roll rounded teaspoonfuls of dough into balls and place onto ungreased cookie sheets",
         "Bake for 8 to 10 minutes until golden",
         "Let stand on the cookie sheet for 2 minutes before moving to a rack to cool"
-    ]
+    ],
+    "source": "https://www.allrecipes.com/recipe/9870/easy-sugar-cookies/"
 }

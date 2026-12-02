@@ -3,12 +3,14 @@
     "flavor": "savory",
     "allergens": [
         "gluten",
-        "eggs"
+        "eggs",
+        "soy",
+        "meat"
     ],
     "restrictions": [],
+    "occasions": ["lunch", dinner"],
     "cooking_time_min": 750,
     "servings": 4,
-    "occasions": ["lunch", "dinner"],
     "ingredients": {
         "Ramen": [
             {
@@ -115,5 +117,6 @@
         "Add 1/4 of the tare to each bowl, ladle in about 1/2 cup of broth, and stir",
         "Add the noodles, then pour in about 1.5 cups more broth",
         "Top with egg, mushrooms, pork, and green onions"
-    ]
+    ],
+    "source": "https://glebekitchen.com/tonkotsu-ramen-home/"
 }

@@ -2,6 +2,7 @@
     "flavor": "sweet",
     "allergens" : ["dairy", "eggs"],
     "restrictions": ["halal", "kosher", "vegetarian"],
+    "occasions": ["dessert", "party"],
     "cooking_time_min": 60,
     "servings": 4, 
     "ingredients": {
@@ -20,5 +21,6 @@
         "Bake for about 30 to 35 minutes and for a golden top, broil for about 50 seconds",
         "Take Cheesecake out of the oven and cool for about 20 minutes or until the pan is not hot",
         "Serve or leave in fridge overnight for a more firm texture"
-     ]
+     ],
+    "source": "Jennifer's Personal Recipe"
     }

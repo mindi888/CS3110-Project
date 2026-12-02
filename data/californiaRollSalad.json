@@ -1,18 +1,14 @@
 {
     "name": "California Roll Salad",
     "flavor": "savory",
-    "allergens": [
-        "fish",
-        "sesame",
-        "gluten"
-    ],
+    "allergens" : ["fish", "sesame", "gluten", "soy"],
     "restrictions": [
         "halal",
         "kosher"
     ],
+    "occasions": ["dinner", "lunch", "party"],
     "cooking_time_min": 45,
     "servings": 4,
-    "occasions": ["lunch", "side dish", "party"],
     "ingredients": {
         "Rice": [
             {
@@ -127,5 +123,6 @@
         "Peel, pit, and thinly slice the avocado. Add the avocado, mock crab, and 2/3 of the nori strips to the salad and toss",
         "For the dressing, stir the wasabi powder into the hot water, then add the cold water, soy sauce, and ginger juice",
         "Top the salad with the remaining nori strips and drizzle with the dressing"
-    ]
+    ],
+    "source": "https://oukosher.org/recipes/california-roll-salad-fish-or-pareve/"
 }

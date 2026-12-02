@@ -1,8 +1,9 @@
 
     {"name": "Scallion Chicken",
     "flavor": "savory",
-    "allergens" : ["gluten", "shellfish"],
+    "allergens" : ["gluten", "shellfish", "soy"],
     "restrictions": ["halal"],
+    "occasions": ["dinner"],
     "cooking_time_min": 35,
     "servings": 4, 
     "ingredients": {
@@ -13,14 +14,14 @@
             { "item": "Jujube Dates", "amount": 5, "unit": ""}
         ],
         "sauce": [
-             { "item": "Ginger", "amount": 1, "unit": "Piece"},
+             { "item": "Ginger", "amount": 1, "unit": "Pieces"},
              { "item": "Spring Onions", "amount": 4, "unit": ""},
              { "item": "Chili Flakes", "amount": 1, "unit": "TBSP" },
              { "item": "Soy Sauce", "amount": 2, "unit": "TBSP" },
              { "item": "Sugar", "amount": 1, "unit": "TBSP" },
              { "item": "Salt", "amount": 1, "unit": "TBSP" },
              { "item": "Oyster Sauce", "amount": 1, "unit": "TBSP" },
-             { "item": "Oil", "amount": 0.25, "unit": "Cups" }
+             { "item": "Oil", "amount": 0.25, "unit": "Cup" }
         ]
     },
      "directions": [
@@ -35,4 +36,5 @@
         "Add saved chicken stock into the bowl, mix, and add salt and sugar to taste",
         "Add shredded chicken and mix",
         "Serve with rice or plain"
-     ]}
+     ],
+    "source": "Jennifer's Personal Recipe"}

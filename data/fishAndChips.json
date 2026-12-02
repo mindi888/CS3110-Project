@@ -10,9 +10,9 @@
     "restrictions": [
         "kosher"
     ],
+    "occasions": ["lunch", "dinner", "party"],
     "cooking_time_min": 20,
     "servings": 1,
-    "occasions": ["lunch", "dinner", "party"],
     "ingredients": {
         "Fish and Batter": [
             {
@@ -119,5 +119,6 @@
         "Fry the chips in fresh oil over high heat until browned. Drain and salt",
         "Mix the tartar sauce ingredients and season with salt and (optional) hot sauce to taste",
         "Serve the fish and chips with the tartar sauce"
-    ]
+    ],
+    "source": "https://www.gordonramsay.com/gr/recipes/gordons-fish-and-chips-in-10-minutes/"
 }
