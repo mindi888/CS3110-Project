@@ -16,8 +16,9 @@ let testMatcha =
         List.find (fun r -> Recipe.get_name r = "Matcha Cookies") recipes
       in
       assert_equal "sweet" (Recipe.get_flavor matcha);
-      assert_equal ["gluten"; "dairy"; "eggs"] (Recipe.get_allergens matcha);
-      assert_equal ["vegetarian"] (Recipe.get_restrict matcha);
+      assert_equal [ Recipe.Gluten; Dairy; Eggs ] (Recipe.get_allergens matcha);
+      assert_equal [ Recipe.Vegetarian; Kosher ] (Recipe.get_restrict matcha);
+      assert_equal [ Recipe.Dessert; Party ] (Recipe.get_occasions matcha);
       assert_equal 35 (Recipe.cook_time matcha);
       assert_equal 24 (Recipe.servings matcha);
       let directions = Recipe.get_directions matcha in
@@ -46,8 +47,11 @@ let testMac =
         List.find (fun r -> Recipe.get_name r = "Vegan Mac and Cheese") recipes
       in
       assert_equal "savory" (Recipe.get_flavor mac);
-      assert_equal ["gluten"; "nuts"] (Recipe.get_allergens mac);
-      assert_equal ["kosher";"vegan"; "vegetarian"; "halal"] (Recipe.get_restrict mac);
+      assert_equal [ Recipe.Gluten; Nuts; Soy ] (Recipe.get_allergens mac);
+      assert_equal
+        [ Recipe.Kosher; Vegan; Vegetarian; Halal ]
+        (Recipe.get_restrict mac);
+      assert_equal [ Recipe.Dinner; Party ] (Recipe.get_occasions mac);
       assert_equal 45 (Recipe.cook_time mac);
       assert_equal 8 (Recipe.servings mac);
       let directions = Recipe.get_directions mac in
