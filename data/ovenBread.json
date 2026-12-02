@@ -2,6 +2,7 @@
     "flavor": "savory",
     "allergens" : ["gluten"],
     "restrictions": ["vegetarian", "vegan", "halal", "kosher"],
+    "occasions": ["breakfast"],
     "cooking_time_min": 435,
     "servings": 1, 
     "ingredients": {
@@ -25,5 +26,6 @@
     "Let rise for 1 hour, meanwhile place a 6 quart dutch oven into an oven and preheat to 450° F with the pot inside for about 45-60 minutes",
     "Take pot out of the oven and place the proofed dough into the dutch oven. VERY HOT",
     "Bake with lid on for 45 min and then 15 without",  
-    "Remove bread from pot and cool for 10 min before slicing."]
+    "Remove bread from pot and cool for 10 min before slicing."],
+    "source": "https://tasty.co/recipe/homemade-dutch-oven-bread"
     }

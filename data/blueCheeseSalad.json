@@ -1,7 +1,8 @@
 {"name": "Blue Cheese Salad",
     "flavor": "savory",
-    "allergens" : ["dairy"],
-    "restrictions": ["vegetarian", "halal", "kosher"],
+    "allergens" : ["dairy", "nuts", "fish"],
+    "restrictions": ["halal", "kosher"],
+    "occasions": ["lunch", "side dish"],
     "cooking_time_min": 15,
     "servings": 4, 
     "ingredients": {
@@ -27,5 +28,6 @@
         "Whisk in onions and Worcestershire. Add oil and whisk until emulsified",
         "Slice up the apple into thin slices and mix it in with the rest of the salad ingredients",
         "Toss the salad and dressing together and serve. "
-    ]
+    ],
+    "source": "https://www.garnishwithlemon.com/mixed-green-salad-with-blue-cheese-crumbles-apples-and-candied-walnuts/#recipe"
     }

@@ -1,7 +1,8 @@
 {"name": "Feta Tomato Pasta",
     "flavor": "savory",
-    "allergens" : ["dairy"],
+    "allergens" : ["dairy", "gluten"],
     "restrictions": ["vegetarian", "halal", "kosher"],
+    "occasions": ["lunch", "dinner", "party"],
     "cooking_time_min": 35,
     "servings": 4, 
     "ingredients": {
@@ -23,5 +24,6 @@
         "Bake for about 25-30 minutes. While the sauce is baking, cook pasta according to instructions on the box and drain and set aside",
         "Once out of the oven, smush tomatoes, garlic and feta and mix well. Or place everything into a blender and blend until smooth.",
         "Add the cooked pasta into the mixture and serve."
-    ]
+    ],
+    "source": "https://www.delish.com/cooking/recipe-ideas/a35421563/baked-feta-pasta-tiktok/"
     }

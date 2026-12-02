@@ -1,5 +1,32 @@
 open Yojson.Basic.Util
 
+type restrictions =
+  | Vegan
+  | Vegetarian
+  | Halal
+  | Kosher
+
+type allergens =
+  | Gluten
+  | Dairy
+  | Meat
+  | Poultry
+  | Fish
+  | Shellfish
+  | Nuts
+  | Sesame
+  | Eggs
+  | Soy
+
+type occasions =
+  | Dessert
+  | Breakfast
+  | Dinner
+  | Lunch
+  | Snack
+  | Party
+  | SideDish
+
 type ingredient = {
   item : string;
   amount : float;
@@ -9,13 +36,44 @@ type ingredient = {
 type recipe = {
   name : string;
   flavor : string;
-  allergens: string list;
-  restricts : string list;
+  allergens : allergens list;
+  restricts : restrictions list;
+  occasion : occasions list;
   cook_time : int;
   servings : int;
   ingredients : (string * ingredient list) list;
   directions : string list;
 }
+
+let restrict = function
+  | "vegan" -> Vegan
+  | "vegetarian" -> Vegetarian
+  | "halal" -> Halal
+  | "kosher" -> Kosher
+  | _ -> failwith "not a valid type restrictions"
+
+let allergy = function
+  | "gluten" -> Gluten
+  | "dairy" -> Dairy
+  | "meat" -> Meat
+  | "poultry" -> Poultry
+  | "fish" -> Fish
+  | "shellfish" -> Shellfish
+  | "nuts" -> Nuts
+  | "sesame" -> Sesame
+  | "eggs" -> Eggs
+  | "soy" -> Soy
+  | _ -> failwith "not a valid type allergy"
+
+let occasion = function
+  | "snack" -> Snack
+  | "side dish" -> SideDish
+  | "lunch" -> Lunch
+  | "dinner" -> Dinner
+  | "dessert" -> Dessert
+  | "party" -> Party
+  | "breakfast" -> Breakfast
+  | _ -> failwith "not a valid occasion"
 
 let parse_ingredients ing =
   ing
@@ -35,8 +93,15 @@ let create json =
   {
     name = json |> member "name" |> to_string;
     flavor = json |> member "flavor" |> to_string;
-    allergens = json |> member "allergens" |> to_list |> List.map to_string;
-    restricts = json |> member "restrictions" |> to_list |> List.map to_string;
+    allergens =
+      json |> member "allergens" |> to_list |> List.map to_string
+      |> List.map allergy;
+    restricts =
+      json |> member "restrictions" |> to_list |> List.map to_string
+      |> List.map restrict;
+    occasion =
+      json |> member "occasions" |> to_list |> List.map to_string
+      |> List.map occasion;
     cook_time = json |> member "cooking_time_min" |> to_int;
     servings = json |> member "servings" |> to_int;
     ingredients = json |> member "ingredients" |> to_assoc |> parse_ingredients;
@@ -54,6 +119,7 @@ let get_name r = r.name
 let get_flavor r = r.flavor
 let get_restrict r = r.restricts
 let get_allergens r = r.allergens
+let get_occasions r = r.occasion
 let cook_time r = r.cook_time
 let servings r = r.servings
 let get_ing r = r.ingredients

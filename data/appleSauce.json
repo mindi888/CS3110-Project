@@ -2,6 +2,7 @@
     "flavor": "sweet",
     "allergens" : [],
     "restrictions": ["vegetarian", "vegan", "halal", "kosher"],
+    "occasions": ["snack"],
     "cooking_time_min": 30,
     "servings": 4, 
     "ingredients": {
@@ -20,4 +21,6 @@
         "Add the boiled apples to a blender and blend until smooth or use an immersion blender",
         "Let the applesauce cool until desired temperature and enjoy!"
     ]
+    ,
+    "source": "Jennifer's Personal Recipe"
     }

@@ -2,6 +2,7 @@
     "flavor": "savory",
     "allergens" : ["sesame", "soy"],
     "restrictions": ["halal", "kosher", "vegan", "vegetarian"],
+    "occasions": ["side dish"],
     "cooking_time_min": 5,
     "servings": 3, 
     "ingredients": {
@@ -25,4 +26,5 @@
         "With a cheesecloth or hands, squeeze out all water from the kale",
         "In bowl, mix all the seasonings well",
         "Add the kale and hand toss until well incorporated"
-     ]}
+     ],
+    "source": "https://seasonedbyjin.com/easy-tasty-kale-side-dish/ "}
