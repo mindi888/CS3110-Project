@@ -3,11 +3,6 @@
 type recipe
 (**Type representation of a recipe *)
 
-
-type flavor =
-  | Sweet
-  | Savory
-
 type restrictions =
   | Vegan
   | Vegetarian
