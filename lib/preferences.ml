@@ -26,9 +26,9 @@ let load filename =
 (** [flavor_label flavor] returns the display label corresponding to [flavor].
 *)
 let flavor_label = function
-  | Answers.Sweet -> "Sweet"
-  | Answers.Savory -> "Savory"
-  | Answers.Either -> "No preference"
+  | Some Recipe.Sweet -> "Sweet"
+  | Some Recipe.Savory -> "Savory"
+  | None -> "No preference"
 
 (** [label_of_value options value] returns the label paired with [value] in
     [options]. Requires [value] is paired with a label in [options]. *)

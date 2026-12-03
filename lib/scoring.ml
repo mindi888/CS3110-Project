@@ -56,11 +56,10 @@ let filter responses recipes =
     [rec_flavor], returning a numerical score and reason for the score. *)
 let score_flavor resp_flavor rec_flavor =
   match (resp_flavor, rec_flavor) with
-  | Answers.Either, _ -> (1, "Matches preferred flavor")
-  | Answers.Sweet, "sweet" | Answers.Savory, "savory" ->
+  | None, _ -> (1, "Matches preferred flavor")
+  | Some Recipe.Sweet, Recipe.Sweet | Some Recipe.Savory, Recipe.Savory ->
       (1, "Matches preferred flavor")
-  | Answers.Sweet, _ | Answers.Savory, _ ->
-      (0, "Does not match preferred flavor")
+  | _, _ -> (0, "Does not match preferred flavor")
 
 (** [score_time resp_time rec_time] compares [resp_time] and [rec_time],
     returning a numerical score and reason for the score. *)

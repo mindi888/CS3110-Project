@@ -4,8 +4,8 @@ open Recipebook
 let recipes = Recipe.load_all "../data"
 
 let test_filter _ =
-  let answers = Answers.make ~flavor:Answers.Sweet ~allergens:[ "gluten" ]
-          ~restrict:[ "vegan" ] ~time:30 ~serving:2 ~occasion:[] in
+  let answers = Answers.make ~flavor:(Some Recipe.Sweet) ~allergens:[ Recipe.Gluten ]
+          ~restrict:[ Recipe.Vegan ] ~time:30 ~serving:2 ~occasion:[] in
   let matcha =
         List.find (fun r -> Recipe.get_name r = "Matcha Cookies") recipes in
   let filtered = Scoring.filter answers [matcha] in
