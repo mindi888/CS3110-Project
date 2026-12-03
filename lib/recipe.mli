@@ -3,6 +3,14 @@
 type recipe
 (**Type representation of a recipe *)
 
+<<<<<<< HEAD
+=======
+
+type flavor =
+  | Sweet
+  | Savory
+
+>>>>>>> b96e44e (commiting mindi's changes so i can merge from main)
 type restrictions =
   | Vegan
   | Vegetarian
@@ -77,3 +85,5 @@ val get_ing : recipe -> (string * ingredient list) list
 val get_directions : recipe -> string list
 (** [get_directions r] returns a string list of all the instructions in
     chronological order*)
+
+val scale: (ingredient -> float) -> ingredient
