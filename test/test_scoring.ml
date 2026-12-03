@@ -16,24 +16,24 @@ let check_scores (recipe, score, explanation) scored =
 
 let all_empty _ =
   let answers =
-    Answers.make ~flavor:Answers.Sweet ~allergens:[] ~restrict:[] ~time:30
-      ~serving:2
+    Answers.make ~flavor:(Some Recipe.Sweet) ~allergens:[] ~restrict:[] ~time:30
+      ~serving:2 ~occasion:[]
   in
   let filtered = Scoring.filter answers [] in
   assert_equal filtered []
 
 let no_recipes _ =
   let answers =
-    Answers.make ~flavor:Answers.Sweet ~allergens:[ "gluten" ]
-      ~restrict:[ "vegan" ] ~time:30 ~serving:2
+    Answers.make ~flavor:(Some Recipe.Sweet) ~allergens:[ Recipe.Gluten ]
+      ~restrict:[ Recipe.Vegan ] ~time:30 ~serving:2 ~occasion:[]
   in
   let filtered = Scoring.filter answers [] in
   assert_equal filtered []
 
 let no_allergens_or_restrict _ =
   let answers =
-    Answers.make ~flavor:Answers.Sweet ~allergens:[] ~restrict:[] ~time:30
-      ~serving:2
+    Answers.make ~flavor:(Some Recipe.Sweet) ~allergens:[] ~restrict:[] ~time:30
+      ~serving:2 ~occasion:[]
   in
   let matcha = get_recipe "Matcha Cookies" in
   let filtered = Scoring.filter answers [ matcha ] in
@@ -41,8 +41,8 @@ let no_allergens_or_restrict _ =
 
 let free_of_allergens _ =
   let answers =
-    Answers.make ~flavor:Answers.Sweet ~allergens:[ "gluten"; "fish" ]
-      ~restrict:[] ~time:30 ~serving:2
+    Answers.make ~flavor:(Some Recipe.Sweet) ~allergens:[ Recipe.Gluten; Recipe.Fish ]
+      ~restrict:[] ~time:30 ~serving:2 ~occasion:[]
   in
   let cheesecake = get_recipe "Blender Cheesecake" in
   let filtered = Scoring.filter answers [ cheesecake ] in
@@ -50,8 +50,8 @@ let free_of_allergens _ =
 
 let allergen_found_only _ =
   let answers =
-    Answers.make ~flavor:Answers.Sweet ~allergens:[ "gluten"; "fish" ]
-      ~restrict:[] ~time:30 ~serving:2
+    Answers.make ~flavor:(Some Recipe.Sweet) ~allergens:[ Recipe.Gluten; Recipe.Fish ]
+      ~restrict:[] ~time:30 ~serving:2 ~occasion:[]
   in
   let matcha = get_recipe "Matcha Cookies" in
   let cheesecake = get_recipe "Blender Cheesecake" in
@@ -60,9 +60,9 @@ let allergen_found_only _ =
 
 let meets_all_restrictions _ =
   let answers =
-    Answers.make ~flavor:Answers.Sweet ~allergens:[]
-      ~restrict:[ "halal"; "kosher"; "vegan"; "vegetarian" ]
-      ~time:30 ~serving:2
+    Answers.make ~flavor:(Some Recipe.Sweet) ~allergens:[]
+      ~restrict:[ Recipe.Halal; Recipe.Kosher; Recipe.Vegan; Recipe.Vegetarian ]
+      ~time:30 ~serving:2 ~occasion:[]
   in
   let kale = get_recipe "Kale Side Dish" in
   let rice = get_recipe "Fried Rice" in
@@ -71,9 +71,9 @@ let meets_all_restrictions _ =
 
 let restriction_violated _ =
   let answers =
-    Answers.make ~flavor:Answers.Sweet ~allergens:[]
-      ~restrict:[ "halal"; "kosher"; "vegan"; "vegetarian" ]
-      ~time:30 ~serving:2
+    Answers.make ~flavor:(Some Recipe.Sweet) ~allergens:[]
+      ~restrict:[ Recipe.Halal; Recipe.Kosher; Recipe.Vegan; Recipe.Vegetarian ]
+      ~time:30 ~serving:2 ~occasion:[]
   in
   let kale = get_recipe "Kale Side Dish" in
   let rice = get_recipe "Fried Rice" in
@@ -83,8 +83,8 @@ let restriction_violated _ =
 
 let recipe_list_okay _ =
   let answers =
-    Answers.make ~flavor:Answers.Sweet ~allergens:[ "fish"; "shellfish" ]
-      ~restrict:[ "halal"; "vegetarian" ] ~time:30 ~serving:2
+    Answers.make ~flavor:(Some Recipe.Sweet) ~allergens:[ Recipe.Fish; Recipe.Shellfish ]
+      ~restrict:[ Recipe.Halal; Recipe.Vegetarian ] ~time:30 ~serving:2 ~occasion:[]
   in
   let kale = get_recipe "Kale Side Dish" in
   let rice = get_recipe "Fried Rice" in
@@ -94,8 +94,8 @@ let recipe_list_okay _ =
 
 let one_allergen_one_restrict _ =
   let answers =
-    Answers.make ~flavor:Answers.Sweet ~allergens:[ "soy" ]
-      ~restrict:[ "vegan" ] ~time:30 ~serving:2
+    Answers.make ~flavor:(Some Recipe.Sweet) ~allergens:[ Recipe.Soy ]
+      ~restrict:[ Recipe.Vegan ] ~time:30 ~serving:2 ~occasion:[]
   in
   let kale = get_recipe "Kale Side Dish" in
   let rice = get_recipe "Fried Rice" in
@@ -105,8 +105,8 @@ let one_allergen_one_restrict _ =
 
 let allergen_and_restrict_violated _ =
   let answers =
-    Answers.make ~flavor:Answers.Sweet ~allergens:[ "dairy" ]
-      ~restrict:[ "vegan" ] ~time:30 ~serving:2
+    Answers.make ~flavor:(Some Recipe.Sweet) ~allergens:[ Recipe.Dairy ]
+      ~restrict:[ Recipe.Vegan ] ~time:30 ~serving:2 ~occasion:[]
   in
   let kale = get_recipe "Kale Side Dish" in
   let rice = get_recipe "Fried Rice" in
@@ -116,8 +116,8 @@ let allergen_and_restrict_violated _ =
 
 let ignore_preferences _ =
   let answers =
-    Answers.make ~flavor:Answers.Savory ~allergens:[ "dairy" ]
-      ~restrict:[ "vegan" ] ~time:60 ~serving:8
+    Answers.make ~flavor:(Some Recipe.Savory) ~allergens:[ Recipe.Dairy ]
+      ~restrict:[ Recipe.Vegan ] ~time:60 ~serving:8 ~occasion:[]
   in
   let kale = get_recipe "Kale Side Dish" in
   let rice = get_recipe "Fried Rice" in
@@ -127,8 +127,8 @@ let ignore_preferences _ =
 
 let single_allergen_drop _ =
   let answers =
-    Answers.make ~flavor:Answers.Savory ~allergens:[ "dairy" ] ~restrict:[]
-      ~time:60 ~serving:8
+    Answers.make ~flavor:(Some Recipe.Savory) ~allergens:[ Recipe.Dairy ] ~restrict:[]
+      ~time:60 ~serving:8 ~occasion:[]
   in
   let cheesecake = get_recipe "Blender Cheesecake" in
   let filtered = Scoring.filter answers [ cheesecake ] in
@@ -138,16 +138,16 @@ let single_allergen_drop _ =
 
 let empty_list _ =
   let answers =
-    Answers.make ~flavor:Answers.Sweet ~allergens:[] ~restrict:[] ~time:30
-      ~serving:2
+    Answers.make ~flavor:(Some Recipe.Sweet) ~allergens:[] ~restrict:[] ~time:30
+      ~serving:2 ~occasion:[]
   in
   let ranked = Scoring.rank answers [] in
   assert_equal [] ranked
 
 let recipe_zero_score _ =
   let answers =
-    Answers.make ~flavor:Answers.Savory ~allergens:[] ~restrict:[] ~time:30
-      ~serving:2
+    Answers.make ~flavor:(Some Recipe.Savory) ~allergens:[] ~restrict:[] ~time:30
+      ~serving:2 ~occasion:[]
   in
   let matcha = get_recipe "Matcha Cookies" in
   let ranked = Scoring.rank answers [ matcha ] in
@@ -163,8 +163,8 @@ let recipe_zero_score _ =
 
 let yes_flavor_no_time _ =
   let answers =
-    Answers.make ~flavor:Answers.Sweet ~allergens:[] ~restrict:[] ~time:30
-      ~serving:2
+    Answers.make ~flavor:(Some Recipe.Sweet) ~allergens:[] ~restrict:[] ~time:30
+      ~serving:2 ~occasion:[]
   in
   let matcha = get_recipe "Matcha Cookies" in
   let ranked = Scoring.rank answers [ matcha ] in
@@ -180,8 +180,8 @@ let yes_flavor_no_time _ =
 
 let no_flavor_yes_time _ =
   let answers =
-    Answers.make ~flavor:Answers.Savory ~allergens:[] ~restrict:[] ~time:60
-      ~serving:2
+    Answers.make ~flavor:(Some Recipe.Savory) ~allergens:[] ~restrict:[] ~time:60
+      ~serving:2 ~occasion:[]
   in
   let matcha = get_recipe "Matcha Cookies" in
   let ranked = Scoring.rank answers [ matcha ] in
@@ -199,8 +199,8 @@ let no_flavor_yes_time _ =
 
 let no_flavor_exact_time _ =
   let answers =
-    Answers.make ~flavor:Answers.Savory ~allergens:[] ~restrict:[] ~time:35
-      ~serving:2
+    Answers.make ~flavor:(Some Recipe.Savory) ~allergens:[] ~restrict:[] ~time:35
+      ~serving:2 ~occasion:[]
   in
   let matcha = get_recipe "Matcha Cookies" in
   let ranked = Scoring.rank answers [ matcha ] in
@@ -218,8 +218,8 @@ let no_flavor_exact_time _ =
 
 let flavor_and_time_match _ =
   let answers =
-    Answers.make ~flavor:Answers.Sweet ~allergens:[] ~restrict:[] ~time:60
-      ~serving:2
+    Answers.make ~flavor:(Some Recipe.Sweet) ~allergens:[] ~restrict:[] ~time:60
+      ~serving:2 ~occasion:[]
   in
   let matcha = get_recipe "Matcha Cookies" in
   let ranked = Scoring.rank answers [ matcha ] in
@@ -235,8 +235,8 @@ let flavor_and_time_match _ =
 
 let no_flavor_preference _ =
   let answers =
-    Answers.make ~flavor:Answers.Either ~allergens:[] ~restrict:[] ~time:60
-      ~serving:2
+    Answers.make ~flavor:None ~allergens:[] ~restrict:[] ~time:60
+      ~serving:2 ~occasion:[]
   in
   let matcha = get_recipe "Matcha Cookies" in
   let rice = get_recipe "Fried Rice" in
@@ -267,8 +267,8 @@ let no_flavor_preference _ =
 
 let independent_scores _ =
   let answers =
-    Answers.make ~flavor:Answers.Savory ~allergens:[] ~restrict:[] ~time:35
-      ~serving:2
+    Answers.make ~flavor:(Some Recipe.Savory) ~allergens:[] ~restrict:[] ~time:35
+      ~serving:2 ~occasion:[]
   in
   let matcha = get_recipe "Matcha Cookies" in
   let rice = get_recipe "Fried Rice" in
@@ -296,8 +296,8 @@ let independent_scores _ =
 
 let both_zero _ =
   let answers =
-    Answers.make ~flavor:Answers.Savory ~allergens:[] ~restrict:[] ~time:30
-      ~serving:2
+    Answers.make ~flavor:(Some Recipe.Savory) ~allergens:[] ~restrict:[] ~time:30
+      ~serving:2 ~occasion:[]
   in
   let matcha = get_recipe "Matcha Cookies" in
   let cheesecake = get_recipe "Blender Cheesecake" in
@@ -317,8 +317,8 @@ let both_zero _ =
 
 let both_one _ =
   let answers =
-    Answers.make ~flavor:Answers.Sweet ~allergens:[] ~restrict:[] ~time:30
-      ~serving:2
+    Answers.make ~flavor:(Some Recipe.Sweet) ~allergens:[] ~restrict:[] ~time:30
+      ~serving:2 ~occasion:[]
   in
   let matcha = get_recipe "Matcha Cookies" in
   let kale = get_recipe "Kale Side Dish" in
@@ -336,8 +336,8 @@ let both_one _ =
 
 let first_score_better _ =
   let answers =
-    Answers.make ~flavor:Answers.Savory ~allergens:[] ~restrict:[] ~time:30
-      ~serving:2
+    Answers.make ~flavor:(Some Recipe.Savory) ~allergens:[] ~restrict:[] ~time:30
+      ~serving:2 ~occasion:[]
   in
   let matcha = get_recipe "Matcha Cookies" in
   let rice = get_recipe "Fried Rice" in
@@ -355,8 +355,8 @@ let first_score_better _ =
 
 let second_score_better _ =
   let answers =
-    Answers.make ~flavor:Answers.Savory ~allergens:[] ~restrict:[] ~time:30
-      ~serving:2
+    Answers.make ~flavor:(Some Recipe.Savory) ~allergens:[] ~restrict:[] ~time:30
+      ~serving:2 ~occasion:[]
   in
   let matcha = get_recipe "Matcha Cookies" in
   let rice = get_recipe "Fried Rice" in
@@ -374,8 +374,8 @@ let second_score_better _ =
 
 let some_same_scores _ =
   let answers =
-    Answers.make ~flavor:Answers.Savory ~allergens:[] ~restrict:[] ~time:30
-      ~serving:2
+    Answers.make ~flavor:(Some Recipe.Savory) ~allergens:[] ~restrict:[] ~time:30
+      ~serving:2 ~occasion:[]
   in
   let matcha = get_recipe "Matcha Cookies" in
   let rice = get_recipe "Fried Rice" in
@@ -397,8 +397,8 @@ let some_same_scores _ =
 
 let same_category_weights _ =
   let answers =
-    Answers.make ~flavor:Answers.Sweet ~allergens:[] ~restrict:[] ~time:35
-      ~serving:2
+    Answers.make ~flavor:(Some Recipe.Sweet) ~allergens:[] ~restrict:[] ~time:35
+      ~serving:2 ~occasion:[]
   in
   let kale = get_recipe "Kale Side Dish" in
   let cheesecake = get_recipe "Blender Cheesecake" in
