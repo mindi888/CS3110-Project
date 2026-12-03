@@ -1,8 +1,9 @@
 
     {"name": "Scallion Chicken",
     "flavor": "savory",
-    "allergens" : ["gluten", "shellfish"],
+    "allergens" : ["gluten", "shellfish", "soy"],
     "restrictions": ["halal"],
+    "occasions": ["dinner"],
     "cooking_time_min": 35,
     "servings": 4, 
     "ingredients": {
@@ -35,4 +36,5 @@
         "Add saved chicken stock into the bowl, mix, and add salt and sugar to taste",
         "Add shredded chicken and mix",
         "Serve with rice or plain"
-     ]}
+     ],
+    "source": "Jennifer's Personal Recipe"}

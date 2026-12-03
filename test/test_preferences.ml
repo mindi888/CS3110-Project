@@ -8,7 +8,7 @@ let preferences_tests =
   [
     ( "saved preferences load with the same values" >:: fun _ ->
       let original =
-        Answers.make ~flavor:Answers.Savory ~restrict:[ "dairy" ] ~time:30
+        Answers.make ~flavor:(Some Recipe.Savory) ~restrict:[ Recipe.Vegan ] ~time:30
           ~serving:4 ~allergens:[] ~occasion:[]
       in
       let filename = Filename.temp_file "preferences_test" ".dat" in
@@ -20,9 +20,8 @@ let preferences_tests =
           Sys.remove filename;
           assert_failure "Preferences were not saved"
       | Some loaded ->
-          assert_equal Answers.Savory (Answers.get_flavor loaded);
-          assert_equal ~printer:print_list [ "dairy" ]
-            (Answers.get_restrict loaded);
+          assert_equal (Some Recipe.Savory) (Answers.get_flavor loaded);
+          assert_equal [ Recipe.Vegan ] (Answers.get_restrict loaded);
           assert_equal ~printer:string_of_int 30 (Answers.get_time loaded);
           assert_equal ~printer:string_of_int 4 (Answers.get_serving loaded);
           Sys.remove filename );
@@ -36,8 +35,8 @@ let labels_tests =
   [
     ( "answers convert back to display labels" >:: fun _ ->
       let a =
-        Answers.make ~flavor:Answers.Savory ~restrict:[ "vegan" ] ~time:30
-          ~serving:4 ~allergens:[ "gluten" ] ~occasion:[]
+        Answers.make ~flavor:(Some Recipe.Savory) ~restrict:[ Recipe.Vegan ] ~time:30
+          ~serving:4 ~allergens:[ Recipe.Gluten ] ~occasion:[]
       in
 
       let labels = Preferences.to_labels a in

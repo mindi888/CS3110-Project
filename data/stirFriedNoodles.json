@@ -2,12 +2,14 @@
     "name": "Shanghai Stir-Fried Noodles",
     "flavor": "savory",
     "allergens": [
-        "gluten"
+        "gluten",
+        "meat", 
+        "soy"
     ],
     "restrictions": [],
+    "occasions": ["dinner", "lunch", "party"],
     "cooking_time_min": 20,
     "servings": 4,
-    "occasions": ["lunch", "dinner", "party"],
     "ingredients": {
         "Pork Marinade": [
             {
@@ -93,5 +95,6 @@
         "Add the noodles, then season with both soy sauces, sugar, and white pepper. Stir to coat",
         "Add the bok choy and stir until the leaves soften",
         "Add the pork back into the pan and toss everything together"
-    ]
+    ],
+    "source": "https://www.theflouredcamera.com/shanghai-thick-stir-fry-noodles/"
 }

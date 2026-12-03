@@ -3,6 +3,37 @@
 type recipe
 (**Type representation of a recipe *)
 
+type flavor =
+  | Sweet
+  | Savory
+
+type restrictions =
+  | Vegan
+  | Vegetarian
+  | Halal
+  | Kosher  (**Variant types that represent dietary restrictions *)
+
+type allergens =
+  | Gluten
+  | Dairy
+  | Meat
+  | Poultry
+  | Fish
+  | Shellfish
+  | Nuts
+  | Sesame
+  | Eggs
+  | Soy  (**Variant types of allergens *)
+
+type occasions =
+  | Dessert
+  | Breakfast
+  | Dinner
+  | Lunch
+  | Snack
+  | Party
+  | SideDish  (**Variant types of occasions *)
+
 type ingredient = {
   item : string;  (**Name of ingredient*)
   amount : float;  (**Amount of ingredient required as a float value*)
@@ -22,16 +53,20 @@ val load_all : string -> recipe list
 val get_name : recipe -> string
 (** [get_name r] returns the name of the recipe [r]*)
 
-val get_flavor : recipe -> string
+val get_flavor : recipe -> flavor
 (** [get_flavor r] returns the flavor of the recipe [r], sweet or savory*)
 
-val get_allergens : recipe -> string list
-(** [get_allergens r] returns a list of food allergens that are contianed in the recipe
-    [r] *)
+val get_allergens : recipe -> allergens list
+(** [get_allergens r] returns a list of food allergens that are contianed in the
+    recipe [r] *)
 
-val get_restrict : recipe -> string list
-(** [get_restrict r] returns a list of religious/deitary restrictions rules it meets in recipe
-    [r] *)
+val get_restrict : recipe -> restrictions list
+(** [get_restrict r] returns a list of religious/deitary restrictions rules it
+    meets in recipe [r] *)
+
+val get_occasions : recipe -> occasions list
+(** [get_occasions r] returns a list of possible occasions the recipes can
+    qualify for[r] *)
 
 val cook_time : recipe -> int
 (** [cook_time r] returns the cooking time in minutes of the recipe [r]*)

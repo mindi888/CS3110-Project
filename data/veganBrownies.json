@@ -2,6 +2,7 @@
     "flavor": "sweet",
     "allergens" : [],
     "restrictions": ["vegetarian", "vegan", "halal", "kosher"],
+    "occasions": ["dessert", "party"],
     "cooking_time_min": 40,
     "servings": 12, 
     "ingredients": {
@@ -13,7 +14,7 @@
             {"item": "salt", "amount": 0.25, "unit": "TSP"},
             {"item": "vegan butter", "amount": 0.5, "unit": "Cup"},
             {"item": "maple syrup", "amount": 1, "unit": "TBSP"},
-            {"item": "soy milk", "amount": 0.25, "unit": "Cup"},
+            {"item": "soy milk or any plant based milk", "amount": 0.25, "unit": "Cup"},
             {"item": "dairy-free chocolate chips", "amount": 0.5, "unit": "Cup"}
         ]
     },
@@ -25,5 +26,6 @@
         "Bake for 30 min, the middle still should be a little jiggly",
         "Remove and let the brownies cool for 15 minutes in the pan.",
         "Remove brownies from pan and cool for another 30 minutes. Enjoy!"
-    ]
+    ],
+    "source": "https://www.noracooks.com/gluten-free-brownies/#wprm-recipe-container-12814"
     }
