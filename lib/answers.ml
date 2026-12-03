@@ -1,31 +1,39 @@
-type flavor =
-  | Sweet
-  | Savory
-  | Either
-
 
 (* ANSWER PAIRINGS *)
 
 let flavor_options =
-  [ ("Sweet", Sweet);
-    ("Savory", Savory);
-    ("No preference", Either) ]
+  [ ("Sweet", Some Recipe.Sweet);
+    ("Savory",Some Recipe.Savory);
+    ("No preference", None) ]
+
+let occasion_options =
+  [ ("Dessert", [ Recipe.Dessert ]);
+    ("Breakfast", [ Recipe.Breakfast ]);
+    ("Lunch", [ Recipe.Lunch ]);
+    ("Dinner", [ Recipe.Dinner ]);
+    ("Snack", [ Recipe.Snack ]);
+    ("Party", [ Recipe.Party ]);
+    ("Side dish", [ Recipe.SideDish ]);
+    ("Doesn't matter", []) ]
 
 let allergens_options =
-  [ ("Gluten", [ "gluten" ]);
-    ("Dairy", [ "dairy" ]);
-    ("Eggs", [ "eggs" ]);
-    ("Shellfish", [ "shellfish" ]);
-    ("Fish", [ "fish" ]);
-    ("Sesame", [ "sesame" ]);
-    ("Nuts", [ "nuts" ]);
+  [ ("Gluten", [ Recipe.Gluten ]);
+    ("Dairy", [ Recipe.Dairy ]);
+    ("Meat", [ Recipe.Meat ]);
+    ("Poultry", [ Recipe.Poultry ]);
+    ("Eggs", [ Recipe.Eggs ]);
+    ("Shellfish", [ Recipe.Shellfish ]);
+    ("Fish", [ Recipe.Fish ]);
+    ("Sesame", [ Recipe.Sesame ]);
+    ("Nuts", [ Recipe.Nuts ]);
+    ("Soy", [ Recipe.Soy ]);
     ("None of these", []) ]
 
-let restrict_options = 
-  [ ("Kosher", [ "kosher" ]);
-    ("Vegan", [ "vegan" ]);
-    ("Vegetarian", [ "vegetarian" ]);
-    ("Halal", [ "halal" ]);
+let restrict_options =
+  [ ("Kosher", [ Recipe.Kosher ]);
+    ("Vegan", [ Recipe.Vegan ]);
+    ("Vegetarian", [ Recipe.Vegetarian ]);
+    ("Halal", [ Recipe.Halal ]);
     ("None of these", []) ]
 
 let time_options =
@@ -39,23 +47,25 @@ let serving_options =
 
 
 type answers = {
-  flavor : flavor;
-  allergens : string list;
-  restrict : string list; 
+  flavor : Recipe.flavor option;
+  allergens : Recipe.allergens list;
+  restrict : Recipe.restrictions list; 
   time : int;
   serving : int;  
+  occasion : Recipe.occasions list;
 }
 
 let check_positive name n = 
   if n < 1 then invalid_arg (name ^ " must be positive")
 
-let make ~flavor ~allergens ~restrict ~time ~serving =
+let make ~flavor ~allergens ~restrict ~time ~serving ~occasion =
   check_positive "Time" time;
   check_positive "Serving" serving;
-  { flavor; allergens; restrict; time; serving }
+  { flavor; allergens; restrict; time; serving; occasion }
 
 let get_flavor a = a.flavor
 let get_allergens a = a.allergens
 let get_restrict a = a.restrict
 let get_time a = a.time
 let get_serving a = a.serving
+let get_occasion a = a.occasion

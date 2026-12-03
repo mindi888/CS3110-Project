@@ -63,15 +63,23 @@ let serving_q =
     style = Dropdown;
   }
 
-let questions = [ flavor_q; allergens_q; restrict_q; time_q; serving_q ]
+let occasion_q =
+  {
+    prompt = "What occasion are you cooking for?";
+    choices = labels Answers.occasion_options;
+    style = Checkboxes;
+  }
 
-let to_answers ~flavor ~allergens ~restrict ~time ~serving =
+let questions = [ flavor_q; allergens_q; restrict_q; time_q; serving_q; occasion_q ]
+
+let to_answers ~flavor ~allergens ~restrict ~time ~serving ~occasion =
   Answers.make
     ~flavor:(parse Answers.flavor_options flavor)
     ~allergens:(parse_multiple Answers.allergens_options allergens)
     ~restrict:(parse_multiple Answers.restrict_options restrict)
     ~time:(parse Answers.time_options time)
     ~serving:(parse Answers.serving_options serving)
+    ~occasion:(parse_multiple Answers.occasion_options occasion)
 
 let selections_to_answers sel =
   let multi_ans q = List.assq q sel in
@@ -82,4 +90,4 @@ let selections_to_answers sel =
   in
   to_answers ~flavor:(single_ans flavor_q) ~allergens:(multi_ans allergens_q)
     ~restrict:(multi_ans restrict_q) ~time:(single_ans time_q)
-    ~serving:(single_ans serving_q)
+    ~serving:(single_ans serving_q) ~occasion:(multi_ans occasion_q)

@@ -1,5 +1,9 @@
 open Yojson.Basic.Util
 
+type flavor =
+  | Sweet
+  | Savory
+
 type restrictions =
   | Vegan
   | Vegetarian
@@ -35,7 +39,7 @@ type ingredient = {
 
 type recipe = {
   name : string;
-  flavor : string;
+  flavor : flavor;
   allergens : allergens list;
   restricts : restrictions list;
   occasion : occasions list;
@@ -44,6 +48,11 @@ type recipe = {
   ingredients : (string * ingredient list) list;
   directions : string list;
 }
+
+let flavor_to_str = function
+  | "sweet" -> Sweet
+  | "savory" -> Savory
+  | _ -> failwith "not a valid type restrictions"
 
 let restrict = function
   | "vegan" -> Vegan
@@ -92,7 +101,7 @@ let parse_ingredients ing =
 let create json =
   {
     name = json |> member "name" |> to_string;
-    flavor = json |> member "flavor" |> to_string;
+    flavor = json |> member "flavor" |> to_string |> flavor_to_str;
     allergens =
       json |> member "allergens" |> to_list |> List.map to_string
       |> List.map allergy;

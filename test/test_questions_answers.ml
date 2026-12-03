@@ -4,18 +4,31 @@ open Recipebook
 (** [ans ()] is [Questions.to_answers] with default labels, so each test only
     has to name the label it is checking. *)
 let ans ?(flavor = "Sweet") ?(allergens = []) ?(restrict = [])
-    ?(time = "Under 1 hour") ?(serving = "4") () =
-  Questions.to_answers ~flavor ~allergens ~restrict ~time ~serving
+    ?(time = "Under 1 hour") ?(serving = "4") ?(occasion = []) () =
+  Questions.to_answers ~flavor ~allergens ~restrict ~time ~serving ~occasion
 
 let string_list = List.fold_left (fun acc s -> acc ^ "\"" ^ s ^ "\"; ") ""
 let print_list l = "[ " ^ string_list l ^ "]"
+
+(** [label_of options v] is the display label paired with [[v]] in [options],
+    so failure messages show e.g. ["Gluten"] instead of [<abstr>]. *)
+let label_of options v = fst (List.find (fun (_, vs) -> vs = [ v ]) options)
+
+let print_allergens l =
+  print_list (List.map (label_of Answers.allergens_options) l)
+
+let print_restricts l =
+  print_list (List.map (label_of Answers.restrict_options) l)
+
+let print_occasions l =
+  print_list (List.map (label_of Answers.occasion_options) l)
 
 (* ---------- Questions: what the user sees ---------- *)
 
 let question_tests =
   [
-    ( "there are 5 questions" >:: fun _ ->
-      assert_equal ~printer:string_of_int 5 (List.length Questions.questions) );
+    ( "there are 6 questions" >:: fun _ ->
+      assert_equal ~printer:string_of_int 6 (List.length Questions.questions) );
     ( "flavor choices come from Answers.flavor_options" >:: fun _ ->
       assert_equal ~printer:print_list
         [ "Sweet"; "Savory"; "No preference" ]
@@ -23,8 +36,8 @@ let question_tests =
     ( "allergen choices include None of these" >:: fun _ ->
       assert_equal ~printer:print_list
         [
-          "Gluten"; "Dairy"; "Eggs"; "Shellfish"; "Fish"; "Sesame"; "Nuts";
-          "None of these";
+          "Gluten"; "Dairy"; "Meat"; "Poultry"; "Eggs"; "Shellfish"; "Fish";
+          "Sesame"; "Nuts"; "Soy"; "None of these";
         ]
         (Questions.get_choices Questions.allergens_q) );
     ( "restriction choices include None of these" >:: fun _ ->
@@ -59,29 +72,29 @@ let to_answers_tests =
         ans ~flavor:"Savory" ~allergens:[ "Gluten"; "Nuts" ]
           ~restrict:[ "Vegan" ] ~time:"Under 2 hours" ~serving:"6" ()
       in
-      assert_equal Answers.Savory (Answers.get_flavor a);
-      assert_equal ~printer:print_list [ "gluten"; "nuts" ]
+      assert_equal (Some Recipe.Savory) (Answers.get_flavor a);
+      assert_equal ~printer:print_allergens [ Recipe.Gluten; Nuts ]
         (Answers.get_allergens a);
-      assert_equal ~printer:print_list [ "vegan" ] (Answers.get_restrict a);
+      assert_equal ~printer:print_restricts [ Recipe.Vegan ] (Answers.get_restrict a);
       assert_equal ~printer:string_of_int 120 (Answers.get_time a);
       assert_equal ~printer:string_of_int 6 (Answers.get_serving a) );
-    ( "No preference is Either" >:: fun _ ->
-      assert_equal Answers.Either
+    ( "No preference is None" >:: fun _ ->
+      assert_equal None
         (Answers.get_flavor (ans ~flavor:"No preference" ())) );
     (* allergens *)
     ( "allergens: None of these gives []" >:: fun _ ->
-      assert_equal ~printer:print_list []
+      assert_equal ~printer:print_allergens []
         (Answers.get_allergens (ans ~allergens:[ "None of these" ] ())) );
     ( "allergens: no boxes checked gives []" >:: fun _ ->
-      assert_equal ~printer:print_list []
+      assert_equal ~printer:print_allergens []
         (Answers.get_allergens (ans ~allergens:[] ())) );
     ( "allergens: None of these mixed with others adds nothing" >:: fun _ ->
-      assert_equal ~printer:print_list [ "dairy" ]
+      assert_equal ~printer:print_allergens [ Recipe.Dairy ]
         (Answers.get_allergens
            (ans ~allergens:[ "Dairy"; "None of these" ] ())) );
     ( "allergens: all seven, in order" >:: fun _ ->
-      assert_equal ~printer:print_list
-        [ "gluten"; "dairy"; "eggs"; "shellfish"; "fish"; "sesame"; "nuts" ]
+      assert_equal ~printer:print_allergens
+        [ Recipe.Gluten; Dairy; Eggs; Shellfish; Fish; Sesame; Nuts ]
         (Answers.get_allergens
            (ans
               ~allergens:
@@ -89,23 +102,23 @@ let to_answers_tests =
               ())) );
     (* restrictions *)
     ( "restrict: None of these gives []" >:: fun _ ->
-      assert_equal ~printer:print_list []
+      assert_equal ~printer:print_restricts []
         (Answers.get_restrict (ans ~restrict:[ "None of these" ] ())) );
     ( "restrict: no boxes checked gives []" >:: fun _ ->
-      assert_equal ~printer:print_list []
+      assert_equal ~printer:print_restricts []
         (Answers.get_restrict (ans ~restrict:[] ())) );
     ( "restrict: None of these mixed with others adds nothing" >:: fun _ ->
-      assert_equal ~printer:print_list [ "halal" ]
+      assert_equal ~printer:print_restricts [ Recipe.Halal ]
         (Answers.get_restrict (ans ~restrict:[ "Halal"; "None of these" ] ())) );
     ( "restrict: all four, in order" >:: fun _ ->
-      assert_equal ~printer:print_list
-        [ "kosher"; "vegan"; "vegetarian"; "halal" ]
+      assert_equal ~printer:print_restricts
+        [ Recipe.Kosher; Vegan; Vegetarian; Halal ]
         (Answers.get_restrict
            (ans ~restrict:[ "Kosher"; "Vegan"; "Vegetarian"; "Halal" ] ())) );
     ( "allergens and restrictions stay separate" >:: fun _ ->
       let a = ans ~allergens:[ "Eggs" ] ~restrict:[ "Kosher" ] () in
-      assert_equal ~printer:print_list [ "eggs" ] (Answers.get_allergens a);
-      assert_equal ~printer:print_list [ "kosher" ] (Answers.get_restrict a) );
+      assert_equal ~printer:print_allergens [ Recipe.Eggs ] (Answers.get_allergens a);
+      assert_equal ~printer:print_restricts [ Recipe.Kosher ] (Answers.get_restrict a) );
     (* time and servings *)
     ( "Doesn't matter is max_int" >:: fun _ ->
       assert_equal ~printer:string_of_int max_int
@@ -130,34 +143,32 @@ let answers_tests =
   [
     ( "make stores what it is given" >:: fun _ ->
       let a =
-        Answers.make ~flavor:Answers.Sweet ~allergens:[ "nuts" ]
-          ~restrict:[ "vegan" ] ~time:30 ~serving:2
+        Answers.make ~flavor:(Some Recipe.Sweet) ~allergens:[ Recipe.Nuts ]
+          ~restrict:[ Recipe.Vegan ] ~time:30 ~serving:2 ~occasion:[ Recipe.Party ]
       in
-      assert_equal Answers.Sweet (Answers.get_flavor a);
-      assert_equal [ "nuts" ] (Answers.get_allergens a);
-      assert_equal [ "vegan" ] (Answers.get_restrict a);
+      assert_equal (Some Recipe.Sweet) (Answers.get_flavor a);
+      assert_equal [ Recipe.Nuts ] (Answers.get_allergens a);
+      assert_equal [ Recipe.Vegan ] (Answers.get_restrict a);
       assert_equal 30 (Answers.get_time a);
-      assert_equal 2 (Answers.get_serving a) );
+      assert_equal 2 (Answers.get_serving a);
+      assert_equal [ Recipe.Party ] (Answers.get_occasion a) );
     ( "make rejects time 0" >:: fun _ ->
       assert_raises (Invalid_argument "Time must be positive") (fun () ->
-          Answers.make ~flavor:Answers.Sweet ~allergens:[] ~restrict:[] ~time:0
-            ~serving:1) );
+          Answers.make ~flavor:(Some Recipe.Sweet) ~allergens:[] ~restrict:[] ~time:0
+            ~serving:1 ~occasion:[]) );
     ( "make rejects serving 0" >:: fun _ ->
       assert_raises (Invalid_argument "Serving must be positive") (fun () ->
-          Answers.make ~flavor:Answers.Sweet ~allergens:[] ~restrict:[] ~time:30
-            ~serving:0) );
+          Answers.make ~flavor:(Some Recipe.Sweet) ~allergens:[] ~restrict:[] ~time:30
+            ~serving:0 ~occasion:[]) );
     ( "all time and serving options are positive" >:: fun _ ->
       List.iter
         (fun (label, n) -> assert_bool label (n > 0))
         (Answers.time_options @ Answers.serving_options) );
-    ( "allergen and restriction tags are lowercase, like the recipe JSON"
-    >:: fun _ ->
-      List.iter
-        (fun (label, tags) ->
-          List.iter
-            (fun t -> assert_equal ~msg:label (String.lowercase_ascii t) t)
-            tags)
-        (Answers.allergens_options @ Answers.restrict_options) );
+    ( "occasion labels map to occasions" >:: fun _ ->
+      assert_equal ~printer:print_occasions [ Recipe.Dessert; Party ]
+        (Answers.get_occasion (ans ~occasion:[ "Dessert"; "Party" ] ()));
+      assert_equal ~printer:print_occasions []
+        (Answers.get_occasion (ans ~occasion:[ "Doesn't matter" ] ())) );
   ]
 
 (* ---------- selections_to_answers: (question, labels) pairs -> answers ---- *)
@@ -165,13 +176,14 @@ let answers_tests =
 (** [sel ()] is a full selection with one entry per question, using the same
     defaults as [ans], so each test only names the selection it is checking. *)
 let sel ?(flavor = [ "Sweet" ]) ?(allergens = []) ?(restrict = [])
-    ?(time = [ "Under 1 hour" ]) ?(serving = [ "4" ]) () =
+    ?(time = [ "Under 1 hour" ]) ?(serving = [ "4" ]) ?(occasion = []) () =
   [
     (Questions.flavor_q, flavor);
     (Questions.allergens_q, allergens);
     (Questions.restrict_q, restrict);
     (Questions.time_q, time);
     (Questions.serving_q, serving);
+    (Questions.occasion_q, occasion);
   ]
 
 let selections_tests =
@@ -183,10 +195,10 @@ let selections_tests =
              ~restrict:[ "Halal" ] ~time:[ "Under 2 hours" ] ~serving:[ "6" ]
              ())
       in
-      assert_equal Answers.Savory (Answers.get_flavor a);
-      assert_equal ~printer:print_list [ "dairy"; "nuts" ]
+      assert_equal (Some Recipe.Savory) (Answers.get_flavor a);
+      assert_equal ~printer:print_allergens [ Recipe.Dairy; Nuts ]
         (Answers.get_allergens a);
-      assert_equal ~printer:print_list [ "halal" ] (Answers.get_restrict a);
+      assert_equal ~printer:print_restricts [ Recipe.Halal ] (Answers.get_restrict a);
       assert_equal ~printer:string_of_int 120 (Answers.get_time a);
       assert_equal ~printer:string_of_int 6 (Answers.get_serving a) );
     ( "gives the same answers as to_answers" >:: fun _ ->
@@ -210,21 +222,21 @@ let selections_tests =
         Questions.selections_to_answers
           (List.rev (sel ~flavor:[ "Savory" ] ~time:[ "Under 30 minutes" ] ()))
       in
-      assert_equal Answers.Savory (Answers.get_flavor a);
+      assert_equal (Some Recipe.Savory) (Answers.get_flavor a);
       assert_equal ~printer:string_of_int 30 (Answers.get_time a) );
     ( "nothing checked gives [] for both checkbox questions" >:: fun _ ->
       let a =
         Questions.selections_to_answers (sel ~allergens:[] ~restrict:[] ())
       in
-      assert_equal ~printer:print_list [] (Answers.get_allergens a);
-      assert_equal ~printer:print_list [] (Answers.get_restrict a) );
+      assert_equal ~printer:print_allergens [] (Answers.get_allergens a);
+      assert_equal ~printer:print_restricts [] (Answers.get_restrict a) );
     ( "None of these gives [] for both checkbox questions" >:: fun _ ->
       let a =
         Questions.selections_to_answers
           (sel ~allergens:[ "None of these" ] ~restrict:[ "None of these" ] ())
       in
-      assert_equal ~printer:print_list [] (Answers.get_allergens a);
-      assert_equal ~printer:print_list [] (Answers.get_restrict a) );
+      assert_equal ~printer:print_allergens [] (Answers.get_allergens a);
+      assert_equal ~printer:print_restricts [] (Answers.get_restrict a) );
     ( "works like Display: loop over questions, take each first choice"
     >:: fun _ ->
       (* Same shape Display builds: one pair per question in
@@ -238,8 +250,8 @@ let selections_tests =
         Questions.selections_to_answers
           (List.map (fun q -> (q, pick q)) Questions.questions)
       in
-      assert_equal Answers.Sweet (Answers.get_flavor a);
-      assert_equal ~printer:print_list [] (Answers.get_allergens a);
+      assert_equal (Some Recipe.Sweet) (Answers.get_flavor a);
+      assert_equal ~printer:print_allergens [] (Answers.get_allergens a);
       assert_equal ~printer:string_of_int 30 (Answers.get_time a);
       assert_equal ~printer:string_of_int 1 (Answers.get_serving a) );
     ( "two labels for a single-choice question raises" >:: fun _ ->

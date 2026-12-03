@@ -5,7 +5,7 @@
     "restrictions": [
         "halal"
     ],
-    "occasions": ["lunch", "dinner"],
+    "occasions": ["lunch", "dinner", "party"],
     "cooking_time_min": 30,
     "servings": 2,
     "ingredients": {
@@ -113,5 +113,6 @@
         "Toss for about 1.5 minutes until the noodles absorb the sauce",
         "Add the garlic chives and half the peanuts, toss briefly, and remove from heat",
         "Serve immediately topped with the remaining peanuts, with lime wedges, (optional) chili, and extra bean sprouts on the side"
-    ]
+    ],
+    "source": "https://www.recipetineats.com/chicken-pad-thai/"
 }
