@@ -1,6 +1,5 @@
 (** Filters and scores lists of recipes based on user's criteria *)
 
-(* TO-DO: MS3 - Implement post-ranking adjustments, vary weighting for more important attributes (ex: preferring faster prep time) *)
 (* Questionable design choice (finalize for MS3): When user inputs additional preferences/restrictions after initial ranking, clients to scoring are responsible for calling the right methods to re-compute everything? *)
 
 type scored_recipe
@@ -18,9 +17,11 @@ type score_weights
 
 val filter : Answers.answers -> Recipe.recipe list -> Recipe.recipe list
 (** [filter responses recipes] removes all recipes in [recipes] that contain one
-    or more of the allergens in the provided [responses] or fail to satisfy all of their restrictions. *)
+    or more of the allergens in the provided [responses] or fail to satisfy all
+    of their restrictions. *)
 
-val rank : score_weights -> Answers.answers -> Recipe.recipe list -> scored_recipe list
+val rank :
+  score_weights -> Answers.answers -> Recipe.recipe list -> scored_recipe list
 (** [rank responses recipes] ranks the recipes in [recipes] based on how well
     they fit the user's preferences in [responses]. Requires that all inputted
     recipes do not violate the user's dietary restrictions. Returns the recipes
@@ -36,4 +37,6 @@ val explain_score : scored_recipe -> string
 (** [explain_score scored] returns the reason for the recipe's score *)
 
 val init_weights : int -> int -> int -> score_weights
-(** [init_weights flavor_weight time_weight occasion_weight] creates a new set of category weights to be used during scoring. Assumes that flavor_weight, time_weight, and occasion_weight are non-negative integers. *)
+(** [init_weights flavor_weight time_weight occasion_weight] creates a new set
+    of category weights to be used during scoring. Assumes that flavor_weight,
+    time_weight, and occasion_weight are non-negative integers. *)

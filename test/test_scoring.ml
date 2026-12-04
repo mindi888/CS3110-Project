@@ -4,7 +4,7 @@ open Recipebook
 (* --------------- LOAD ALL RECIPES FOR LATER USE ------------------------ *)
 let recipes = Recipe.load_all "../data"
 
-(* --------------- HELPER METHODS FOR RECIPE INDEXING & SCORING  ---------- *)
+(* --------------- HELPER METHODS FOR RECIPE INDEXING & SCORING ---------- *)
 let get_recipe name = List.find (fun r -> Recipe.get_name r = name) recipes
 
 let check_scores (recipe, score, explanation) scored =
@@ -43,7 +43,8 @@ let no_allergens_or_restrict _ =
 
 let free_of_allergens _ =
   let answers =
-    Answers.make ~flavor:(Some Recipe.Sweet) ~allergens:[ Recipe.Gluten; Recipe.Fish ]
+    Answers.make ~flavor:(Some Recipe.Sweet)
+      ~allergens:[ Recipe.Gluten; Recipe.Fish ]
       ~restrict:[] ~time:30 ~serving:2 ~occasion:[]
   in
   let cheesecake = get_recipe "Blender Cheesecake" in
@@ -52,7 +53,8 @@ let free_of_allergens _ =
 
 let allergen_found_only _ =
   let answers =
-    Answers.make ~flavor:(Some Recipe.Sweet) ~allergens:[ Recipe.Gluten; Recipe.Fish ]
+    Answers.make ~flavor:(Some Recipe.Sweet)
+      ~allergens:[ Recipe.Gluten; Recipe.Fish ]
       ~restrict:[] ~time:30 ~serving:2 ~occasion:[]
   in
   let matcha = get_recipe "Matcha Cookies" in
@@ -85,8 +87,10 @@ let restriction_violated _ =
 
 let recipe_list_okay _ =
   let answers =
-    Answers.make ~flavor:(Some Recipe.Sweet) ~allergens:[ Recipe.Fish; Recipe.Shellfish ]
-      ~restrict:[ Recipe.Halal; Recipe.Vegetarian ] ~time:30 ~serving:2 ~occasion:[]
+    Answers.make ~flavor:(Some Recipe.Sweet)
+      ~allergens:[ Recipe.Fish; Recipe.Shellfish ]
+      ~restrict:[ Recipe.Halal; Recipe.Vegetarian ]
+      ~time:30 ~serving:2 ~occasion:[]
   in
   let kale = get_recipe "Kale Side Dish" in
   let rice = get_recipe "Fried Rice" in
@@ -119,7 +123,8 @@ let allergen_and_restrict_violated _ =
 let ignore_preferences _ =
   let answers =
     Answers.make ~flavor:(Some Recipe.Savory) ~allergens:[ Recipe.Dairy ]
-      ~restrict:[ Recipe.Vegan ] ~time:60 ~serving:8 ~occasion:[ Recipe.Breakfast ]
+      ~restrict:[ Recipe.Vegan ] ~time:60 ~serving:8
+      ~occasion:[ Recipe.Breakfast ]
   in
   let kale = get_recipe "Kale Side Dish" in
   let rice = get_recipe "Fried Rice" in
@@ -129,19 +134,23 @@ let ignore_preferences _ =
 
 let single_allergen_drop _ =
   let answers =
-    Answers.make ~flavor:(Some Recipe.Savory) ~allergens:[ Recipe.Dairy ] ~restrict:[]
-      ~time:60 ~serving:8 ~occasion:[]
+    Answers.make ~flavor:(Some Recipe.Savory) ~allergens:[ Recipe.Dairy ]
+      ~restrict:[] ~time:60 ~serving:8 ~occasion:[]
   in
   let cheesecake = get_recipe "Blender Cheesecake" in
   let filtered = Scoring.filter answers [ cheesecake ] in
   assert_equal [] filtered
 
 (* --------------------- BEGINNING OF RANKING TESTS ------------------------ *)
-(* 
-  MS2 TESTS - NOT INCLUDING MS3 ADDITIONS: Scoring is entirely based on flavor and cook time - all occasion information is omitted (weight = 0) 
-  NOTE: Tests and expected outputs were altered during MS3 work period to account for new variants, an updated scoring system with equal weights in the flavor and scoring categories, advanced time scoring, and a new message format.
-*)
-(*                   SCORING TESTS: FLAVOR AND TIME ONLY                     *)
+
+(* MS2 TESTS - NOT INCLUDING MS3 ADDITIONS: Scoring is entirely based on flavor 
+  and cook time - all occasion information is omitted (weight = 0) 
+  NOTE: Tests and expected outputs were altered during MS3 work period to 
+  account for new variants, an updated scoring system with equal weights in the 
+  flavor and scoring categories, advanced time scoring, and a new message 
+  format. *)
+
+(* ----------------- SCORING TESTS: FLAVOR AND TIME ONLY ------------------- *)
 
 let empty_list _ =
   let answers =
@@ -153,8 +162,8 @@ let empty_list _ =
 
 let recipe_zero_score _ =
   let answers =
-    Answers.make ~flavor:(Some Recipe.Savory) ~allergens:[] ~restrict:[] ~time:30
-      ~serving:2 ~occasion:[]
+    Answers.make ~flavor:(Some Recipe.Savory) ~allergens:[] ~restrict:[]
+      ~time:30 ~serving:2 ~occasion:[]
   in
   let matcha = get_recipe "Matcha Cookies" in
   let ranked = Scoring.rank ms2_weights answers [ matcha ] in
@@ -163,7 +172,10 @@ let recipe_zero_score _ =
       assert_failure "The ranking of a single-recipe list should have length 1"
   | [ scored ] ->
       check_scores
-        (matcha, 0, "Does not match flavor preference | Cook time over 30 minutes | No occasions specified")
+        ( matcha,
+          0,
+          "Does not match flavor preference | Cook time over 30 minutes | No \
+           occasions specified" )
         scored
   | _ ->
       assert_failure "The ranking of a single-recipe list should have length 1"
@@ -180,15 +192,17 @@ let yes_flavor_no_time _ =
       assert_failure "The ranking of a single-recipe list should have length 1"
   | [ scored ] ->
       check_scores
-        (matcha, 50, "Sweet | Cook time over 30 minutes | No occasions specified")
+        ( matcha,
+          50,
+          "Sweet | Cook time over 30 minutes | No occasions specified" )
         scored
   | _ ->
       assert_failure "The ranking of a single-recipe list should have length 1"
 
 let no_flavor_yes_time _ =
   let answers =
-    Answers.make ~flavor:(Some Recipe.Savory) ~allergens:[] ~restrict:[] ~time:60
-      ~serving:2 ~occasion:[]
+    Answers.make ~flavor:(Some Recipe.Savory) ~allergens:[] ~restrict:[]
+      ~time:60 ~serving:2 ~occasion:[]
   in
   let matcha = get_recipe "Matcha Cookies" in
   let ranked = Scoring.rank ms2_weights answers [ matcha ] in
@@ -199,15 +213,16 @@ let no_flavor_yes_time _ =
       check_scores
         ( matcha,
           60,
-          "Does not match flavor preference | Finishes cooking in 35 minutes | No occasions specified" )
+          "Does not match flavor preference | Finishes cooking in 35 minutes | \
+           No occasions specified" )
         scored
   | _ ->
       assert_failure "The ranking of a single-recipe list should have length 1"
 
 let no_flavor_exact_time _ =
   let answers =
-    Answers.make ~flavor:(Some Recipe.Savory) ~allergens:[] ~restrict:[] ~time:35
-      ~serving:2 ~occasion:[]
+    Answers.make ~flavor:(Some Recipe.Savory) ~allergens:[] ~restrict:[]
+      ~time:35 ~serving:2 ~occasion:[]
   in
   let matcha = get_recipe "Matcha Cookies" in
   let ranked = Scoring.rank ms2_weights answers [ matcha ] in
@@ -218,7 +233,8 @@ let no_flavor_exact_time _ =
       check_scores
         ( matcha,
           50,
-          "Does not match flavor preference | Finishes cooking in 35 minutes | No occasions specified" )
+          "Does not match flavor preference | Finishes cooking in 35 minutes | \
+           No occasions specified" )
         scored
   | _ ->
       assert_failure "The ranking of a single-recipe list should have length 1"
@@ -235,15 +251,17 @@ let flavor_and_time_match _ =
       assert_failure "The ranking of a single-recipe list should have length 1"
   | [ scored ] ->
       check_scores
-        (matcha, 110, "Sweet | Finishes cooking in 35 minutes | No occasions specified")
+        ( matcha,
+          110,
+          "Sweet | Finishes cooking in 35 minutes | No occasions specified" )
         scored
   | _ ->
       assert_failure "The ranking of a single-recipe list should have length 1"
 
 let no_flavor_preference _ =
   let answers =
-    Answers.make ~flavor:None ~allergens:[] ~restrict:[] ~time:60
-      ~serving:2 ~occasion:[]
+    Answers.make ~flavor:None ~allergens:[] ~restrict:[] ~time:60 ~serving:2
+      ~occasion:[]
   in
   let matcha = get_recipe "Matcha Cookies" in
   let rice = get_recipe "Fried Rice" in
@@ -256,7 +274,10 @@ let no_flavor_preference _ =
           "The ranking of a single-recipe list should have length 1"
     | [ scored ] ->
         check_scores
-          (matcha, 60, "No flavor preference specified | Finishes cooking in 35 minutes | No occasions specified")
+          ( matcha,
+            60,
+            "No flavor preference specified | Finishes cooking in 35 minutes | \
+             No occasions specified" )
           scored
     | _ ->
         assert_failure
@@ -267,17 +288,20 @@ let no_flavor_preference _ =
       assert_failure "The ranking of a single-recipe list should have length 1"
   | [ scored ] ->
       check_scores
-        (rice, 68, "No flavor preference specified | Finishes cooking in 15 minutes | No occasions specified")
+        ( rice,
+          68,
+          "No flavor preference specified | Finishes cooking in 15 minutes | \
+           No occasions specified" )
         scored
   | _ ->
       assert_failure "The ranking of a single-recipe list should have length 1"
 
-(*                RANKING TESTS: FLAVOR AND TIME SCORING ONLY                *)
+(* -------------- RANKING TESTS: FLAVOR AND TIME SCORING ONLY -------------- *)
 
 let independent_scores _ =
   let answers =
-    Answers.make ~flavor:(Some Recipe.Savory) ~allergens:[] ~restrict:[] ~time:35
-      ~serving:2 ~occasion:[]
+    Answers.make ~flavor:(Some Recipe.Savory) ~allergens:[] ~restrict:[]
+      ~time:35 ~serving:2 ~occasion:[]
   in
   let matcha = get_recipe "Matcha Cookies" in
   let rice = get_recipe "Fried Rice" in
@@ -288,25 +312,29 @@ let independent_scores _ =
       assert_failure "The ranking of a three-recipe list should have length 3"
   | [ scored_rice; scored_matcha; scored_cheesecake ] ->
       check_scores
-        (rice, 114, "Savory | Finishes cooking in 15 minutes | No occasions specified")
+        ( rice,
+          114,
+          "Savory | Finishes cooking in 15 minutes | No occasions specified" )
         scored_rice;
       check_scores
         ( matcha,
           50,
-          "Does not match flavor preference | Finishes cooking in 35 minutes | No occasions specified" )
+          "Does not match flavor preference | Finishes cooking in 35 minutes | \
+           No occasions specified" )
         scored_matcha;
       check_scores
         ( cheesecake,
           0,
-          "Does not match flavor preference | Cook time over 35 minutes | No occasions specified" )
+          "Does not match flavor preference | Cook time over 35 minutes | No \
+           occasions specified" )
         scored_cheesecake
   | _ ->
       assert_failure "The ranking of a three-recipe list should have length 3"
 
 let both_zero _ =
   let answers =
-    Answers.make ~flavor:(Some Recipe.Savory) ~allergens:[] ~restrict:[] ~time:30
-      ~serving:2 ~occasion:[]
+    Answers.make ~flavor:(Some Recipe.Savory) ~allergens:[] ~restrict:[]
+      ~time:30 ~serving:2 ~occasion:[]
   in
   let matcha = get_recipe "Matcha Cookies" in
   let cheesecake = get_recipe "Blender Cheesecake" in
@@ -315,10 +343,16 @@ let both_zero _ =
   | [] -> assert_failure "The ranking of a two-recipe list should have length 2"
   | [ scored_matcha; scored_cheesecake ] ->
       check_scores
-        (matcha, 0, "Does not match flavor preference | Cook time over 30 minutes | No occasions specified")
+        ( matcha,
+          0,
+          "Does not match flavor preference | Cook time over 30 minutes | No \
+           occasions specified" )
         scored_matcha;
       check_scores
-        ( cheesecake, 0, "Does not match flavor preference | Cook time over 30 minutes | No occasions specified" )
+        ( cheesecake,
+          0,
+          "Does not match flavor preference | Cook time over 30 minutes | No \
+           occasions specified" )
         scored_cheesecake
   | _ -> assert_failure "The ranking of a two-recipe list should have length 2"
 
@@ -334,17 +368,22 @@ let both_one _ =
   | [] -> assert_failure "The ranking of a two-recipe list should have length 2"
   | [ scored_matcha; scored_pad ] ->
       check_scores
-        (matcha, 50, "Sweet | Cook time over 30 minutes | No occasions specified")
+        ( matcha,
+          50,
+          "Sweet | Cook time over 30 minutes | No occasions specified" )
         scored_matcha;
       check_scores
-        (pad_thai, 50, "Does not match flavor preference | Finishes cooking in 30 minutes | No occasions specified")
+        ( pad_thai,
+          50,
+          "Does not match flavor preference | Finishes cooking in 30 minutes | \
+           No occasions specified" )
         scored_pad
   | _ -> assert_failure "The ranking of a two-recipe list should have length 2"
 
 let first_score_better _ =
   let answers =
-    Answers.make ~flavor:(Some Recipe.Savory) ~allergens:[] ~restrict:[] ~time:30
-      ~serving:2 ~occasion:[]
+    Answers.make ~flavor:(Some Recipe.Savory) ~allergens:[] ~restrict:[]
+      ~time:30 ~serving:2 ~occasion:[]
   in
   let matcha = get_recipe "Matcha Cookies" in
   let rice = get_recipe "Fried Rice" in
@@ -353,17 +392,22 @@ let first_score_better _ =
   | [] -> assert_failure "The ranking of a two-recipe list should have length 2"
   | [ scored_rice; scored_matcha ] ->
       check_scores
-        (rice, 112, "Savory | Finishes cooking in 15 minutes | No occasions specified")
+        ( rice,
+          112,
+          "Savory | Finishes cooking in 15 minutes | No occasions specified" )
         scored_rice;
       check_scores
-        (matcha, 0, "Does not match flavor preference | Cook time over 30 minutes | No occasions specified")
+        ( matcha,
+          0,
+          "Does not match flavor preference | Cook time over 30 minutes | No \
+           occasions specified" )
         scored_matcha
   | _ -> assert_failure "The ranking of a two-recipe list should have length 2"
 
 let second_score_better _ =
   let answers =
-    Answers.make ~flavor:(Some Recipe.Savory) ~allergens:[] ~restrict:[] ~time:30
-      ~serving:2 ~occasion:[]
+    Answers.make ~flavor:(Some Recipe.Savory) ~allergens:[] ~restrict:[]
+      ~time:30 ~serving:2 ~occasion:[]
   in
   let matcha = get_recipe "Matcha Cookies" in
   let rice = get_recipe "Fried Rice" in
@@ -372,17 +416,22 @@ let second_score_better _ =
   | [] -> assert_failure "The ranking of a two-recipe list should have length 2"
   | [ scored_rice; scored_matcha ] ->
       check_scores
-        (rice, 112, "Savory | Finishes cooking in 15 minutes | No occasions specified")
+        ( rice,
+          112,
+          "Savory | Finishes cooking in 15 minutes | No occasions specified" )
         scored_rice;
       check_scores
-        (matcha, 0, "Does not match flavor preference | Cook time over 30 minutes | No occasions specified")
+        ( matcha,
+          0,
+          "Does not match flavor preference | Cook time over 30 minutes | No \
+           occasions specified" )
         scored_matcha
   | _ -> assert_failure "The ranking of a two-recipe list should have length 2"
 
 let some_same_scores _ =
   let answers =
-    Answers.make ~flavor:(Some Recipe.Savory) ~allergens:[] ~restrict:[] ~time:30
-      ~serving:2 ~occasion:[]
+    Answers.make ~flavor:(Some Recipe.Savory) ~allergens:[] ~restrict:[]
+      ~time:30 ~serving:2 ~occasion:[]
   in
   let matcha = get_recipe "Matcha Cookies" in
   let rice = get_recipe "Fried Rice" in
@@ -392,13 +441,20 @@ let some_same_scores _ =
   | [] -> assert_failure "The ranking of a two-recipe list should have length 3"
   | [ scored_rice; scored_tomato; scored_matcha ] ->
       check_scores
-        (rice, 112, "Savory | Finishes cooking in 15 minutes | No occasions specified")
+        ( rice,
+          112,
+          "Savory | Finishes cooking in 15 minutes | No occasions specified" )
         scored_rice;
       check_scores
-        (tomato, 112, "Savory | Finishes cooking in 15 minutes | No occasions specified")
+        ( tomato,
+          112,
+          "Savory | Finishes cooking in 15 minutes | No occasions specified" )
         scored_tomato;
       check_scores
-        (matcha, 0, "Does not match flavor preference | Cook time over 30 minutes | No occasions specified")
+        ( matcha,
+          0,
+          "Does not match flavor preference | Cook time over 30 minutes | No \
+           occasions specified" )
         scored_matcha
   | _ -> assert_failure "The ranking of a two-recipe list should have length 3"
 
@@ -414,10 +470,15 @@ let same_category_weights _ =
   | [] -> assert_failure "The ranking of a two-recipe list should have length 2"
   | [ scored_chicken; scored_cheesecake ] ->
       check_scores
-        (chicken, 50, "Does not match flavor preference | Finishes cooking in 35 minutes | No occasions specified")
+        ( chicken,
+          50,
+          "Does not match flavor preference | Finishes cooking in 35 minutes | \
+           No occasions specified" )
         scored_chicken;
       check_scores
-        (cheesecake, 50, "Sweet | Cook time over 35 minutes | No occasions specified")
+        ( cheesecake,
+          50,
+          "Sweet | Cook time over 35 minutes | No occasions specified" )
         scored_cheesecake
   | _ -> assert_failure "The ranking of a two-recipe list should have length 2"
 
@@ -446,7 +507,6 @@ let filter_tests_suite =
           list with one recipe that satisfies but not all restrictions drops \
           the recipe" >:: restriction_violated;
 
-
          "Filtering with both allergens, restrictions, and a recipe list that \
           meets all criteria returns the entire list" >:: recipe_list_okay;
          "Filtering with allergens, restrictions, and a recipe list where one \
@@ -461,8 +521,11 @@ let filter_tests_suite =
           met by the user" >:: single_allergen_drop;
        ]
 
-let rank_tests_suite =
-  "Ranking test suite"
+let rank_tests_ms2_suite =
+  "Ranking test suite for MS2. Includes basic scoring tests and validates the \
+   order of recipes after ranking is performed. All tests in this suite are \
+   designed to only use flavor and cook time in scoring, with the weight of \
+   the occasion category set to 0."
   >::: [
          "Ranking an empty recipe list should return the empty list"
          >:: empty_list;
@@ -473,23 +536,25 @@ let rank_tests_suite =
           return a single-element list with a score of 50 and the proper \
           explanation" >:: yes_flavor_no_time;
          "Ranking a single recipe with no flavor match but with a time match \
-          should return a single-element list with the appropriate score and the proper \
-          explanation" >:: no_flavor_yes_time;
+          should return a single-element list with the appropriate score and \
+          the proper explanation" >:: no_flavor_yes_time;
          "A single recipe with no flavor match and an exact time match should \
-          have a score of 50 and the proper explanation" >:: no_flavor_exact_time;
+          have a score of 50 and the proper explanation"
+         >:: no_flavor_exact_time;
          "A single recipe with both a flavor match and a time match should \
           have a score of at least 100 with the proper explanation"
          >:: flavor_and_time_match;
          "A flavor preference of 'Either' gives both savory and sweet recipes \
-          a flavor score of 0 with the proper explanation" >:: no_flavor_preference;
-
-         "Ranking a list of three recipes that satisfy none, one, or both of the user's preferences should produce \
-          the correct score and explanation for each recipe"
-         >:: independent_scores;
+          a flavor score of 0 with the proper explanation"
+         >:: no_flavor_preference;
+         
+         "Ranking a list of three recipes that satisfy none, one, or both of \
+          the user's preferences should produce the correct score and \
+          explanation for each recipe" >:: independent_scores;
          "Ranking two recipes that both get a score of 0 should return the \
           scored recipes in the same order they were passed in, with the \
           correct explanations" >:: both_zero;
-         "Ranking two recipes that both get a score of 1 should return the \
+         "Ranking two recipes that both get the same score should return the \
           scored recipes in the same order they were passed in, with the \
           correct explanations" >:: both_one;
          "If the first recipe has a higher score than the second, the scored \
@@ -501,14 +566,10 @@ let rank_tests_suite =
          "If two recipes have the same score, they are listed consecutively in \
           the returned list, ordered correctly relative to the other recipes, \
           and have the correct scores/explanations" >:: some_same_scores;
-         "Ranking two recipes that both get a score of 1 but for different \
+         "Ranking two recipes that both get a score of 50 but for different \
           reasons should return the recipes in the same order they were passed \
           in, with the correct explanations" >:: same_category_weights;
        ]
 
-
-let _ = run_test_tt_main ("Tests" >::: 
-  [ 
-    filter_tests_suite; 
-    rank_tests_suite 
-  ])
+let _ =
+  run_test_tt_main ("Tests" >::: [ filter_tests_suite; rank_tests_ms2_suite ])
