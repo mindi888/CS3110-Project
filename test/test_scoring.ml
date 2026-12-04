@@ -4,13 +4,15 @@ open Recipebook
 (* --------------- LOAD ALL RECIPES FOR LATER USE ------------------------ *)
 let recipes = Recipe.load_all "../data"
 
-(* --------------- HELPER METHODS FOR RECIPE INDEXING ---------------------- *)
+(* --------------- HELPER METHODS FOR RECIPE INDEXING & SCORING  ---------- *)
 let get_recipe name = List.find (fun r -> Recipe.get_name r = name) recipes
 
 let check_scores (recipe, score, explanation) scored =
   assert_equal recipe (Scoring.get_recipe scored);
   assert_equal score (Scoring.get_score scored);
   assert_equal explanation (Scoring.explain_score scored)
+
+let ms2_weights = Scoring.init_weights 1 1 1
 
 (* --------------- BEGINNING OF FILTERING TESTS ---------------------------- *)
 
@@ -117,7 +119,7 @@ let allergen_and_restrict_violated _ =
 let ignore_preferences _ =
   let answers =
     Answers.make ~flavor:(Some Recipe.Savory) ~allergens:[ Recipe.Dairy ]
-      ~restrict:[ Recipe.Vegan ] ~time:60 ~serving:8 ~occasion:[]
+      ~restrict:[ Recipe.Vegan ] ~time:60 ~serving:8 ~occasion:[ Recipe.Breakfast ]
   in
   let kale = get_recipe "Kale Side Dish" in
   let rice = get_recipe "Fried Rice" in
@@ -134,8 +136,8 @@ let single_allergen_drop _ =
   let filtered = Scoring.filter answers [ cheesecake ] in
   assert_equal [] filtered
 
-(* ------------------ BEGINNING OF RANKING TESTS --------------------------- *)
-
+(* ---------- BEGINNING OF RANKING TESTS (EQUAL CATEGORY WEIGHTS) ----------- *)
+(* MS2: Scoring is entirely based on flavor and cook time - all occasion information is omitted (weight = 0) *)
 let empty_list _ =
   let answers =
     Answers.make ~flavor:(Some Recipe.Sweet) ~allergens:[] ~restrict:[] ~time:30
