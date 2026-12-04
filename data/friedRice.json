@@ -7,10 +7,10 @@
     "servings": 4, 
     "ingredients": {
         "Rice": [
-        {"item": "oil", "amount": 0.25, "unit": "Cups"},
-        {"item": "cooked rice", "amount": 4, "unit": "Cups"},
+        {"item": "oil", "amount": 0.25, "unit": "Cup"},
+        {"item": "cooked rice", "amount": 4, "unit": "Cup"},
         {"item": "garlic", "amount": 4, "unit": "Cloves"},
-        {"item": "fresh or frozen vegatables", "amount": 2, "unit": "Cups"},
+        {"item": "fresh or frozen vegatables", "amount": 2, "unit": "Cup"},
         {"item": "salt", "amount": 1, "unit": "TSP"},
         {"item": "pepper", "amount": 1, "unit": "TSP"}],
         "Optional Toppings": [

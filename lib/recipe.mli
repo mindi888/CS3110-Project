@@ -3,10 +3,6 @@
 type recipe
 (**Type representation of a recipe *)
 
-type flavor =
-  | Sweet
-  | Savory
-
 type restrictions =
   | Vegan
   | Vegetarian
@@ -53,7 +49,7 @@ val load_all : string -> recipe list
 val get_name : recipe -> string
 (** [get_name r] returns the name of the recipe [r]*)
 
-val get_flavor : recipe -> flavor
+val get_flavor : recipe -> string
 (** [get_flavor r] returns the flavor of the recipe [r], sweet or savory*)
 
 val get_allergens : recipe -> allergens list
@@ -81,3 +77,5 @@ val get_ing : recipe -> (string * ingredient list) list
 val get_directions : recipe -> string list
 (** [get_directions r] returns a string list of all the instructions in
     chronological order*)
+
+val scale: (ingredient -> float) -> ingredient
