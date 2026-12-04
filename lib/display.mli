@@ -2,7 +2,7 @@ val welcome : unit -> unit
 (** [welcome ()] prints the welcome message at the top of the program. It takes
     nothing and returns nothing. It only prints. *)
 
-val collect_answers : unit -> Answers.answers
+val collect_answers : string -> Answers.answers
 (** [collect_answers ()] asks the user all recipe preference questions, creates
     an [Answers.answers] value from their responses, and gives the user the
     option to save those answers as their preferences. Returns the answers

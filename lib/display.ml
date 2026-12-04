@@ -106,29 +106,54 @@ let rec ask_yes_no prompt =
           print_endline "Please type y or n.";
           ask_yes_no prompt)
 
-let collect_answers () =
+let get_username () =
+  print_string "Enter username: ";
+  flush stdout;
+  match read_line_opt () with
+  | None -> exit 0
+  | Some username ->
+      Database.get_or_create_user username;
+      username
+
+let collect_answers username =
   let allergens = ask_multi Questions.allergens_q Answers.allergens_options in
   let flavor = ask_single Questions.flavor_q Answers.flavor_options in
   let restrict = ask_multi Questions.restrict_q Answers.restrict_options in
   let time = ask_single Questions.time_q Answers.time_options in
   let serving = ask_single Questions.serving_q Answers.serving_options in
   let occasion = ask_multi Questions.occasion_q Answers.occasion_options in
+
   let answers =
     Answers.make ~flavor ~restrict ~time ~serving ~allergens ~occasion
   in
 
   if ask_yes_no "Save these answers as your preferences? (y/n): " then (
-    Preferences.save "preferences.dat" answers;
+    Database.save_preferences username answers;
     print_endline "Preferences saved.");
 
   answers
 
+let delete_account username =
+  if
+    ask_yes_no
+      "Are you sure you want to delete your account and saved preferences? \
+       (y/n): "
+  then (
+    Database.delete_user username;
+    print_endline "Account deleted.";
+    true)
+  else false
+
 let final_answers () =
-  match Preferences.load "preferences.dat" with
-  | None -> collect_answers ()
+  Database.create_tables ();
+
+  let username = get_username () in
+
+  match Database.load_preferences username with
+  | None -> collect_answers username
   | Some saved ->
       if ask_yes_no "Use your saved preferences? (y/n): " then saved
-      else collect_answers ()
+      else collect_answers username
 
 (* Temporary: names only, since Recipe exposes only get_name for now. *)
 let show_recipe_names rs =
