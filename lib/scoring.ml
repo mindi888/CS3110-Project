@@ -69,18 +69,19 @@ let filter responses recipes =
     [rec_flavor], returning a numerical score and reason for the score. *)
 let score_flavor resp_flavor rec_flavor =
   match (resp_flavor, rec_flavor) with
-  | None, _ -> (0.0, "")
-  | Some Recipe.Sweet, Recipe.Sweet | Some Recipe.Savory, Recipe.Savory ->
-      (100.0, "Matches preferred flavor")
+  | None, _ -> (0.0, "No flavor preference specified")
+  | Some Recipe.Sweet, Recipe.Sweet -> (100.0, "Sweet")
+  | Some Recipe.Savory, Recipe.Savory ->
+      (100.0, "Savory")
   | Some Recipe.Sweet, _ | Some Recipe.Savory, _ ->
-      (0.0, "Does not match preferred flavor")
+      (0.0, "Does not match flavor preference")
 
 (** [score_time_adv resp_time rec_time] compares [resp_time] and [rec_time], returning a numerical score between 0 to 1.5 inclusive and a reason for the score. Recipes that meet or go below [resp_time] are automatically awarded 1 point, while recipes that fail to meet it are given 0 points. Bonus points (up to 0.5) are awarded to recipes that meet the criteria depending on how fast their cook times are. *)
 let score_time_adv resp_time rec_time =
-  if resp_time = max_int then (0.0, "") else
+  if resp_time = max_int then (0.0, "No time preference specified") else
   if rec_time <= resp_time then
     let score_bonus = 50.0 *. (float_of_int (resp_time - rec_time)) /. float_of_int resp_time in
-    (100.0 +. score_bonus, Printf.sprintf "%d minutes under the cook time constraint" (resp_time - rec_time))
+    (100.0 +. score_bonus, Printf.sprintf "Finishes cooking in %d minutes" rec_time)
   else (0.0, Printf.sprintf "Cook time over %d minutes" resp_time)
 
 (*
@@ -103,11 +104,14 @@ let get_occasion_str = function
 
 (** [score_occ resp_occ rec_occ] compares [resp_occ] and [rec_occ], returning a numerical score of 0 if the requested occasions are not found in [rec_occ] and a score of 100 if at least one of the requested occasions are found in [rec_occ], and a reason for the score*)
 let score_occ resp_occ rec_occ =
+  match resp_occ with
+  | [] -> (0.0, "No occasions specified")
+  | _::_ ->
   (* Filter out the occasions in [rec_occ] that match the requested occasions in [resp_occ]. *)
   let match_list = List.filter_map (fun occ -> if List.mem occ rec_occ then Some (get_occasion_str occ) else None) resp_occ in
   match match_list with
-  | [] -> (0.0, "")
-  | h :: t -> let full_reason = "Works for " ^ String.concat "," match_list in
+  | [] -> (0.0, "Does not meet specified occasions")
+  | _::_ -> let full_reason = "Works for " ^ String.concat "," match_list in
   (100.0, full_reason)
 
 (** [score_and_explain responses recipe] tabulates the score for a single
@@ -124,14 +128,14 @@ let score_and_explain weights responses recipe =
   in
   (* Calculated weighted scores for flavor, time, and occasion *)
   let flavor_weighted = float_of_int weights.flavor_weight *. flavor_score in
-  let time_weighted = float_of_int weights.cook_time_weight *. flavor_score in
-  let occ_weighted = float_of_int weights.occasion_weight *. flavor_score in
+  let time_weighted = float_of_int weights.cook_time_weight *. time_score in
+  let occ_weighted = float_of_int weights.occasion_weight *. occ_score in
   let weighted_score = int_of_float ((flavor_weighted +. time_weighted +. occ_weighted) /. (float_of_int (weights.flavor_weight + weights.cook_time_weight + weights.occasion_weight))) in
   (* Create and return scored recipe *)
   {
     recipe;
     score = weighted_score;
-    reason = flavor_reason ^ ", " ^ time_reason ^ ", " ^ occ_reason;
+    reason = flavor_reason ^ " | " ^ time_reason ^ " | " ^ occ_reason;
   }
 
 (** [rank recipes responses] ranks the recipes in [recipes] based on how well
