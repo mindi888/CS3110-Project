@@ -1,0 +1,3 @@
+To run the backend, install the needed packages with sudo apt update, sudo apt install -y libsqlite3-dev, and opam install dream yojson lwt sqlite3 js_of_ocaml js_of_ocaml-ppx. After that, run eval $(opam env), then dune build, and start the backend with dune exec bin/server.exe. Leave that terminal running while using the website. In another terminal, open the frontend with open _build/default/public/index.html on Mac or xdg-open _build/default/public/index.html on Linux. The users.db database should create itself automatically when the backend starts. 
+
+*** If you want to run everything from one terminal, start the backend in the background withndune exec bin/server.exe &. Then open the frontend from the same terminal with open _build/default/public/index.html.

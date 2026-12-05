@@ -6,7 +6,7 @@ val welcome : unit -> unit
     an [Answers.answers] value from their responses, and gives the user the
     option to save those answers as their preferences. Returns the answers
     selected by the user. *)
-val collect_answers : unit -> Answers.answers
+val collect_answers : string -> Answers.answers
 
 (** [final_answers ()] checks whether saved preferences exist.
 
@@ -29,3 +29,25 @@ val show_scored_recipes : Scoring.scored_recipe list -> unit
 (** [ask_restart ()] asks "Start over?" and returns [true] for yes, [false] for
     no. It keeps asking until the user types y or n. *)
 val ask_restart : unit -> bool
+
+val format_amount : Recipe.ingredient -> float -> string
+(** [format_amount ing s] is [ing]'s amount and unit after
+    [Recipe.scale ing s], written the way a recipe would, e.g. ["1½ cups"] or
+    ["2"]. Amounts not close to an eighth or a third use two significant
+    digits. *)
+
+val ingredient_groups :
+  Recipe.recipe -> int -> (string * (string * string) list) list
+(** [ingredient_groups r n] is each ingredient section of [r] scaled from
+    [Recipe.servings r] to [n] servings, as [(title, [(amount, item)])], e.g.
+    [[("Sauce", [("1½ cups", "flour"); ("2", "eggs")])]]. *)
+
+val site_name : string -> string
+(** [site_name url] is the website in [url] without "https://", "http://" or
+    "www.", e.g. ["tasty.co"] for ["https://www.tasty.co/recipe/bread"]. *)
+
+val toggle_choice : string list -> string -> string list
+(** [toggle_choice current label] is the checked answers on a multi-choice
+    question after clicking [label]. Clicking "None of these" or
+    "Doesn't matter" leaves only that answer. Clicking any other answer
+    unchecks those two and toggles [label] on or off. *)

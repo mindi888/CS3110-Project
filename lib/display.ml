@@ -1,3 +1,5 @@
+open Recipe
+
 (** Prints a row of 52 dashes. It's a divider so the screen looks tidy. *)
 let line () = print_endline (String.make 52 '-')
 
@@ -106,29 +108,54 @@ let rec ask_yes_no prompt =
           print_endline "Please type y or n.";
           ask_yes_no prompt)
 
-let collect_answers () =
+let get_username () =
+  print_string "Enter username: ";
+  flush stdout;
+  match read_line_opt () with
+  | None -> exit 0
+  | Some username ->
+      Database.get_or_create_user username;
+      username
+
+let collect_answers username =
   let allergens = ask_multi Questions.allergens_q Answers.allergens_options in
   let flavor = ask_single Questions.flavor_q Answers.flavor_options in
   let restrict = ask_multi Questions.restrict_q Answers.restrict_options in
   let time = ask_single Questions.time_q Answers.time_options in
   let serving = ask_single Questions.serving_q Answers.serving_options in
   let occasion = ask_multi Questions.occasion_q Answers.occasion_options in
+
   let answers =
     Answers.make ~flavor ~restrict ~time ~serving ~allergens ~occasion
   in
 
   if ask_yes_no "Save these answers as your preferences? (y/n): " then (
-    Preferences.save "preferences.dat" answers;
+    Database.save_preferences username answers;
     print_endline "Preferences saved.");
 
   answers
 
+let delete_account username =
+  if
+    ask_yes_no
+      "Are you sure you want to delete your account and saved preferences? \
+       (y/n): "
+  then (
+    Database.delete_user username;
+    print_endline "Account deleted.";
+    true)
+  else false
+
 let final_answers () =
-  match Preferences.load "preferences.dat" with
-  | None -> collect_answers ()
+  Database.create_tables ();
+
+  let username = get_username () in
+
+  match Database.load_preferences username with
+  | None -> collect_answers username
   | Some saved ->
       if ask_yes_no "Use your saved preferences? (y/n): " then saved
-      else collect_answers ()
+      else collect_answers username
 
 (* Temporary: names only, since Recipe exposes only get_name for now. *)
 let show_recipe_names rs =
@@ -158,3 +185,66 @@ let show_scored_recipes scored =
           Printf.printf "     %s\n" (Scoring.explain_score s))
         scored);
   line ()
+
+  (* Number-to-text part, moved unchanged from web/main.ml (was format_amount). *)
+let amount_text x =
+  if x <= 0. then ""
+  else
+    let whole = int_of_float x in
+    let rem = x -. float_of_int whole in
+    let fractions =
+      [
+        (0., "");
+        (0.125, "⅛");
+        (0.25, "¼");
+        (1. /. 3., "⅓");
+        (0.375, "⅜");
+        (0.5, "½");
+        (0.625, "⅝");
+        (2. /. 3., "⅔");
+        (0.75, "¾");
+        (0.875, "⅞");
+        (1., "+1");
+      ]
+    in
+    match
+      List.find_opt (fun (v, _) -> Float.abs (rem -. v) < 0.03) fractions
+    with
+    | Some (_, "+1") -> string_of_int (whole + 1)
+    | Some (_, "") when whole > 0 -> string_of_int whole
+    | Some (_, glyph) when glyph <> "" ->
+        if whole = 0 then glyph else string_of_int whole ^ glyph
+    | _ -> Printf.sprintf "%.2g" x
+
+let format_amount (ing : Recipe.ingredient) s =
+  let scaled = Recipe.scale ing s in
+  String.trim (amount_text scaled.amount ^ " " ^ scaled.unit)
+
+let ingredient_groups r n =
+  let ratio = float_of_int n /. float_of_int (max 1 (Recipe.servings r)) in
+  let line (ing : Recipe.ingredient) = (format_amount ing ratio, ing.item) in
+  List.map (fun (title, items) -> (title, List.map line items)) (Recipe.get_ing r)
+
+let site_name url =
+  (* moved unchanged from web/main.ml *)
+  let strip prefix s =
+    if String.starts_with ~prefix s then
+      String.sub s (String.length prefix)
+        (String.length s - String.length prefix)
+    else s
+  in
+  let host = url |> strip "https://" |> strip "http://" |> strip "www." in
+  match String.index_opt host '/' with
+  | Some i -> String.sub host 0 i
+  | None -> host
+
+let exclusive_labels = [ "None of these"; "Doesn't matter" ]
+
+let toggle_choice current label =
+  if List.mem label exclusive_labels then [ label ]
+  else
+    let others =
+      List.filter (fun l -> not (List.mem l exclusive_labels)) current
+    in
+    if List.mem label others then List.filter (fun l -> l <> label) others
+    else others @ [ label ]

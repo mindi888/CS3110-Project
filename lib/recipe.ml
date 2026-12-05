@@ -133,3 +133,26 @@ let cook_time r = r.cook_time
 let servings r = r.servings
 let get_ing r = r.ingredients
 let get_directions r = r.directions
+
+let frac x =
+  let fractions = [ 0.; 0.125; 0.25; 0.33; 0.5; 0.66; 0.75; 1. ] in
+  let whole = Float.trunc x in
+  let deci = x -. whole in
+  let closest =
+    List.fold_left
+      (fun best n ->
+        let diff = Float.abs (deci -. n) in
+        if diff < Float.abs (deci -. best) then n else best)
+      0.0 fractions
+  in
+  whole +. closest
+
+let scale i s =
+  if i.unit = "Oz" then
+    { i with amount = Float.round (i.amount *. s *. 100.) /. 100. }
+  else
+    let x = i.amount *. s in
+    match i.unit with
+    | "" | "Fillet" | "Packs" ->
+        { i with amount = Float.max 1. (Float.round x) }
+    | _ -> { i with amount = frac x }
