@@ -30,6 +30,12 @@ let remove_attr e k = e##removeAttribute (Js.string k)
 let show e = remove_attr e "hidden"
 let hide e = set_attr e "hidden" ""
 
+let user_nav_items () =
+  Dom.list_of_nodeList (doc##querySelectorAll (Js.string ".user-nav"))
+
+let show_user_nav () = List.iter show (user_nav_items ())
+let hide_user_nav () = List.iter hide (user_nav_items ())
+
 let set_disabled e b =
   if b then set_attr e "disabled" "" else remove_attr e "disabled"
 
@@ -232,14 +238,25 @@ let format_amount x =
 (* the save module once it supports saved recipes.                     *)
 (* ------------------------------------------------------------------ *)
 
-let saved_key = Js.string "dishcovery.saved"
+let current_username = ref None
+
+let saved_key () =
+  match !current_username with
+  | Some username -> Js.string ("dishcovery.saved." ^ username)
+  | None -> Js.string "dishcovery.saved.guest"
+
 let storage () = Js.Optdef.to_option Dom_html.window##.localStorage
+
+let delete_saved_recipes username =
+  match storage () with
+  | None -> ()
+  | Some s -> s##removeItem (Js.string ("dishcovery.saved." ^ username))
 
 let saved_names () =
   match storage () with
   | None -> []
   | Some s -> (
-      match Js.Opt.to_option (s##getItem saved_key) with
+      match Js.Opt.to_option (s##getItem (saved_key ())) with
       | None -> []
       | Some v ->
           String.split_on_char '\n' (Js.to_string v)
@@ -254,7 +271,8 @@ let toggle_saved name =
     else names @ [ name ]
   in
   Option.iter
-    (fun s -> s##setItem saved_key (Js.string (String.concat "\n" updated)))
+    (fun s ->
+      s##setItem (saved_key ()) (Js.string (String.concat "\n" updated)))
     (storage ());
   set_text (by_id "saved-count") (pad2 (List.length updated))
 
@@ -286,6 +304,38 @@ type origin =
 
 let detail_origin = ref From_results
 
+let selections_json () =
+  Array.to_list selections
+  |> List.map (fun labels -> `List (List.map (fun s -> `String s) labels))
+  |> fun x -> `List x |> Yojson.Basic.to_string
+
+let save_preferences () =
+  match !current_username with
+  | None -> Dom_html.window##alert (Js.string "Please log in first.")
+  | Some username ->
+      let xhr = XmlHttpRequest.create () in
+
+      xhr##.onreadystatechange :=
+        Js.wrap_callback (fun () ->
+            if xhr##.readyState = XmlHttpRequest.DONE then
+              begin if xhr##.status >= 200 && xhr##.status < 300 then begin
+                set_text (by_id "save-preferences") "PREFERENCES SAVED ✓";
+
+                show (by_id "use-saved-preferences")
+              end
+              else
+                Dom_html.window##alert (Js.string "Could not save preferences.")
+              end);
+
+      xhr##_open (Js.string "POST")
+        (Js.string ("http://localhost:8080/preferences/" ^ username))
+        Js._true;
+
+      xhr##setRequestHeader (Js.string "Content-Type")
+        (Js.string "application/json");
+
+      xhr##send (Js.some (Js.string (selections_json ())))
+
 (* ------------------------------------------------------------------ *)
 (* Screens                                                             *)
 (* ------------------------------------------------------------------ *)
@@ -295,9 +345,121 @@ let go screen =
     (fun s ->
       let e = by_id ("screen-" ^ s) in
       if s = screen then show e else hide e)
-    [ "welcome"; "questions"; "results"; "saved"; "detail" ];
+    [ "login"; "welcome"; "questions"; "results"; "saved"; "detail" ];
   (if screen = "welcome" then show else hide) (by_id "header-note");
   scroll_top ()
+
+let update_saved_preferences_button username =
+  let xhr = XmlHttpRequest.create () in
+
+  xhr##.onreadystatechange :=
+    Js.wrap_callback (fun () ->
+        if xhr##.readyState = XmlHttpRequest.DONE then
+          begin if xhr##.status >= 200 && xhr##.status < 300 then begin
+            let body =
+              match Js.Opt.to_option xhr##.responseText with
+              | Some text -> Js.to_string text
+              | None -> ""
+            in
+
+            let json = Yojson.Basic.from_string body in
+
+            match json with
+            | `Assoc [ ("status", `String "none") ] ->
+                hide (by_id "use-saved-preferences")
+            | `List _ -> show (by_id "use-saved-preferences")
+            | _ -> hide (by_id "use-saved-preferences")
+          end
+          else hide (by_id "use-saved-preferences")
+          end);
+
+  xhr##_open (Js.string "GET")
+    (Js.string ("http://localhost:8080/preferences/" ^ username))
+    Js._true;
+
+  xhr##send Js.null
+
+let submit_username () =
+  let input = Js.Unsafe.coerce (by_id "username-input") in
+  let username = String.trim (Js.to_string input##.value) in
+
+  if username = "" then
+    set_text (by_id "username-error") "Please enter a username."
+  else begin
+    let xhr = XmlHttpRequest.create () in
+
+    xhr##.onreadystatechange :=
+      Js.wrap_callback (fun () ->
+          if xhr##.readyState = XmlHttpRequest.DONE then
+            begin if xhr##.status >= 200 && xhr##.status < 300 then begin
+              current_username := Some username;
+              set_text (by_id "saved-count")
+                (pad2 (List.length (saved_names ())));
+              set_text (by_id "username-error") "";
+              set_text (by_id "username-display")
+                ("USER_" ^ String.uppercase_ascii username);
+              update_saved_preferences_button username;
+              show_user_nav ();
+              current_username := Some username;
+              set_text (by_id "username-display") ("USER: " ^ username);
+              go "welcome"
+            end
+            else
+              set_text (by_id "username-error") "Could not connect to server."
+            end);
+
+    xhr##_open (Js.string "POST")
+      (Js.string ("http://localhost:8080/user/" ^ username))
+      Js._true;
+
+    xhr##send Js.null
+  end
+
+let logout () =
+  current_username := None;
+  let input = Js.Unsafe.coerce (by_id "username-input") in
+  input##.value := Js.string "";
+
+  set_text (by_id "username-display") "";
+  set_text (by_id "saved-count") "00";
+
+  hide (by_id "use-saved-preferences");
+
+  Array.fill selections 0 n_questions [];
+  step := 0;
+
+  hide_user_nav ();
+  go "login"
+
+let delete_account () =
+  match !current_username with
+  | None -> ()
+  | Some username ->
+      if
+        Js.to_bool
+          (Dom_html.window##confirm
+             (Js.string
+                "Are you sure you want to delete your account and saved \
+                 preferences?"))
+      then begin
+        let xhr = XmlHttpRequest.create () in
+
+        xhr##.onreadystatechange :=
+          Js.wrap_callback (fun () ->
+              if xhr##.readyState = XmlHttpRequest.DONE then
+                if xhr##.status >= 200 && xhr##.status < 300 then begin
+                  delete_saved_recipes username;
+                  logout ()
+                end
+                else
+                  Dom_html.window##alert (Js.string "Could not delete account."));
+
+        xhr##_open (Js.string "DELETE")
+          (Js.string ("http://localhost:8080/user/" ^ username))
+          Js._true;
+
+        xhr##send Js.null
+      end
 
 (* ---------- Questions ---------- *)
 
@@ -479,12 +641,21 @@ let recipe_card i r ~why_title ~why_text ~actions =
 (* ---------- Results ---------- *)
 
 let show_results () =
+  Array.iteri
+    (fun i xs ->
+      Console.console##log
+        (Js.string
+           (Printf.sprintf "QUESTION %d: [%s]" i (String.concat ", " xs))))
+    selections;
   let answers =
     Questions.selections_to_answers
       (List.mapi (fun i q -> (q, selections.(i))) Questions.questions)
   in
   chosen_servings := Answers.get_serving answers;
-  let top = take 3 (Scoring.rank answers (Scoring.filter answers recipes)) in
+  let weights = Scoring.init_weights 1 1 1 in
+  let top =
+    take 3 (Scoring.rank weights answers (Scoring.filter answers recipes))
+  in
   (match top with
   | [] ->
       show (by_id "results-empty");
@@ -548,11 +719,72 @@ let rec show_saved () =
         saved);
   go "saved"
 
+let use_saved_preferences () =
+  match !current_username with
+  | None -> ()
+  | Some username ->
+      let xhr = XmlHttpRequest.create () in
+
+      xhr##.onreadystatechange :=
+        Js.wrap_callback (fun () ->
+            if xhr##.readyState = XmlHttpRequest.DONE then
+              begin if xhr##.status >= 200 && xhr##.status < 300 then begin
+                let body =
+                  match Js.Opt.to_option xhr##.responseText with
+                  | Some text -> Js.to_string text
+                  | None -> ""
+                in
+                let json = Yojson.Basic.from_string body in
+
+                match json with
+                | `Assoc [ ("status", `String "none") ] ->
+                    Dom_html.window##alert
+                      (Js.string "You do not have any saved preferences yet.")
+                | `List saved ->
+                    let loaded =
+                      saved
+                      |> List.map (function
+                        | `List labels ->
+                            List.map Yojson.Basic.Util.to_string labels
+                        | _ -> [])
+                      |> Array.of_list
+                    in
+
+                    if Array.length loaded = Array.length selections then begin
+                      Array.iteri
+                        (fun i labels -> selections.(i) <- labels)
+                        loaded;
+
+                      show_results ()
+                    end
+                    else
+                      Dom_html.window##alert
+                        (Js.string "Saved preferences could not be loaded.")
+                | _ ->
+                    Dom_html.window##alert
+                      (Js.string "Saved preferences could not be loaded.")
+              end
+              else
+                Dom_html.window##alert
+                  (Js.string "Could not connect to saved preferences.")
+              end);
+
+      xhr##_open (Js.string "GET")
+        (Js.string ("http://localhost:8080/preferences/" ^ username))
+        Js._true;
+
+      xhr##send Js.null
 (* ------------------------------------------------------------------ *)
 (* Wiring                                                              *)
 (* ------------------------------------------------------------------ *)
 
 let () =
+  hide_user_nav ();
+  on_click (by_id "username-continue") submit_username;
+  on_click (by_id "logout") logout;
+  on_click (by_id "delete-account") delete_account;
+  on_click (by_id "save-preferences") save_preferences;
+  on_click (by_id "use-saved-preferences") use_saved_preferences;
   set_text (by_id "saved-count") (pad2 (List.length (saved_recipes ())));
   on_click (by_id "home") (fun () -> go "welcome");
   on_click (by_id "nav-saved") show_saved;
@@ -591,4 +823,5 @@ let () =
   on_click (by_id "save")
     (with_recipe (fun r ->
          toggle_saved (Recipe.get_name r);
-         render_save_button r))
+         render_save_button r));
+  on_click (by_id "use-saved-preferences") use_saved_preferences
