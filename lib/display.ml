@@ -142,3 +142,19 @@ let show_recipe_names rs =
         (fun i r -> Printf.printf "  %d. %s\n" (i + 1) (Recipe.get_name r))
         rs);
   line ()
+
+let show_scored_recipes scored =
+  print_newline ();
+  line ();
+  (match scored with
+  | [] -> print_endline "No recipes matched. Try changing an answer."
+  | _ ->
+      print_endline "Recipes ranked for you:";
+      List.iteri
+        (fun i s ->
+          let r = Scoring.get_recipe s in
+          Printf.printf "  %d. %s (score: %d)\n" (i + 1) (Recipe.get_name r)
+            (Scoring.get_score s);
+          Printf.printf "     %s\n" (Scoring.explain_score s))
+        scored);
+  line ()
