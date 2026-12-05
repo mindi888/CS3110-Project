@@ -9,7 +9,7 @@ let rec checkIng num lst =
   | len :: rest, (_, l) :: r -> len = List.length l && checkIng rest r
   | _ -> false
 
-let testMatcha =
+  let testMatcha =
   [
     ( "Test if matcha cookie recipes were properly parsed" >:: fun _ ->
       let matcha =
