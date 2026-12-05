@@ -1,0 +1,40 @@
+{
+    "name": "Vegetable Frittata",
+    "flavor": "savory",
+    "allergens": ["eggs", "dairy"],
+    "restrictions": ["vegetarian", "halal", "kosher"],
+    "occasions": ["breakfast", "lunch", "party"],
+    "cooking_time_min": 60,
+    "servings": 8,
+    "ingredients": {
+        "Base": [
+            {"item": "eggs", "amount": 8, "unit": ""},
+            {"item": "milk", "amount": 0.5, "unit": "Cup"},
+            {"item": "salt", "amount": 0.5, "unit": "TSP"},
+            {"item": "ground black pepper", "amount": 0.25, "unit": "TSP"},
+            {"item": "sharp cheddar or feta, shredded", "amount": 1, "unit": "Cup"},
+            {"item": "olive oil", "amount": 1, "unit": "TBSP"},
+            {"item": "garlic, minced", "amount": 2, "unit": "Cloves"}
+        ],
+        "Vegetables": [
+            {"item": "small red onion, thinly sliced", "amount": 0.5, "unit": ""},
+            {"item": "sweet potato, chopped", "amount": 1, "unit": "Cup"},
+            {"item": "zucchini, sliced", "amount": 1, "unit": "Cup"},
+            {"item": "red bell pepper, chopped", "amount": 0.5, "unit": "Cup"}
+        ],
+        "Optional": [
+            {"item": "fresh parsley, chopped, for topping", "amount": 0, "unit": ""}
+        ]
+    },
+    "directions": [
+        "Preheat oven to 375° F",
+        "Whisk the eggs, milk, salt, and pepper together. Whisk in 3/4 cup of the cheese and save the rest for the top",
+        "Heat the olive oil in a 10 to 12 inch oven-safe skillet over medium heat and cook the garlic for 30 to 60 seconds",
+        "Add the red onion and sweet potato and cook 5 minutes until starting to soften",
+        "Add the zucchini and bell pepper, season with salt and pepper, and cook 5 more minutes",
+        "Pour the egg mixture over the vegetables and cook 5 minutes without stirring until the edges start to set. Sprinkle the remaining cheese on top",
+        "Bake 22 to 26 minutes until puffy and the center no longer wobbles",
+        "Cool at least 10 minutes before slicing. Top with parsley if desired"
+    ],
+    "source": "https://sallysbakingaddiction.com/frittata-recipe/"
+}

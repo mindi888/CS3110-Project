@@ -1,0 +1,52 @@
+{
+    "name": "Fried Spring Rolls",
+    "flavor": "savory",
+    "allergens": ["gluten", "meat", "shellfish", "eggs", "soy", "sesame"],
+    "restrictions": [],
+    "occasions": ["snack", "party", "side dish"],
+    "cooking_time_min": 45,
+    "servings": 15,
+    "ingredients": {
+        "Wrappers": [
+            {"item": "large spring roll wrappers", "amount": 15, "unit": ""}
+        ],
+        "Filling": [
+            {"item": "minced pork", "amount": 7, "unit": "Oz"},
+            {"item": "shrimp, shelled and cubed", "amount": 4, "unit": "Oz"},
+            {"item": "carrot, grated", "amount": 2, "unit": "Cup"},
+            {"item": "bean sprouts", "amount": 2, "unit": "Cup"},
+            {"item": "Chinese chives", "amount": 2, "unit": "Cup"},
+            {"item": "shiitake mushrooms", "amount": 6, "unit": ""},
+            {"item": "scallions", "amount": 2, "unit": ""},
+            {"item": "mung bean vermicelli (rehydrated)", "amount": 2, "unit": "Cup"},
+            {"item": "eggs", "amount": 2, "unit": ""}
+        ],
+        "Seasoning": [
+            {"item": "oyster sauce", "amount": 2, "unit": "TBSP"},
+            {"item": "sesame oil", "amount": 1, "unit": "TSP"},
+            {"item": "salt", "amount": 0.5, "unit": "TSP"},
+            {"item": "sugar", "amount": 0.5, "unit": "TSP"},
+            {"item": "ground white pepper", "amount": 0.25, "unit": "TSP"}
+        ],
+        "Dipping Sauce": [
+            {"item": "white rice vinegar", "amount": 2, "unit": "TBSP"},
+            {"item": "light soy sauce", "amount": 1, "unit": "TSP"},
+            {"item": "garlic, minced", "amount": 1, "unit": "Cloves"}
+        ],
+        "Frying": [
+            {"item": "neutral cooking oil, for frying", "amount": 0, "unit": ""}
+        ]
+    },
+    "directions": [
+        "Defrost frozen wrappers in the fridge the night before",
+        "Finely chop all filling ingredients and set aside",
+        "Put all the filling ingredients in a large bowl, setting aside one egg yolk for sealing",
+        "Add the seasonings and mix well",
+        "Place a wrapper with a corner facing you and spoon about 3 TBSP of filling just above that corner",
+        "Fold the corner over the filling and roll tightly to the middle, fold in the sides, and keep rolling",
+        "Brush the last corner with egg yolk and roll to seal. Repeat with the rest",
+        "If frying, heat up oil at 350° F, turning often, until golden",
+        "Mix the dipping sauce ingredients and serve with the warm spring rolls"
+    ],
+    "source": "https://redhousespice.com/chinese-spring-rolls/"
+}

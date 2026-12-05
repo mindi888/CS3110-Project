@@ -1,0 +1,25 @@
+{
+    "name": "Strawberries and Cream Sandwich",
+    "flavor": "sweet",
+    "allergens": ["gluten", "dairy", "eggs"],
+    "restrictions": ["vegetarian", "halal", "kosher"],
+    "occasions": ["dessert", "snack", "breakfast"],
+    "cooking_time_min": 10,
+    "servings": 1,
+    "ingredients": {
+        "Sandwich": [
+            {"item": "thick brioche bread slices", "amount": 2, "unit": ""},
+            {"item": "large fresh strawberries", "amount": 4, "unit": ""},
+            {"item": "cream cheese", "amount": 2, "unit": "TBSP"},
+            {"item": "double cream or crème fraîche", "amount": 1, "unit": "TBSP"}
+        ]
+    },
+    "directions": [
+        "Whip the cream cheese with the cream until smooth",
+        "Cut each slice of brioche in half diagonally",
+        "Spread a little cream cheese on one piece. Line sliced strawberries along the cut edge and place the rest behind them",
+        "Spoon the remaining cream over the strawberries, filling the gaps",
+        "Top with the other brioche piece, slice in half and serve"
+    ],
+    "source": "https://www.lavenderandlovage.com/2025/07/strawberries-cream-sandwich.html"
+}

@@ -1,0 +1,43 @@
+{
+    "name": "Vietnamese Summer Rolls (Goi Cuon)",
+    "flavor": "savory",
+    "allergens": ["shellfish", "nuts", "soy", "gluten"],
+    "restrictions": [],
+    "occasions": ["lunch", "snack", "party"],
+    "cooking_time_min": 45,
+    "servings": 10,
+    "ingredients": {
+        "Shrimp": [
+            {"item": "shrimp (cooked)", "amount": 0.5, "unit": "lbs"},
+            {"item": "salt", "amount": 0.25, "unit": "TSP"}
+        ],
+        "Veggies and Wrapping": [
+            {"item": "green lettuce (head)", "amount": 1, "unit": ""},
+            {"item": "mint", "amount": 0.5, "unit": ""},
+            {"item": "chives", "amount": 0.5, "unit": ""},
+            {"item": "dried rice paper wrappers", "amount": 0.5, "unit": "Packs"},
+            {"item": "dried rice noodles", "amount": 0.33, "unit": "Packs"}
+        ],
+        "Peanut Dipping Sauce": [
+            {"item": "garlic (minced)", "amount": 2, "unit": "TBSP"},
+            {"item": "neutral oil", "amount": 2, "unit": "TBSP"},
+            {"item": "hoisin sauce", "amount": 8, "unit": "TBSP"},
+            {"item": "peanut butter", "amount": 2, "unit": "TBSP"},
+            {"item": "water", "amount": 0.5, "unit": "Cup"},
+            {"item": "ground peanuts, for topping", "amount": 0, "unit": ""},
+            {"item": "sambal chile paste (optional)", "amount": 0, "unit": ""}
+        ]
+    },
+    "directions": [
+        "Devein the shrimp and boil with 1/4 TSP salt over medium-high heat for 1.5 to 2.5 minutes until fully cooked",
+        "Drain and rinse the shrimp under cold water, peel, remove the tails, and halve lengthwise",
+        "Cook the rice noodles according to the package, then drain and rinse",
+        "Wash, dry, and cut the lettuce, mint, and chives",
+        "Dip a rice paper sheet in warm water for 3 to 6 seconds and lay it flat (horizontal)",
+        "Place noodles near the bottom edge, then lettuce and herbs, then shrimp in the center",
+        "Fold in the sides, lay a chive lengthwise, fold the bottom up over the filling, and roll tightly",
+        "For the sauce, sauté the garlic in oil until fragrant, then stir in the hoisin, peanut butter, and water",
+        "Bring the sauce to a boil, remove from heat, stir in sambal if using, and top with ground peanuts. Serve with the rolls"
+    ],
+    "source": "https://www.hungryhuy.com/how-to-make-goi-cuon-vietnamese-spring-rolls/"
+}

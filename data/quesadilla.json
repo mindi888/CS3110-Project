@@ -1,0 +1,63 @@
+{
+    "name": "Quesadilla (Beef, Chicken, or Vegetable)",
+    "flavor": "savory",
+    "allergens": ["gluten", "dairy"],
+    "restrictions": ["halal","vegetarian"],
+    "occasions": ["lunch", "dinner", "snack", "party"],
+    "cooking_time_min": 25,
+    "servings": 6,
+    "ingredients": {
+        "Quesadillas": [
+            {"item": "flour tortillas (8 inch)", "amount": 6, "unit": ""},
+            {"item": "Monterey Jack cheese, shredded", "amount": 2, "unit": "Cup"},
+            {"item": "cilantro, roughly chopped", "amount": 0.75, "unit": "Cup"},
+            {"item": "corn kernels (skip for vegetable filling)", "amount": 1, "unit": "Cup"}
+        ],
+        "Spice Mix": [
+            {"item": "onion powder", "amount": 1, "unit": "TSP"},
+            {"item": "dried oregano", "amount": 1, "unit": "TSP"},
+            {"item": "salt", "amount": 1, "unit": "TSP"},
+            {"item": "cumin powder", "amount": 2, "unit": "TSP"},
+            {"item": "paprika", "amount": 2, "unit": "TSP"},
+            {"item": "black pepper", "amount": 0.25, "unit": "TSP"},
+            {"item": "cayenne pepper (optional)", "amount": 0.25, "unit": "TSP"}
+        ],
+        "Beef Filling (Option 1)": [
+            {"item": "olive oil", "amount": 0.5, "unit": "TBSP"},
+            {"item": "garlic, minced", "amount": 2, "unit": "Cloves"},
+            {"item": "onion, finely chopped", "amount": 0.5, "unit": ""},
+            {"item": "ground beef", "amount": 1, "unit": "lbs"},
+            {"item": "small red bell pepper, diced", "amount": 1, "unit": ""},
+            {"item": "tomato paste", "amount": 2, "unit": "TBSP"},
+            {"item": "water", "amount": 0.25, "unit": "Cup"}
+        ],
+        "Chicken Filling (Option 2)": [
+            {"item": "olive oil", "amount": 2.5, "unit": "TBSP"},
+            {"item": "boneless, skinless chicken thighs", "amount": 1, "unit": "lbs"},
+            {"item": "garlic, minced", "amount": 2, "unit": "Cloves"},
+            {"item": "small onion, sliced", "amount": 1, "unit": ""},
+            {"item": "small red bell pepper, diced", "amount": 1, "unit": ""}
+        ],
+        "Vegetable Filling (Option 3)": [
+            {"item": "vegetable oil", "amount": 2, "unit": "TBSP"},
+            {"item": "onion, diced", "amount": 1, "unit": ""},
+            {"item": "garlic, minced", "amount": 2, "unit": "Cloves"},
+            {"item": "canned black beans, drained", "amount": 14, "unit": "Oz"},
+            {"item": "bell pepper, diced", "amount": 1, "unit": ""},
+            {"item": "corn kernels", "amount": 1, "unit": "Cup"},
+            {"item": "tomato paste", "amount": 0.25, "unit": "Cup"},
+            {"item": "water", "amount": 0.25, "unit": "Cup"}
+        ]
+    },
+    "directions": [
+        "Combine all the spice mix ingredients in a small bowl",
+        "Beef filling: Heat the oil in a skillet over high heat and cook the onion and garlic 2 minutes. Add the beef and cook until no longer pink. Add the bell pepper for 1 minute, then stir in the tomato paste, water, and spice mix and cook 2 minutes. Move to a bowl to cool",
+        "Chicken filling: Toss the chicken with 1 TBSP oil and the spice mix. Heat 1 TBSP oil over high heat and cook the onion and garlic 2 minutes, add the bell pepper for 1 minute, then move to a bowl. Lower to medium, add the remaining oil, and cook the chicken 3 minutes per side until cooked through. Rest 2 minutes, dice, cool, and mix with the peppers",
+        "Vegetable filling: Heat the oil in a skillet over high heat and cook the onion and garlic 2 minutes. Add the bell pepper for 1 minute, then add the beans, corn, tomato paste, water, and spice mix and cook 2 minutes. Move to a bowl to cool",
+        "Sprinkle cheese over half of a tortilla, add your filling, corn (skip for vegetable), and cilantro, top with more cheese, and fold in half",
+        "Heat a nonstick skillet over medium-low heat with no oil. Add the quesadilla, press lightly, cover, and cook about 3 minutes until golden and crisp",
+        "Flip, press lightly, and cook uncovered about 3 minutes more",
+        "Cut in half and serve right away with sour cream, salsa, or avocado"
+    ],
+    "source": "https://www.recipetineats.com/quesadilla/"
+}
