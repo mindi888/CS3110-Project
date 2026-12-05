@@ -6,7 +6,7 @@ type recipe
 type flavor =
   | Sweet
   | Savory
-  
+
 type restrictions =
   | Vegan
   | Vegetarian
