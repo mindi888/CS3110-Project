@@ -72,7 +72,7 @@ let score_flavor resp_flavor rec_flavor =
   | None, _ -> (0.0, "No flavor preference specified")
   | Some Recipe.Sweet, Recipe.Sweet -> (100.0, "Sweet")
   | Some Recipe.Savory, Recipe.Savory -> (100.0, "Savory")
-  | Some Recipe.Sweet, _ | Some Recipe.Savory, _ ->
+  | Some Recipe.Sweet, Recipe.Savory | Some Recipe.Savory, Recipe.Sweet ->
       (0.0, "Does not match flavor preference")
 
 (** [score_time_adv resp_time rec_time] compares [resp_time] and [rec_time],
@@ -125,7 +125,7 @@ let score_occ resp_occ rec_occ =
       match match_list with
       | [] -> (0.0, "Does not meet specified occasions")
       | _ :: _ ->
-          let full_reason = "Works for " ^ String.concat "," match_list in
+          let full_reason = "Works for " ^ String.concat ", " match_list in
           (100.0, full_reason))
 
 (** [score_and_explain responses recipe] tabulates the score for a single
