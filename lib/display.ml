@@ -1,3 +1,5 @@
+open Recipe
+
 (** Prints a row of 52 dashes. It's a divider so the screen looks tidy. *)
 let line () = print_endline (String.make 52 '-')
 

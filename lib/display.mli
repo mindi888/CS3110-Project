@@ -6,7 +6,7 @@ val welcome : unit -> unit
     an [Answers.answers] value from their responses, and gives the user the
     option to save those answers as their preferences. Returns the answers
     selected by the user. *)
-val collect_answers : unit -> Answers.answers
+val collect_answers : string -> Answers.answers
 
 (** [final_answers ()] checks whether saved preferences exist.
 
