@@ -23,7 +23,7 @@
             {"item": "red bell pepper, chopped", "amount": 0.5, "unit": "Cup"}
         ],
         "Optional": [
-            {"item": "fresh parsley, chopped, for topping", "amount": 0, "unit": ""}
+            {"item": "fresh parsley, chopped, for topping", "amount": 3, "unit": "TBSP"}
         ]
     },
     "directions": [

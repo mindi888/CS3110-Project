@@ -24,8 +24,7 @@
             {"item": "hoisin sauce", "amount": 8, "unit": "TBSP"},
             {"item": "peanut butter", "amount": 2, "unit": "TBSP"},
             {"item": "water", "amount": 0.5, "unit": "Cup"},
-            {"item": "ground peanuts, for topping", "amount": 0, "unit": ""},
-            {"item": "sambal chile paste (optional)", "amount": 0, "unit": ""}
+            {"item": "ground peanuts, for topping", "amount": 1, "unit": "TBSP"}
         ]
     },
     "directions": [
@@ -37,7 +36,7 @@
         "Place noodles near the bottom edge, then lettuce and herbs, then shrimp in the center",
         "Fold in the sides, lay a chive lengthwise, fold the bottom up over the filling, and roll tightly",
         "For the sauce, sauté the garlic in oil until fragrant, then stir in the hoisin, peanut butter, and water",
-        "Bring the sauce to a boil, remove from heat, stir in sambal if using, and top with ground peanuts. Serve with the rolls"
+        "Bring the sauce to a boil, remove from heat, and top with ground peanuts. Serve with the rolls"
     ],
     "source": "https://www.hungryhuy.com/how-to-make-goi-cuon-vietnamese-spring-rolls/"
 }

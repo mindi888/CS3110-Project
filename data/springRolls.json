@@ -34,7 +34,7 @@
             {"item": "garlic, minced", "amount": 1, "unit": "Cloves"}
         ],
         "Frying": [
-            {"item": "neutral cooking oil, for frying", "amount": 0, "unit": ""}
+            {"item": "neutral cooking oil, for frying", "amount": 4, "unit": "Cup"}
         ]
     },
     "directions": [
@@ -45,7 +45,7 @@
         "Place a wrapper with a corner facing you and spoon about 3 TBSP of filling just above that corner",
         "Fold the corner over the filling and roll tightly to the middle, fold in the sides, and keep rolling",
         "Brush the last corner with egg yolk and roll to seal. Repeat with the rest",
-        "If frying, heat up oil at 350° F, turning often, until golden",
+        "Heat up oil at 350° F, turning often, until golden",
         "Mix the dipping sauce ingredients and serve with the warm spring rolls"
     ],
     "source": "https://redhousespice.com/chinese-spring-rolls/"
