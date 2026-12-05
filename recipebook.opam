@@ -10,6 +10,8 @@ depends: [
   "ocaml"
   "dune" {>= "3.24"}
   "yojson"
+  "js_of_ocaml"
+  "js_of_ocaml-ppx"
   "ounit2" {with-test}
   "odoc" {with-doc}
 ]

@@ -283,6 +283,11 @@ let saved_recipes () =
     (fun name -> List.find_opt (fun r -> Recipe.get_name r = name) recipes)
     (saved_names ())
 
+let update_login_button () =
+  match !current_username with
+  | None -> show (by_id "login-button")
+  | Some _ -> hide (by_id "login-button")
+
 (* ------------------------------------------------------------------ *)
 (* State                                                               *)
 (* ------------------------------------------------------------------ *)
@@ -347,6 +352,8 @@ let go screen =
       if s = screen then show e else hide e)
     [ "login"; "welcome"; "questions"; "results"; "saved"; "detail" ];
   (if screen = "welcome" then show else hide) (by_id "header-note");
+  if screen = "login" then hide (by_id "login-button")
+  else update_login_button ();
   scroll_top ()
 
 let update_saved_preferences_button username =
@@ -393,15 +400,18 @@ let submit_username () =
           if xhr##.readyState = XmlHttpRequest.DONE then
             begin if xhr##.status >= 200 && xhr##.status < 300 then begin
               current_username := Some username;
+              update_login_button ();
+
               set_text (by_id "saved-count")
                 (pad2 (List.length (saved_names ())));
+
               set_text (by_id "username-error") "";
+
               set_text (by_id "username-display")
                 ("USER_" ^ String.uppercase_ascii username);
+
               update_saved_preferences_button username;
               show_user_nav ();
-              current_username := Some username;
-              set_text (by_id "username-display") ("USER: " ^ username);
               go "welcome"
             end
             else
@@ -460,6 +470,14 @@ let delete_account () =
 
         xhr##send Js.null
       end
+
+let continue_as_guest () =
+  current_username := None;
+  update_login_button ();
+  set_text (by_id "username-display") "";
+  hide_user_nav ();
+  hide (by_id "use-saved-preferences");
+  go "welcome"
 
 (* ---------- Questions ---------- *)
 
@@ -560,10 +578,15 @@ let render_ingredients r =
     (Recipe.get_ing r)
 
 let render_save_button r =
-  let saved = is_saved (Recipe.get_name r) in
   let b = by_id "save" in
-  b##.className := Js.string ("save-button" ^ if saved then " saved" else "");
-  set_html b (heart_svg saved ^ if saved then " VALUE SAVED" else " SAVE RECIPE")
+  match !current_username with
+  | None -> hide b
+  | Some _ ->
+      show b;
+      let saved = is_saved (Recipe.get_name r) in
+      b##.className := Js.string ("save-button" ^ if saved then " saved" else "");
+      set_html b
+        (heart_svg saved ^ if saved then " RECIPE SAVED" else " SAVE RECIPE")
 
 (** [open_recipe ~from ~serves r] shows the page for recipe [r], with
     ingredients scaled to [serves] servings. [from] is the list to go back to.
@@ -676,6 +699,9 @@ let show_results () =
                  (text_button ~arrow:true "OPEN DISHCOVERY.ML" (fun () ->
                       open_recipe ~from:From_results ~serves:!chosen_servings r))))
         top);
+  (match !current_username with
+  | None -> hide (by_id "save-preferences")
+  | Some _ -> show (by_id "save-preferences"));
   go "results"
 
 (* ---------- Saved recipes ---------- *)
@@ -820,8 +846,18 @@ let () =
     (with_recipe (fun r ->
          incr servings;
          render_ingredients r));
-  on_click (by_id "save")
-    (with_recipe (fun r ->
-         toggle_saved (Recipe.get_name r);
-         render_save_button r));
-  on_click (by_id "use-saved-preferences") use_saved_preferences
+  on_click (by_id "save") (fun () ->
+      match (!current_username, !current_recipe) with
+      | None, _ ->
+          Dom_html.window##alert (Js.string "Enter a username to save recipes.")
+      | Some _, Some r ->
+          toggle_saved (Recipe.get_name r);
+          render_save_button r
+      | Some _, None -> ());
+  on_click (by_id "use-saved-preferences") use_saved_preferences;
+  on_click (by_id "continue-guest") continue_as_guest;
+  on_click (by_id "login-button") (fun () ->
+      let input = Js.Unsafe.coerce (by_id "username-input") in
+      input##.value := Js.string "";
+      set_text (by_id "username-error") "";
+      go "login")
