@@ -1,7 +1,7 @@
 let db = Sqlite3.db_open "users.db"
 
 let create_tables () =
-  let sql =
+  let users_sql =
     {|
     CREATE TABLE IF NOT EXISTS user_preferences (
       username TEXT PRIMARY KEY,
@@ -14,7 +14,17 @@ let create_tables () =
     );
     |}
   in
-  ignore (Sqlite3.exec db sql)
+  let saved_sql =
+    {|
+    CREATE TABLE IF NOT EXISTS saved_recipes (
+      username TEXT,
+      recipe_name TEXT,
+      PRIMARY KEY (username, recipe_name)
+    );
+    |}
+  in
+  ignore (Sqlite3.exec db users_sql);
+  ignore (Sqlite3.exec db saved_sql)
 
 let user_exists username =
   let sql = "SELECT username FROM user_preferences WHERE username = ?;" in
@@ -167,12 +177,17 @@ let save_preferences username answers =
   ignore (Sqlite3.finalize stmt)
 
 let delete_user username =
-  let sql = "DELETE FROM user_preferences WHERE username = ?;" in
-  let stmt = Sqlite3.prepare db sql in
+  let delete_saved = "DELETE FROM saved_recipes WHERE username = ?;" in
+  let stmt1 = Sqlite3.prepare db delete_saved in
+  ignore (Sqlite3.bind stmt1 1 (Sqlite3.Data.TEXT username));
+  ignore (Sqlite3.step stmt1);
+  ignore (Sqlite3.finalize stmt1);
 
-  ignore (Sqlite3.bind stmt 1 (Sqlite3.Data.TEXT username));
-  ignore (Sqlite3.step stmt);
-  ignore (Sqlite3.finalize stmt)
+  let delete_user = "DELETE FROM user_preferences WHERE username = ?;" in
+  let stmt2 = Sqlite3.prepare db delete_user in
+  ignore (Sqlite3.bind stmt2 1 (Sqlite3.Data.TEXT username));
+  ignore (Sqlite3.step stmt2);
+  ignore (Sqlite3.finalize stmt2)
 
 let load_preferences username =
   let sql =
@@ -218,5 +233,43 @@ let load_preferences username =
     | _ -> None
   in
 
+  ignore (Sqlite3.finalize stmt);
+  result
+
+let save_recipe username recipe_name =
+  let sql =
+    "INSERT OR IGNORE INTO saved_recipes (username, recipe_name) VALUES (?, ?);"
+  in
+  let stmt = Sqlite3.prepare db sql in
+  ignore (Sqlite3.bind stmt 1 (Sqlite3.Data.TEXT username));
+  ignore (Sqlite3.bind stmt 2 (Sqlite3.Data.TEXT recipe_name));
+  ignore (Sqlite3.step stmt);
+  ignore (Sqlite3.finalize stmt)
+
+let remove_saved_recipe username recipe_name =
+  let sql =
+    "DELETE FROM saved_recipes WHERE username = ? AND recipe_name = ?;"
+  in
+  let stmt = Sqlite3.prepare db sql in
+  ignore (Sqlite3.bind stmt 1 (Sqlite3.Data.TEXT username));
+  ignore (Sqlite3.bind stmt 2 (Sqlite3.Data.TEXT recipe_name));
+  ignore (Sqlite3.step stmt);
+  ignore (Sqlite3.finalize stmt)
+
+let load_saved_recipes username =
+  let sql = "SELECT recipe_name FROM saved_recipes WHERE username = ?;" in
+  let stmt = Sqlite3.prepare db sql in
+  ignore (Sqlite3.bind stmt 1 (Sqlite3.Data.TEXT username));
+
+  let rec loop acc =
+    match Sqlite3.step stmt with
+    | Sqlite3.Rc.ROW -> (
+        match Sqlite3.column stmt 0 with
+        | Sqlite3.Data.TEXT name -> loop (name :: acc)
+        | _ -> loop acc)
+    | _ -> List.rev acc
+  in
+
+  let result = loop [] in
   ignore (Sqlite3.finalize stmt);
   result

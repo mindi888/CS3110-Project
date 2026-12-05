@@ -25,3 +25,7 @@ val delete_user : string -> unit
 val load_preferences : string -> Answers.answers option
 (** [load_preferences username] returns the saved preferences associated with
     [username], or [None] if no saved preferences exist. *)
+
+val save_recipe : string -> string -> unit
+val remove_saved_recipe : string -> string -> unit
+val load_saved_recipes : string -> string list
