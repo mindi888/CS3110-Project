@@ -1,0 +1,21 @@
+; Assembles the site in _build/default/public/. Open index.html there in a
+; browser after running `dune build`.
+
+(rule
+ (target main.js)
+ (deps ../web/main.bc.js)
+ (action
+  (copy %{deps} %{target})))
+
+; Recipe photos live in public/images/. Depending on that folder copies it
+; into the build next to index.html.
+
+(rule
+ (target index.html)
+ (deps
+  index.template.html
+  main.js
+  style.css
+  (source_tree images))
+ (action
+  (copy index.template.html %{target})))
