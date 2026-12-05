@@ -183,3 +183,66 @@ let show_scored_recipes scored =
           Printf.printf "     %s\n" (Scoring.explain_score s))
         scored);
   line ()
+
+  (* Number-to-text part, moved unchanged from web/main.ml (was format_amount). *)
+let amount_text x =
+  if x <= 0. then ""
+  else
+    let whole = int_of_float x in
+    let rem = x -. float_of_int whole in
+    let fractions =
+      [
+        (0., "");
+        (0.125, "⅛");
+        (0.25, "¼");
+        (1. /. 3., "⅓");
+        (0.375, "⅜");
+        (0.5, "½");
+        (0.625, "⅝");
+        (2. /. 3., "⅔");
+        (0.75, "¾");
+        (0.875, "⅞");
+        (1., "+1");
+      ]
+    in
+    match
+      List.find_opt (fun (v, _) -> Float.abs (rem -. v) < 0.03) fractions
+    with
+    | Some (_, "+1") -> string_of_int (whole + 1)
+    | Some (_, "") when whole > 0 -> string_of_int whole
+    | Some (_, glyph) when glyph <> "" ->
+        if whole = 0 then glyph else string_of_int whole ^ glyph
+    | _ -> Printf.sprintf "%.2g" x
+
+let format_amount (ing : Recipe.ingredient) s =
+  let scaled = Recipe.scale ing s in
+  String.trim (amount_text scaled.amount ^ " " ^ scaled.unit)
+
+let ingredient_groups r n =
+  let ratio = float_of_int n /. float_of_int (max 1 (Recipe.servings r)) in
+  let line (ing : Recipe.ingredient) = (format_amount ing ratio, ing.item) in
+  List.map (fun (title, items) -> (title, List.map line items)) (Recipe.get_ing r)
+
+let site_name url =
+  (* moved unchanged from web/main.ml *)
+  let strip prefix s =
+    if String.starts_with ~prefix s then
+      String.sub s (String.length prefix)
+        (String.length s - String.length prefix)
+    else s
+  in
+  let host = url |> strip "https://" |> strip "http://" |> strip "www." in
+  match String.index_opt host '/' with
+  | Some i -> String.sub host 0 i
+  | None -> host
+
+let exclusive_labels = [ "None of these"; "Doesn't matter" ]
+
+let toggle_choice current label =
+  if List.mem label exclusive_labels then [ label ]
+  else
+    let others =
+      List.filter (fun l -> not (List.mem l exclusive_labels)) current
+    in
+    if List.mem label others then List.filter (fun l -> l <> label) others
+    else others @ [ label ]
