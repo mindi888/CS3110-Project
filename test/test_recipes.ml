@@ -73,8 +73,18 @@ let testMac =
         { Recipe.item = "smoked paprika"; amount = 0.5; unit = "TSP" }
         paprika;
       let carrot = List.find (fun s -> s.Recipe.item = "carrot") ing in
-      assert_equal { Recipe.item = "carrot"; amount = 1.0; unit = "" } carrot );
-  ]
+      assert_equal { Recipe.item = "carrot"; amount = 1.0; unit = "" } carrot );]
 
-let tests = "test suite" >::: testMatcha @ testMac
+let ing item amount unit = { Recipe.item; amount; unit }
+
+let ing_eq (a : Recipe.ingredient) (b : Recipe.ingredient) =
+  a.item = b.item && a.unit = b.unit && Float.abs (a.amount -. b.amount) < 1e-6
+
+let testConversion =
+  ["doubling by a whole factor" >:: (fun _ -> assert_equal ~cmp:ing_eq (ing "flour" 2. "Cup") (Recipe.scale (ing "flour" 1. "Cup") 2.));
+  "smaller by a 1/4" >:: (fun _ -> assert_equal ~cmp:ing_eq (ing "flour" 0.25 "Cup") (Recipe.scale (ing "flour" 1. "Cup") 0.25));
+  "Increase by 1.5 but with object with only whole values" >:: (fun _ -> assert_equal ~cmp:ing_eq (ing "egg" 2. "") (Recipe.scale (ing "egg" 1. "") 2.));
+  "decrease by a repeating fraction" >:: (fun _ -> assert_equal ~cmp:ing_eq (ing "salt" 0.25 "Cup") (Recipe.scale (ing "salt" 2. "Cup") (1. /. 7.)));]  
+let tests = "test suite" >::: testMatcha @ testMac @ testConversion
+
 let _ = run_test_tt_main tests
