@@ -28,8 +28,8 @@ type score_weights = {
     scores in each category. *)
 
 (** [meets_criteria filt_type rec_criter criteria] returns true if a single
-    recipe's [rec_criter] [filt_type] ("includes all" or "excludes all") of the
-    criteria listed in [criteria] *)
+    recipe's [rec_criter] "includes all" or "excludes all" of the criteria
+    listed in [criteria] *)
 let rec meets_criteria filt_type rec_criter = function
   | [] -> true
   | restrict :: rest -> (
@@ -91,12 +91,6 @@ let score_time_adv resp_time rec_time =
       Printf.sprintf "Finishes cooking in %d minutes" rec_time )
   else (0.0, Printf.sprintf "Cook time over %d minutes" resp_time)
 
-(* (** [score_time resp_time rec_time] compares [resp_time] and [rec_time],
-   returning a numerical score and reason for the score. *) let score_time
-   resp_time rec_time = if rec_time <= resp_time then (100.0, Printf.sprintf
-   "Cook time under %d minutes" resp_time) else (0.0, Printf.sprintf "Cook time
-   over %d minutes" resp_time) *)
-
 let get_occasion_str = function
   | Recipe.Dessert -> "dessert"
   | Recipe.Breakfast -> "breakfast"
@@ -147,12 +141,15 @@ let score_and_explain weights responses recipe =
   let flavor_weighted = float_of_int weights.flavor_weight *. flavor_score in
   let time_weighted = float_of_int weights.cook_time_weight *. time_score in
   let occ_weighted = float_of_int weights.occasion_weight *. occ_score in
+  let divisor =
+    weights.flavor_weight + weights.cook_time_weight + weights.occasion_weight
+  in
   let weighted_score =
-    int_of_float
-      ((flavor_weighted +. time_weighted +. occ_weighted)
-      /. float_of_int
-           (weights.flavor_weight + weights.cook_time_weight
-          + weights.occasion_weight))
+    if divisor = 0 then 0
+    else
+      int_of_float
+        ((flavor_weighted +. time_weighted +. occ_weighted)
+        /. float_of_int divisor)
   in
   (* Create and return scored recipe *)
   {
@@ -162,11 +159,11 @@ let score_and_explain weights responses recipe =
   }
 
 (** [rank recipes responses] ranks the recipes in [recipes] based on how well
-    they fit the user's preferences in [responses]. Requires that all inputted
-    recipes do not violate the user's dietary restrictions. Returns the recipes
-    ranked by their scores from highest to lowest. Sorting is stable - that is,
-    if two recipes have the same score, they will be returned in the same order
-    they were passed in as. *)
+    they fit the user's preferences for flavor, cook time, and occasions in
+    [responses]. Requires that all inputted recipes do not violate the user's
+    dietary restrictions. Returns the recipes ranked by their scores from
+    highest to lowest. Sorting is stable - that is, if two recipes have the same
+    score, they will be returned in the same order they were passed in as. *)
 let rank weights responses recipes =
   let scored_recipes = List.map (score_and_explain weights responses) recipes in
   (* Sorts the list of scored recipes in decreasing order, starting with the
@@ -187,6 +184,9 @@ let explain_score scored = scored.reason
 
 (** [init_weights flavor_weight time_weight occasion_weight] creates a new set
     of category weights to be used during scoring. Assumes that flavor_weight,
-    time_weight, and occasion_weight are non-negative integers. *)
+    time_weight, and occasion_weight are non-negative integers. Raises a Failure
+    exception if one or more of the weights are negative. *)
 let init_weights flavor_weight time_weight occasion_weight =
-  { flavor_weight; cook_time_weight = time_weight; occasion_weight }
+  if flavor_weight >= 0 && time_weight >= 0 && occasion_weight >= 0 then
+    { flavor_weight; cook_time_weight = time_weight; occasion_weight }
+  else failwith "ERROR: Weights must be non-negative"
