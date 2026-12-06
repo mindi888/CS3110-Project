@@ -4,6 +4,7 @@
 (executable
  (name main)
  (modes js)
+ (js_of_ocaml (javascript_files sqlite3_stubs.js))
  (libraries recipebook yojson js_of_ocaml)
  (preprocess
   (pps js_of_ocaml-ppx)))

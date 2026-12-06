@@ -30,6 +30,12 @@ let remove_attr e k = e##removeAttribute (Js.string k)
 let show e = remove_attr e "hidden"
 let hide e = set_attr e "hidden" ""
 
+let user_nav_items () =
+  Dom.list_of_nodeList (doc##querySelectorAll (Js.string ".user-nav"))
+
+let show_user_nav () = List.iter show (user_nav_items ())
+let hide_user_nav () = List.iter hide (user_nav_items ())
+
 let set_disabled e b =
   if b then set_attr e "disabled" "" else remove_attr e "disabled"
 
@@ -142,19 +148,6 @@ let recipe_art ?(small = true) r =
            Js._false);
       img
 
-(** [site_name url] is the website in [url] without "https://" or "www.", e.g.
-    ["tasty.co"] for ["https://tasty.co/recipe/bread"]. *)
-let site_name url =
-  let strip prefix s =
-    if String.starts_with ~prefix s then
-      String.sub s (String.length prefix)
-        (String.length s - String.length prefix)
-    else s
-  in
-  let host = url |> strip "https://" |> strip "http://" |> strip "www." in
-  match String.index_opt host '/' with
-  | Some i -> String.sub host 0 i
-  | None -> host
 
 (** [render_source box name] shows where recipe [name] came from in [box]: a
     link for a URL, plain text otherwise. *)
@@ -163,16 +156,13 @@ let render_source box name =
   match List.assoc_opt name sources with
   | None -> set_text box "unknown"
   | Some s when String.starts_with ~prefix:"http" s ->
-      let a = el ~text:(site_name s ^ " ↗") "a" [] in
+      let a = el ~text:(Display.site_name s ^ " ↗") "a" [] in
       set_attr a "href" s;
       set_attr a "target" "_blank";
       set_attr a "rel" "noopener noreferrer";
       Dom.appendChild box a
   | Some s -> set_text box s
 
-(* Labels that mean "none of the above" on a multi-select question. Picking one
-   clears the others, and picking anything else clears it. *)
-let exclusive_labels = [ "None of these"; "Doesn't matter" ]
 
 (** [label_for options v] is the label paired with value [v] in one of the
     [Answers] options tables, e.g. ["Vegan"] for [[Recipe.Vegan]] in
@@ -194,37 +184,6 @@ let tags r =
 let tag_list labels =
   el ~cls:"tag-list" "div" (List.map (fun t -> el ~text:t "span" []) labels)
 
-(** [format_amount x] writes [x] the way a recipe would, e.g. [1.5] is ["1½"]
-    and [0.625] is ["⅝"]. Amounts that are not close to an eighth or a third
-    fall back to two significant digits. *)
-let format_amount x =
-  if x <= 0. then ""
-  else
-    let whole = int_of_float x in
-    let rem = x -. float_of_int whole in
-    let fractions =
-      [
-        (0., "");
-        (0.125, "⅛");
-        (0.25, "¼");
-        (1. /. 3., "⅓");
-        (0.375, "⅜");
-        (0.5, "½");
-        (0.625, "⅝");
-        (2. /. 3., "⅔");
-        (0.75, "¾");
-        (0.875, "⅞");
-        (1., "+1");
-      ]
-    in
-    match
-      List.find_opt (fun (v, _) -> Float.abs (rem -. v) < 0.03) fractions
-    with
-    | Some (_, "+1") -> string_of_int (whole + 1)
-    | Some (_, "") when whole > 0 -> string_of_int whole
-    | Some (_, glyph) when glyph <> "" ->
-        if whole = 0 then glyph else string_of_int whole ^ glyph
-    | _ -> Printf.sprintf "%.2g" x
 
 (* ------------------------------------------------------------------ *)
 (* Saved recipes (browser localStorage)                                *)
@@ -232,14 +191,25 @@ let format_amount x =
 (* the save module once it supports saved recipes.                     *)
 (* ------------------------------------------------------------------ *)
 
-let saved_key = Js.string "dishcovery.saved"
+let current_username = ref None
+
+let saved_key () =
+  match !current_username with
+  | Some username -> Js.string ("dishcovery.saved." ^ username)
+  | None -> Js.string "dishcovery.saved.guest"
+
 let storage () = Js.Optdef.to_option Dom_html.window##.localStorage
+
+let delete_saved_recipes username =
+  match storage () with
+  | None -> ()
+  | Some s -> s##removeItem (Js.string ("dishcovery.saved." ^ username))
 
 let saved_names () =
   match storage () with
   | None -> []
   | Some s -> (
-      match Js.Opt.to_option (s##getItem saved_key) with
+      match Js.Opt.to_option (s##getItem (saved_key ())) with
       | None -> []
       | Some v ->
           String.split_on_char '\n' (Js.to_string v)
@@ -254,7 +224,8 @@ let toggle_saved name =
     else names @ [ name ]
   in
   Option.iter
-    (fun s -> s##setItem saved_key (Js.string (String.concat "\n" updated)))
+    (fun s ->
+      s##setItem (saved_key ()) (Js.string (String.concat "\n" updated)))
     (storage ());
   set_text (by_id "saved-count") (pad2 (List.length updated))
 
@@ -286,6 +257,38 @@ type origin =
 
 let detail_origin = ref From_results
 
+let selections_json () =
+  Array.to_list selections
+  |> List.map (fun labels -> `List (List.map (fun s -> `String s) labels))
+  |> fun x -> `List x |> Yojson.Basic.to_string
+
+let save_preferences () =
+  match !current_username with
+  | None -> Dom_html.window##alert (Js.string "Please log in first.")
+  | Some username ->
+      let xhr = XmlHttpRequest.create () in
+
+      xhr##.onreadystatechange :=
+        Js.wrap_callback (fun () ->
+            if xhr##.readyState = XmlHttpRequest.DONE then
+              begin if xhr##.status >= 200 && xhr##.status < 300 then begin
+                set_text (by_id "save-preferences") "PREFERENCES SAVED ✓";
+
+                show (by_id "use-saved-preferences")
+              end
+              else
+                Dom_html.window##alert (Js.string "Could not save preferences.")
+              end);
+
+      xhr##_open (Js.string "POST")
+        (Js.string ("http://localhost:8080/preferences/" ^ username))
+        Js._true;
+
+      xhr##setRequestHeader (Js.string "Content-Type")
+        (Js.string "application/json");
+
+      xhr##send (Js.some (Js.string (selections_json ())))
+
 (* ------------------------------------------------------------------ *)
 (* Screens                                                             *)
 (* ------------------------------------------------------------------ *)
@@ -295,9 +298,121 @@ let go screen =
     (fun s ->
       let e = by_id ("screen-" ^ s) in
       if s = screen then show e else hide e)
-    [ "welcome"; "questions"; "results"; "saved"; "detail" ];
+    [ "login"; "welcome"; "questions"; "results"; "saved"; "detail" ];
   (if screen = "welcome" then show else hide) (by_id "header-note");
   scroll_top ()
+
+let update_saved_preferences_button username =
+  let xhr = XmlHttpRequest.create () in
+
+  xhr##.onreadystatechange :=
+    Js.wrap_callback (fun () ->
+        if xhr##.readyState = XmlHttpRequest.DONE then
+          begin if xhr##.status >= 200 && xhr##.status < 300 then begin
+            let body =
+              match Js.Opt.to_option xhr##.responseText with
+              | Some text -> Js.to_string text
+              | None -> ""
+            in
+
+            let json = Yojson.Basic.from_string body in
+
+            match json with
+            | `Assoc [ ("status", `String "none") ] ->
+                hide (by_id "use-saved-preferences")
+            | `List _ -> show (by_id "use-saved-preferences")
+            | _ -> hide (by_id "use-saved-preferences")
+          end
+          else hide (by_id "use-saved-preferences")
+          end);
+
+  xhr##_open (Js.string "GET")
+    (Js.string ("http://localhost:8080/preferences/" ^ username))
+    Js._true;
+
+  xhr##send Js.null
+
+let submit_username () =
+  let input = Js.Unsafe.coerce (by_id "username-input") in
+  let username = String.trim (Js.to_string input##.value) in
+
+  if username = "" then
+    set_text (by_id "username-error") "Please enter a username."
+  else begin
+    let xhr = XmlHttpRequest.create () in
+
+    xhr##.onreadystatechange :=
+      Js.wrap_callback (fun () ->
+          if xhr##.readyState = XmlHttpRequest.DONE then
+            begin if xhr##.status >= 200 && xhr##.status < 300 then begin
+              current_username := Some username;
+              set_text (by_id "saved-count")
+                (pad2 (List.length (saved_names ())));
+              set_text (by_id "username-error") "";
+              set_text (by_id "username-display")
+                ("USER_" ^ String.uppercase_ascii username);
+              update_saved_preferences_button username;
+              show_user_nav ();
+              current_username := Some username;
+              set_text (by_id "username-display") ("USER: " ^ username);
+              go "welcome"
+            end
+            else
+              set_text (by_id "username-error") "Could not connect to server."
+            end);
+
+    xhr##_open (Js.string "POST")
+      (Js.string ("http://localhost:8080/user/" ^ username))
+      Js._true;
+
+    xhr##send Js.null
+  end
+
+let logout () =
+  current_username := None;
+  let input = Js.Unsafe.coerce (by_id "username-input") in
+  input##.value := Js.string "";
+
+  set_text (by_id "username-display") "";
+  set_text (by_id "saved-count") "00";
+
+  hide (by_id "use-saved-preferences");
+
+  Array.fill selections 0 n_questions [];
+  step := 0;
+
+  hide_user_nav ();
+  go "login"
+
+let delete_account () =
+  match !current_username with
+  | None -> ()
+  | Some username ->
+      if
+        Js.to_bool
+          (Dom_html.window##confirm
+             (Js.string
+                "Are you sure you want to delete your account and saved \
+                 preferences?"))
+      then begin
+        let xhr = XmlHttpRequest.create () in
+
+        xhr##.onreadystatechange :=
+          Js.wrap_callback (fun () ->
+              if xhr##.readyState = XmlHttpRequest.DONE then
+                if xhr##.status >= 200 && xhr##.status < 300 then begin
+                  delete_saved_recipes username;
+                  logout ()
+                end
+                else
+                  Dom_html.window##alert (Js.string "Could not delete account."));
+
+        xhr##_open (Js.string "DELETE")
+          (Js.string ("http://localhost:8080/user/" ^ username))
+          Js._true;
+
+        xhr##send Js.null
+      end
 
 (* ---------- Questions ---------- *)
 
@@ -357,14 +472,7 @@ and select label =
   let current = selections.(!step) in
   selections.(!step) <-
     (match Questions.get_style questions.(!step) with
-    | Questions.Checkboxes ->
-        if List.mem label exclusive_labels then [ label ]
-        else
-          let others =
-            List.filter (fun l -> not (List.mem l exclusive_labels)) current
-          in
-          if List.mem label others then List.filter (fun l -> l <> label) others
-          else others @ [ label ]
+    | Questions.Checkboxes -> Display.toggle_choice current label
     | Questions.Buttons | Questions.Dropdown -> [ label ]);
   render_question ()
 
@@ -377,25 +485,19 @@ let start_questions ~reset =
 (* ---------- Recipe detail ---------- *)
 
 let render_ingredients r =
-  let ratio =
-    float_of_int !servings /. float_of_int (max 1 (Recipe.servings r))
-  in
   set_text (by_id "servings-count") (string_of_int !servings);
   set_text (by_id "detail-servings") (string_of_int !servings);
   let box = by_id "detail-ingredients" in
   clear box;
   List.iter
     (fun (title, items) ->
-      let row (ing : Recipe.ingredient) =
-        let amount =
-          String.trim (format_amount (ing.amount *. ratio) ^ " " ^ ing.unit)
-        in
-        el "li" [ el ~text:amount "span" []; el ~text:ing.item "p" [] ]
+      let row (amount, item) =
+        el "li" [ el ~text:amount "span" []; el ~text:item "p" [] ]
       in
       Dom.appendChild box
         (el ~cls:"ingredient-group" "div"
            [ el ~text:title "h3" []; el "ul" (List.map row items) ]))
-    (Recipe.get_ing r)
+    (Display.ingredient_groups r !servings)
 
 let render_save_button r =
   let saved = is_saved (Recipe.get_name r) in
@@ -479,12 +581,21 @@ let recipe_card i r ~why_title ~why_text ~actions =
 (* ---------- Results ---------- *)
 
 let show_results () =
+  Array.iteri
+    (fun i xs ->
+      Console.console##log
+        (Js.string
+           (Printf.sprintf "QUESTION %d: [%s]" i (String.concat ", " xs))))
+    selections;
   let answers =
     Questions.selections_to_answers
       (List.mapi (fun i q -> (q, selections.(i))) Questions.questions)
   in
   chosen_servings := Answers.get_serving answers;
-  let top = take 3 (Scoring.rank answers (Scoring.filter answers recipes)) in
+  let weights = Scoring.init_weights 1 1 1 in
+  let top =
+    take 3 (Scoring.rank weights answers (Scoring.filter answers recipes))
+  in
   (match top with
   | [] ->
       show (by_id "results-empty");
@@ -548,11 +659,72 @@ let rec show_saved () =
         saved);
   go "saved"
 
+let use_saved_preferences () =
+  match !current_username with
+  | None -> ()
+  | Some username ->
+      let xhr = XmlHttpRequest.create () in
+
+      xhr##.onreadystatechange :=
+        Js.wrap_callback (fun () ->
+            if xhr##.readyState = XmlHttpRequest.DONE then
+              begin if xhr##.status >= 200 && xhr##.status < 300 then begin
+                let body =
+                  match Js.Opt.to_option xhr##.responseText with
+                  | Some text -> Js.to_string text
+                  | None -> ""
+                in
+                let json = Yojson.Basic.from_string body in
+
+                match json with
+                | `Assoc [ ("status", `String "none") ] ->
+                    Dom_html.window##alert
+                      (Js.string "You do not have any saved preferences yet.")
+                | `List saved ->
+                    let loaded =
+                      saved
+                      |> List.map (function
+                        | `List labels ->
+                            List.map Yojson.Basic.Util.to_string labels
+                        | _ -> [])
+                      |> Array.of_list
+                    in
+
+                    if Array.length loaded = Array.length selections then begin
+                      Array.iteri
+                        (fun i labels -> selections.(i) <- labels)
+                        loaded;
+
+                      show_results ()
+                    end
+                    else
+                      Dom_html.window##alert
+                        (Js.string "Saved preferences could not be loaded.")
+                | _ ->
+                    Dom_html.window##alert
+                      (Js.string "Saved preferences could not be loaded.")
+              end
+              else
+                Dom_html.window##alert
+                  (Js.string "Could not connect to saved preferences.")
+              end);
+
+      xhr##_open (Js.string "GET")
+        (Js.string ("http://localhost:8080/preferences/" ^ username))
+        Js._true;
+
+      xhr##send Js.null
 (* ------------------------------------------------------------------ *)
 (* Wiring                                                              *)
 (* ------------------------------------------------------------------ *)
 
 let () =
+  hide_user_nav ();
+  on_click (by_id "username-continue") submit_username;
+  on_click (by_id "logout") logout;
+  on_click (by_id "delete-account") delete_account;
+  on_click (by_id "save-preferences") save_preferences;
+  on_click (by_id "use-saved-preferences") use_saved_preferences;
   set_text (by_id "saved-count") (pad2 (List.length (saved_recipes ())));
   on_click (by_id "home") (fun () -> go "welcome");
   on_click (by_id "nav-saved") show_saved;
@@ -591,4 +763,5 @@ let () =
   on_click (by_id "save")
     (with_recipe (fun r ->
          toggle_saved (Recipe.get_name r);
-         render_save_button r))
+         render_save_button r));
+  on_click (by_id "use-saved-preferences") use_saved_preferences

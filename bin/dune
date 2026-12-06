@@ -2,3 +2,7 @@
  (public_name recipebook)
  (name main)
  (libraries recipebook))
+
+(executable
+ (name server)
+ (libraries recipebook dream yojson))

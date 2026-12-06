@@ -17,3 +17,5 @@ _opam/
 # Mac and editor clutter
 .DS_Store
 .vscode/
+
+users.db

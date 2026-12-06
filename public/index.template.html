@@ -23,14 +23,53 @@
           <span>dishcovery.ml</span>
         </button>
         <nav class="code-nav" aria-label="Site navigation">
-          <button id="nav-saved" type="button">SAVED <b id="saved-count">00</b></button>
+          <span id="username-display" class="user-nav"></span>
+
+          <button id="nav-saved" class="user-nav" type="button">
+            SAVED <b id="saved-count">00</b>
+          </button>
+
+          <button id="logout" class="user-nav" type="button">
+            LOGOUT
+          </button>
+
+          <button id="delete-account" class="user-nav" type="button">
+            DELETE ACCOUNT
+          </button>
+
           <span>CS 3110</span>
         </nav>
-        <span id="header-note" class="header-note">status: ready_to_cook</span>
+        <span id="header-note" class="header-note" hidden>
+          status: ready_to_cook
+        </span>
       </header>
 
+      <!-- ===================== LOGIN ===================== -->
+      <section id="screen-login">
+        <div class="welcome-grid">
+          <section class="welcome-copy">
+            <p class="kicker"><span></span>USER_PROFILE</p>
+            <h1>Welcome to <em>dishcovery.ml</em>.</h1>
+            <p class="lead">Enter a username to load or save your preferences.</p>
+
+            <label for="username-input">Username</label>
+            <input
+              id="username-input"
+              type="text"
+              placeholder="Enter username"
+            />
+
+            <p id="username-error"></p>
+
+            <button id="username-continue" class="primary-button" type="button">
+              CONTINUE
+            </button>
+          </section>
+        </div>
+      </section>
+
       <!-- ===================== WELCOME ===================== -->
-      <section id="screen-welcome">
+      <section id="screen-welcome" hidden>
         <div class="welcome-grid">
           <section class="welcome-copy">
             <p class="kicker"><span></span>DISHCOVERY / OCAML EDITION</p>
@@ -44,10 +83,15 @@
               <span class="code-prompt">03</span>
               <code>| _ -&gt; make_snack ()<span class="code-cursor"></span></code>
             </div>
-            <button id="start" class="primary-button" type="button">
-              RUN FIND_RECIPE.EXE
-              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/></svg>
-            </button>
+            <div class="welcome-actions">
+              <button id="start" class="primary-button" type="button">
+                RUN FIND_RECIPE.EXE
+              </button>
+
+              <button id="use-saved-preferences" class="edit-link" type="button">
+                USE SAVED PREFERENCES
+              </button>
+            </div>
             <p class="tiny-note">6 inputs · 0 accounts · 3 delicious outputs</p>
           </section>
           <div class="hero-art">
@@ -119,6 +163,7 @@
               <p><code>Scoring.scored_recipe list</code> · sorted by match score</p>
             </div>
             <div class="results-controls">
+              <button id="save-preferences" class="edit-link" type="button">SAVE PREFERENCES</button>
               <button id="edit-answers" class="edit-link" type="button">Edit my answers</button>
             </div>
           </section>
