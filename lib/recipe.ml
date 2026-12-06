@@ -1,5 +1,7 @@
 open Yojson.Basic.Util
 
+let () = Random.self_init ()
+
 type flavor =
   | Sweet
   | Savory
@@ -126,6 +128,8 @@ let load_all dir =
   |> List.map Yojson.Basic.from_file
   |> List.map create
 
+let shuffle (l: recipe list) = BatList.shuffle l
+
 let get_name r = r.name
 let get_flavor r = r.flavor
 let get_restrict r = r.restricts
@@ -137,7 +141,7 @@ let get_ing r = r.ingredients
 let get_directions r = r.directions
 
 let frac x =
-  let fractions = [ 0.; 0.125; 0.25; 0.33; 0.5; 0.66; 0.75; 1. ] in
+  let fractions = [ 0.; 0.0625; 0.125; 0.25; 0.33; 0.5; 0.66; 0.75; 1. ] in
   let whole = Float.trunc x in
   let deci = x -. whole in
   let closest =
@@ -150,11 +154,14 @@ let frac x =
   whole +. closest
 
 let scale i s =
-  if i.unit = "Oz" then
-    { i with amount = Float.round (i.amount *. s *. 100.) /. 100. }
+  if i.unit = "Oz" || i.unit = "lbs" then
+    {
+      i with
+      amount = Float.max 0.125 (Float.round (i.amount *. s *. 100.) /. 100.);
+    }
   else
     let x = i.amount *. s in
     match i.unit with
-    | "" | "Fillet" | "Packs" ->
+    | "" | "Fillets" | "Cloves"| "Pieces"| "box" | "Cubes" ->
         { i with amount = Float.max 1. (Float.round x) }
-    | _ -> { i with amount = frac x }
+    | _ -> { i with amount = Float.max 0.0625 (frac x) }

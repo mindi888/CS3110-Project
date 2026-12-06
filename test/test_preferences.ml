@@ -8,8 +8,8 @@ let preferences_tests =
   [
     ( "saved preferences load with the same values" >:: fun _ ->
       let original =
-        Answers.make ~flavor:(Some Recipe.Savory) ~restrict:[ Recipe.Vegan ] ~time:30
-          ~serving:4 ~allergens:[] ~occasion:[]
+        Answers.make ~flavor:(Some Recipe.Savory) ~restrict:[ Recipe.Vegan ]
+          ~time:30 ~serving:4 ~allergens:[] ~occasion:[]
       in
       let filename = Filename.temp_file "preferences_test" ".dat" in
 
@@ -35,8 +35,8 @@ let labels_tests =
   [
     ( "answers convert back to display labels" >:: fun _ ->
       let a =
-        Answers.make ~flavor:(Some Recipe.Savory) ~restrict:[ Recipe.Vegan ] ~time:30
-          ~serving:4 ~allergens:[ Recipe.Gluten ] ~occasion:[]
+        Answers.make ~flavor:(Some Recipe.Savory) ~restrict:[ Recipe.Vegan ]
+          ~time:30 ~serving:4 ~allergens:[ Recipe.Gluten ] ~occasion:[]
       in
 
       let labels = Preferences.to_labels a in

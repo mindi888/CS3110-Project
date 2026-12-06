@@ -148,7 +148,6 @@ let recipe_art ?(small = true) r =
            Js._false);
       img
 
-
 (** [render_source box name] shows where recipe [name] came from in [box]: a
     link for a URL, plain text otherwise. *)
 let render_source box name =
@@ -162,7 +161,6 @@ let render_source box name =
       set_attr a "rel" "noopener noreferrer";
       Dom.appendChild box a
   | Some s -> set_text box s
-
 
 (** [label_for options v] is the label paired with value [v] in one of the
     [Answers] options tables, e.g. ["Vegan"] for [[Recipe.Vegan]] in
@@ -183,7 +181,6 @@ let tags r =
 
 let tag_list labels =
   el ~cls:"tag-list" "div" (List.map (fun t -> el ~text:t "span" []) labels)
-
 
 (* ------------------------------------------------------------------ *)
 (* Saved recipes (browser localStorage)                                *)
@@ -594,7 +591,7 @@ let show_results () =
   chosen_servings := Answers.get_serving answers;
   let weights = Scoring.init_weights 1 1 1 in
   let top =
-    take 3 (Scoring.rank weights answers (Scoring.filter answers recipes))
+    take 3 (Scoring.rank weights answers (Recipe.shuffle (Scoring.filter answers recipes)))
   in
   (match top with
   | [] ->

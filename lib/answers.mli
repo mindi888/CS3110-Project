@@ -39,12 +39,12 @@ val make :
   serving:int ->
   occasion:Recipe.occasions list ->
   answers
-(** [make ~flavor ~allergens ~restrict ~time ~serving ~occasion] is the answers with
-    flavor preference [flavor] ([None] for no preference), allergens to avoid
-    [allergens], dietary restrictions a recipe must meet [restrict], maximum
-    cooking time [time] in minutes, [serving] servings, and occasions
-    [occasion] (empty means any).
-    Raises: [Invalid_argument] if [time < 1] or [serving < 1]. *)
+(** [make ~flavor ~allergens ~restrict ~time ~serving ~occasion] is the answers
+    with flavor preference [flavor] ([None] for no preference), allergens to
+    avoid [allergens], dietary restrictions a recipe must meet [restrict],
+    maximum cooking time [time] in minutes, [serving] servings, and occasions
+    [occasion] (empty means any). Raises: [Invalid_argument] if [time < 1] or
+    [serving < 1]. *)
 
 val get_flavor : answers -> Recipe.flavor option
 (** [get_flavor a] is the flavor preference in [a], e.g. [Some Recipe.Sweet];
@@ -55,8 +55,8 @@ val get_allergens : answers -> Recipe.allergens list
     [[Recipe.Gluten; Recipe.Nuts]]; [[]] if there are none. *)
 
 val get_restrict : answers -> Recipe.restrictions list
-(** [get_restrict a] is the dietary restrictions a recipe must meet in [a],
-    e.g. [[Recipe.Vegan; Recipe.Kosher]]; [[]] if there are none. *)
+(** [get_restrict a] is the dietary restrictions a recipe must meet in [a], e.g.
+    [[Recipe.Vegan; Recipe.Kosher]]; [[]] if there are none. *)
 
 val get_time : answers -> int
 (** [get_time a] is the maximum cooking time in minutes in [a]; [max_int] if the
@@ -68,4 +68,3 @@ val get_serving : answers -> int
 val get_occasion : answers -> Recipe.occasions list
 (** [get_occasion a] is the occasions in [a], e.g.
     [[Recipe.Dessert; Recipe.Party]]; [[]] means any occasion. *)
-

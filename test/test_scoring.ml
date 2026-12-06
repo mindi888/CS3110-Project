@@ -143,12 +143,11 @@ let single_allergen_drop _ =
 
 (* --------------------- BEGINNING OF RANKING TESTS ------------------------ *)
 
-(* MS2 TESTS - NOT INCLUDING MS3 ADDITIONS: Scoring is entirely based on flavor 
-  and cook time - all occasion information is omitted (weight = 0) 
-  NOTE: Tests and expected outputs were altered during MS3 work period to 
-  account for new variants, an updated scoring system with equal weights in the 
-  flavor and scoring categories, advanced time scoring, and a new message 
-  format. *)
+(* MS2 TESTS - NOT INCLUDING MS3 ADDITIONS: Scoring is entirely based on flavor
+   and cook time - all occasion information is omitted (weight = 0) NOTE: Tests
+   and expected outputs were altered during MS3 work period to account for new
+   variants, an updated scoring system with equal weights in the flavor and
+   scoring categories, advanced time scoring, and a new message format. *)
 
 (* ----------------- SCORING TESTS: FLAVOR AND TIME ONLY ------------------- *)
 
@@ -506,7 +505,6 @@ let filter_tests_suite =
          "Filtering with no allergens, multiple restrictions, and a recipe \
           list with one recipe that satisfies but not all restrictions drops \
           the recipe" >:: restriction_violated;
-
          "Filtering with both allergens, restrictions, and a recipe list that \
           meets all criteria returns the entire list" >:: recipe_list_okay;
          "Filtering with allergens, restrictions, and a recipe list where one \
@@ -547,7 +545,6 @@ let rank_tests_ms2_suite =
          "A flavor preference of 'Either' gives both savory and sweet recipes \
           a flavor score of 0 with the proper explanation"
          >:: no_flavor_preference;
-         
          "Ranking a list of three recipes that satisfy none, one, or both of \
           the user's preferences should produce the correct score and \
           explanation for each recipe" >:: independent_scores;
