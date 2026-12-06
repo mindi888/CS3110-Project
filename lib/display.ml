@@ -214,7 +214,7 @@ let amount_text x =
     | Some (_, "+1") -> string_of_int (whole + 1)
     | Some (_, "") when whole > 0 -> string_of_int whole
     | Some (_, frac) when frac <> "" ->
-        if whole = 0 then frac else string_of_int whole ^ frac
+        if whole = 0 then frac else string_of_int whole ^ " " ^ frac
     | _ -> Printf.sprintf "%.2g" x
 
 let format_amount (ing : Recipe.ingredient) s =
