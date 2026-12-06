@@ -1,9 +1,5 @@
 (** Filters and scores lists of recipes based on user's criteria *)
 
-(* Questionable design choice (finalize for MS3): When user inputs additional
-   preferences/restrictions after initial ranking, clients to scoring are
-   responsible for calling the right methods to re-compute everything? *)
-
 type scored_recipe
 (** Type representation of a scored recipe, which contains a recipe, its score,
     and an explanation for its score. *)
@@ -41,4 +37,5 @@ val explain_score : scored_recipe -> string
 val init_weights : int -> int -> int -> score_weights
 (** [init_weights flavor_weight time_weight occasion_weight] creates a new set
     of category weights to be used during scoring. Assumes that flavor_weight,
-    time_weight, and occasion_weight are non-negative integers. *)
+    time_weight, and occasion_weight are non-negative integers. Raises a Failure
+    exception if one or more of the weights are negative. *)

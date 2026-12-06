@@ -591,7 +591,7 @@ let show_results () =
   chosen_servings := Answers.get_serving answers;
   let weights = Scoring.init_weights 1 1 1 in
   let top =
-    take 3 (Scoring.rank weights answers (Recipe.shuffle (Scoring.filter answers recipes)))
+    take 6 (Scoring.rank weights answers (Recipe.shuffle (Scoring.filter answers recipes)))
   in
   (match top with
   | [] ->
