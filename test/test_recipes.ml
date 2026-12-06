@@ -9,7 +9,7 @@ let rec checkIng num lst =
   | len :: rest, (_, l) :: r -> len = List.length l && checkIng rest r
   | _ -> false
 
-  let testMatcha =
+let testMatcha =
   [
     ( "Test if matcha cookie recipes were properly parsed" >:: fun _ ->
       let matcha =
@@ -73,7 +73,8 @@ let testMac =
         { Recipe.item = "smoked paprika"; amount = 0.5; unit = "TSP" }
         paprika;
       let carrot = List.find (fun s -> s.Recipe.item = "carrot") ing in
-      assert_equal { Recipe.item = "carrot"; amount = 1.0; unit = "" } carrot );]
+      assert_equal { Recipe.item = "carrot"; amount = 1.0; unit = "" } carrot );
+  ]
 
 let ing item amount unit = { Recipe.item; amount; unit }
 
@@ -81,10 +82,29 @@ let ing_eq (a : Recipe.ingredient) (b : Recipe.ingredient) =
   a.item = b.item && a.unit = b.unit && Float.abs (a.amount -. b.amount) < 1e-6
 
 let testConversion =
-  ["doubling by a whole factor" >:: (fun _ -> assert_equal ~cmp:ing_eq (ing "flour" 2. "Cup") (Recipe.scale (ing "flour" 1. "Cup") 2.));
-  "smaller by a 1/4" >:: (fun _ -> assert_equal ~cmp:ing_eq (ing "flour" 0.25 "Cup") (Recipe.scale (ing "flour" 1. "Cup") 0.25));
-  "Increase by 1.5 but with object with only whole values" >:: (fun _ -> assert_equal ~cmp:ing_eq (ing "egg" 2. "") (Recipe.scale (ing "egg" 1. "") 2.));
-  "decrease by a repeating fraction" >:: (fun _ -> assert_equal ~cmp:ing_eq (ing "salt" 0.25 "Cup") (Recipe.scale (ing "salt" 2. "Cup") (1. /. 7.)));]  
-let tests = "test suite" >::: testMatcha @ testMac @ testConversion
+  [
+    ( "doubling by a whole factor" >:: fun _ ->
+      assert_equal ~cmp:ing_eq (ing "flour" 2. "Cup")
+        (Recipe.scale (ing "flour" 1. "Cup") 2.) );
+    ( "smaller by a 1/4" >:: fun _ ->
+      assert_equal ~cmp:ing_eq (ing "flour" 0.25 "Cup")
+        (Recipe.scale (ing "flour" 1. "Cup") 0.25) );
+    ( "Increase by 1.5 but with object with only whole values" >:: fun _ ->
+      assert_equal ~cmp:ing_eq (ing "egg" 2. "")
+        (Recipe.scale (ing "egg" 1. "") 2.) );
+    ( "decrease by a repeating fraction" >:: fun _ ->
+      assert_equal ~cmp:ing_eq (ing "salt" 0.25 "Cup")
+        (Recipe.scale (ing "salt" 2. "Cup") (1. /. 7.)) );
+    ( "smallest value is not 0 for eggs" >:: fun _ ->
+      assert_equal ~cmp:ing_eq (ing "egg" 1. "")
+        (Recipe.scale (ing "egg" 1. "") 0.5) );
+    ( "make sure that the scaled amount is not 0" >:: fun _ ->
+      assert_equal ~cmp:ing_eq (ing "salt" 0.125 "Cup")
+        (Recipe.scale (ing "salt" 1. "Cup") (1. /. 24.)) );
+    ( "increase with a repeating fraction" >:: fun _ ->
+      assert_equal ~cmp:ing_eq (ing "salt" 1.5 "Cup")
+        (Recipe.scale (ing "salt" 1. "Cup") (35. /. 24.)) );
+  ]
 
+let tests = "test suite" >::: testMatcha @ testMac @ testConversion
 let _ = run_test_tt_main tests
