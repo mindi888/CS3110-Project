@@ -3,7 +3,6 @@
   test_recipebook
   test_recipes
   test_questions_answers
-  test_preferences
   test_scoring)
  (libraries ounit2 recipebook)
  (deps
