@@ -9,19 +9,19 @@
     "ingredients": {
         "Chicken":[
             { "item": "Chicken Thighs", "amount": 4, "unit": ""},
-            { "item": "Ginger", "amount": 2, "unit": "Pieces" },
+            { "item": "Ginger", "amount": 2, "unit": "" },
             { "item": "Spring Onions", "amount": 2, "unit": "" },
             { "item": "Jujube Dates", "amount": 5, "unit": ""}
         ],
         "sauce": [
-             { "item": "Ginger", "amount": 1, "unit": "Piece"},
+             { "item": "Ginger", "amount": 1, "unit": ""},
              { "item": "Spring Onions", "amount": 4, "unit": ""},
              { "item": "Chili Flakes", "amount": 1, "unit": "TBSP" },
              { "item": "Soy Sauce", "amount": 2, "unit": "TBSP" },
              { "item": "Sugar", "amount": 1, "unit": "TBSP" },
              { "item": "Salt", "amount": 1, "unit": "TBSP" },
              { "item": "Oyster Sauce", "amount": 1, "unit": "TBSP" },
-             { "item": "Oil", "amount": 0.25, "unit": "Cups" }
+             { "item": "Oil", "amount": 0.25, "unit": "Cup" }
         ]
     },
      "directions": [

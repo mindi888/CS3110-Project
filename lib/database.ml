@@ -1,4 +1,4 @@
-let db = Sqlite3.db_open "users.db"
+let db = lazy (Sqlite3.db_open "users.db")
 
 let create_tables () =
   let users_sql =
@@ -23,12 +23,12 @@ let create_tables () =
     );
     |}
   in
-  ignore (Sqlite3.exec db users_sql);
-  ignore (Sqlite3.exec db saved_sql)
+  ignore (Sqlite3.exec (Lazy.force db) users_sql);
+  ignore (Sqlite3.exec (Lazy.force db) saved_sql)
 
 let user_exists username =
   let sql = "SELECT username FROM user_preferences WHERE username = ?;" in
-  let stmt = Sqlite3.prepare db sql in
+  let stmt = Sqlite3.prepare (Lazy.force db) sql in
 
   ignore (Sqlite3.bind stmt 1 (Sqlite3.Data.TEXT username));
 
@@ -43,7 +43,7 @@ let user_exists username =
 
 let create_user username =
   let sql = "INSERT OR IGNORE INTO user_preferences (username) VALUES (?);" in
-  let stmt = Sqlite3.prepare db sql in
+  let stmt = Sqlite3.prepare (Lazy.force db) sql in
 
   ignore (Sqlite3.bind stmt 1 (Sqlite3.Data.TEXT username));
   ignore (Sqlite3.step stmt);
@@ -136,7 +136,7 @@ let save_preferences username answers =
     |}
   in
 
-  let stmt = Sqlite3.prepare db sql in
+  let stmt = Sqlite3.prepare (Lazy.force db) sql in
 
   ignore
     (Sqlite3.bind stmt 1
@@ -178,13 +178,13 @@ let save_preferences username answers =
 
 let delete_user username =
   let delete_saved = "DELETE FROM saved_recipes WHERE username = ?;" in
-  let stmt1 = Sqlite3.prepare db delete_saved in
+  let stmt1 = Sqlite3.prepare (Lazy.force db) delete_saved in
   ignore (Sqlite3.bind stmt1 1 (Sqlite3.Data.TEXT username));
   ignore (Sqlite3.step stmt1);
   ignore (Sqlite3.finalize stmt1);
 
   let delete_user = "DELETE FROM user_preferences WHERE username = ?;" in
-  let stmt2 = Sqlite3.prepare db delete_user in
+  let stmt2 = Sqlite3.prepare (Lazy.force db) delete_user in
   ignore (Sqlite3.bind stmt2 1 (Sqlite3.Data.TEXT username));
   ignore (Sqlite3.step stmt2);
   ignore (Sqlite3.finalize stmt2)
@@ -198,7 +198,7 @@ let load_preferences username =
     |}
   in
 
-  let stmt = Sqlite3.prepare db sql in
+  let stmt = Sqlite3.prepare (Lazy.force db) sql in
 
   ignore (Sqlite3.bind stmt 1 (Sqlite3.Data.TEXT username));
 
@@ -240,7 +240,7 @@ let save_recipe username recipe_name =
   let sql =
     "INSERT OR IGNORE INTO saved_recipes (username, recipe_name) VALUES (?, ?);"
   in
-  let stmt = Sqlite3.prepare db sql in
+  let stmt = Sqlite3.prepare (Lazy.force db) sql in
   ignore (Sqlite3.bind stmt 1 (Sqlite3.Data.TEXT username));
   ignore (Sqlite3.bind stmt 2 (Sqlite3.Data.TEXT recipe_name));
   ignore (Sqlite3.step stmt);
@@ -250,7 +250,7 @@ let remove_saved_recipe username recipe_name =
   let sql =
     "DELETE FROM saved_recipes WHERE username = ? AND recipe_name = ?;"
   in
-  let stmt = Sqlite3.prepare db sql in
+  let stmt = Sqlite3.prepare (Lazy.force db) sql in
   ignore (Sqlite3.bind stmt 1 (Sqlite3.Data.TEXT username));
   ignore (Sqlite3.bind stmt 2 (Sqlite3.Data.TEXT recipe_name));
   ignore (Sqlite3.step stmt);
@@ -258,7 +258,7 @@ let remove_saved_recipe username recipe_name =
 
 let load_saved_recipes username =
   let sql = "SELECT recipe_name FROM saved_recipes WHERE username = ?;" in
-  let stmt = Sqlite3.prepare db sql in
+  let stmt = Sqlite3.prepare (Lazy.force db) sql in
   ignore (Sqlite3.bind stmt 1 (Sqlite3.Data.TEXT username));
 
   let rec loop acc =

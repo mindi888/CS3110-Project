@@ -70,7 +70,8 @@ let occasion_q =
     style = Checkboxes;
   }
 
-let questions = [ flavor_q; allergens_q; restrict_q; time_q; serving_q; occasion_q ]
+let questions =
+  [ flavor_q; allergens_q; restrict_q; time_q; serving_q; occasion_q ]
 
 let to_answers ~flavor ~allergens ~restrict ~time ~serving ~occasion =
   Answers.make

@@ -1,0 +1,41 @@
+{
+    "name": "Penne alla Vodka",
+    "flavor": "savory",
+    "allergens": ["gluten", "dairy", "meat", "poultry"],
+    "restrictions": [],
+    "occasions": ["dinner", "lunch", "party"],
+    "cooking_time_min": 45,
+    "servings": 6,
+    "ingredients": {
+        "Sauce": [
+            {"item": "olive oil", "amount": 1, "unit": "TBSP"},
+            {"item": "prosciutto, chopped", "amount": 0.25, "unit": "lbs"},
+            {"item": "vodka", "amount": 0.75, "unit": "Cup"},
+            {"item": "butter", "amount": 3, "unit": "TBSP"},
+            {"item": "garlic, minced", "amount": 3, "unit": "Cloves"},
+            {"item": "tomato paste", "amount": 2, "unit": "TBSP"},
+            {"item": "chicken broth", "amount": 0.25, "unit": "Cup"},
+            {"item": "crushed tomatoes", "amount": 28, "unit": "Oz"},
+            {"item": "heavy cream", "amount": 1, "unit": "Cup"}
+        ],
+        "Seasonings": [
+            {"item": "dried basil", "amount": 0.75, "unit": "TSP"},
+            {"item": "dried oregano", "amount": 0.5, "unit": "TSP"},
+            {"item": "red pepper flakes", "amount": 0.25, "unit": "TSP"}
+        ],
+        "Pasta": [
+            {"item": "penne", "amount": 1, "unit": "lbs"},
+            {"item": "reserved pasta water", "amount": 1, "unit": "Cup"}
+        ]
+    },
+    "directions": [
+        "Heat the olive oil over medium heat and cook the prosciutto until it starts to brown, 2 to 3 minutes. Set aside",
+        "Turn off the heat and add the vodka. Return to medium heat, scrape the pan, and reduce by half, 4 to 5 minutes",
+        "Add the butter and garlic and cook 1 to 2 minutes. Stir in the tomato paste, broth, seasonings, and prosciutto",
+        "Add the crushed tomatoes, bring to a boil, then simmer partly covered",
+        "Cook the penne according to box instructions and reserve 1 cup of pasta water",
+        "Lower the heat, stir the cream into the sauce, and add the penne",
+        "Add pasta water a little at a time to reach a consistency you prefer. Enjoy!"
+    ],
+    "source": "https://thecozycook.com/penne-alla-vodka/"
+}

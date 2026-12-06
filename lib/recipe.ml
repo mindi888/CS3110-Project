@@ -1,5 +1,7 @@
 open Yojson.Basic.Util
 
+let () = Random.self_init ()
+
 type flavor =
   | Sweet
   | Savory
@@ -61,6 +63,7 @@ let restrict = function
   | "kosher" -> Kosher
   | _ -> failwith "not a valid type restrictions"
 
+(**[allergy a] matches the allergy (string) to a allergy variant type*)
 let allergy = function
   | "gluten" -> Gluten
   | "dairy" -> Dairy
@@ -74,6 +77,7 @@ let allergy = function
   | "soy" -> Soy
   | _ -> failwith "not a valid type allergy"
 
+(**[occasion o] matches the occasion (string) to a occasion variant type*)
 let occasion = function
   | "snack" -> Snack
   | "side dish" -> SideDish
@@ -124,6 +128,8 @@ let load_all dir =
   |> List.map Yojson.Basic.from_file
   |> List.map create
 
+let shuffle (l: recipe list) = BatList.shuffle l
+
 let get_name r = r.name
 let get_flavor r = r.flavor
 let get_restrict r = r.restricts
@@ -133,3 +139,29 @@ let cook_time r = r.cook_time
 let servings r = r.servings
 let get_ing r = r.ingredients
 let get_directions r = r.directions
+
+let frac x =
+  let fractions = [ 0.; 0.0625; 0.125; 0.25; 0.33; 0.5; 0.66; 0.75; 1. ] in
+  let whole = Float.trunc x in
+  let deci = x -. whole in
+  let closest =
+    List.fold_left
+      (fun best n ->
+        let diff = Float.abs (deci -. n) in
+        if diff < Float.abs (deci -. best) then n else best)
+      0.0 fractions
+  in
+  whole +. closest
+
+let scale i s =
+  if i.unit = "Oz" || i.unit = "lbs" then
+    {
+      i with
+      amount = Float.max 0.125 (Float.round (i.amount *. s *. 100.) /. 100.);
+    }
+  else
+    let x = i.amount *. s in
+    match i.unit with
+    | "" | "Fillets" | "Cloves"| "Pieces"| "box" | "Cubes" ->
+        { i with amount = Float.max 1. (Float.round x) }
+    | _ -> { i with amount = Float.max 0.0625 (frac x) }

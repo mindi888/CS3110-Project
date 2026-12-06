@@ -1,0 +1,34 @@
+{
+    "name": "Baked Quiche",
+    "flavor": "savory",
+    "allergens": ["gluten", "dairy", "eggs"],
+    "restrictions": ["vegetarian", "halal", "kosher"],
+    "occasions": ["breakfast", "lunch", "party"],
+    "cooking_time_min": 90,
+    "servings": 8,
+    "ingredients": {
+        "Crust": [
+            {"item": "unbaked pie crust", "amount": 1, "unit": ""}
+        ],
+        "Filling": [
+            {"item": "large eggs", "amount": 4, "unit": ""},
+            {"item": "whole milk", "amount": 0.5, "unit": "Cup"},
+            {"item": "heavy cream", "amount": 0.5, "unit": "Cup"},
+            {"item": "salt", "amount": 0.25, "unit": "TSP"},
+            {"item": "pepper", "amount": 0.25, "unit": "TSP"},
+            {"item": "shredded cheese of choice", "amount": 1, "unit": "Cup"}
+        ],
+        "Optional": [
+            {"item": "vegetables, meat, cheese of choice", "amount": 2, "unit": "Cup"}
+        ]
+    },
+    "directions": [
+        "Preheat oven to 375° F",
+        "Place pie crust into a 9 in pie dish",
+        "Line the crust with parchment and pie weights and bake 15 to 16 minutes. Remove the weights, prick the bottom, and bake 7 to 8 minutes more",
+        "Lower the oven to 350° F",
+        "Mix the eggs, milk, cream, salt, and pepper until well combined. Stir in the cheese and optional add-ins and pour into the crust",
+        "Bake 45 to 55 minutes until the center is just set. Cool 15 minutes before slicing"
+    ],
+    "source": "https://sallysbakingaddiction.com/quiche-recipe/"
+}

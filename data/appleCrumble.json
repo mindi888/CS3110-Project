@@ -1,0 +1,84 @@
+{
+    "name": "Apple Crumble",
+    "flavor": "sweet",
+    "allergens": ["gluten", "dairy", "nuts"],
+    "restrictions": [
+        "vegetarian",
+        "halal",
+        "kosher"
+    ],
+    "occasions": [
+        "dessert",
+        "breakfast",
+        "party"
+    ],
+    "cooking_time_min": 70,
+    "servings": 8,
+    "ingredients": {
+        "Crumble": [
+            {
+                "item": "unsalted butter",
+                "amount": 12,
+                "unit": "TBSP"
+            },
+            {
+                "item": "all-purpose flour",
+                "amount": 1.5,
+                "unit": "Cup"
+            },
+            {
+                "item": "dark brown sugar, packed",
+                "amount": 1,
+                "unit": "Cup"
+            },
+            {
+                "item": "old-fashioned rolled oats",
+                "amount": 1,
+                "unit": "Cup"
+            },
+            {
+                "item": "pecans (chopped)",
+                "amount": 1,
+                "unit": "Cup"
+            },
+            {
+                "item": "kosher salt",
+                "amount": 1,
+                "unit": "TSP"
+            }
+        ],
+        "Filling": [
+            {
+                "item": "mixed apples of choice",
+                "amount": 3.5,
+                "unit": "lbs"
+            },
+            {
+                "item": "dark brown sugar, packed",
+                "amount": 0.5,
+                "unit": "Cup"
+            },
+            {
+                "item": "ground cinnamon",
+                "amount": 1,
+                "unit": "TBSP"
+            },
+            {
+                "item": "fresh lemon juice",
+                "amount": 2,
+                "unit": "TBSP"
+            }
+        ]
+    },
+    "directions": [
+        "Preheat oven to 350° F and butter a 9x13 baking dish",
+        "Mix the flour, 1 cup brown sugar, oats, pecans, and salt.",
+        "Melt the butter and stir into mixture with a fork until evenly moistened",
+        "Peel, core and cut apples into 1/2in wedges",
+        "Toss the apples in the dish with the remaining brown sugar, cinnamon, and lemon juice and spread evenly",
+        "Squeeze the crumb mixture into clumps and scatter over the apples",
+        "Bake 50 to 60 minutes until the apples are tender and the topping is deep golden.",
+        "Serve warm or at room temperature with ice cream or plain"
+    ],
+    "source": "https://cooking.nytimes.com/recipes/1018638-apple-crumble"
+}

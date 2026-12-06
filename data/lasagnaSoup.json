@@ -1,0 +1,42 @@
+{
+    "name": "Lasagna Soup",
+    "flavor": "savory",
+    "allergens": ["gluten", "dairy", "meat"],
+    "restrictions": [],
+    "occasions": ["lunch", "dinner"],
+    "cooking_time_min": 50,
+    "servings": 7,
+    "ingredients": {
+        "Soup": [
+            {"item": "lean ground beef", "amount": 0.5, "unit": "lbs"},
+            {"item": "ground Italian sausage", "amount": 0.5, "unit": "lbs"},
+            {"item": "salt", "amount": 0.125, "unit": "TSP"},
+            {"item": "black pepper", "amount": 0.125, "unit": "TSP"},
+            {"item": "yellow onion, chopped", "amount": 1, "unit": ""},
+            {"item": "olive oil", "amount": 1, "unit": "TBSP"},
+            {"item": "garlic, minced", "amount": 3, "unit": "Cloves"},
+            {"item": "tomato paste", "amount": 2, "unit": "TBSP"},
+            {"item": "marinara sauce", "amount": 24, "unit": "Oz"},
+            {"item": "red pepper flakes", "amount": 0.25, "unit": "TSP"},
+            {"item": "fresh parsley, chopped", "amount": 2, "unit": "TBSP"},
+            {"item": "dried oregano", "amount": 0.5, "unit": "TSP"},
+            {"item": "dried basil", "amount": 1, "unit": "TSP"},
+            {"item": "low sodium chicken broth", "amount": 7, "unit": "Cup"},
+            {"item": "lasagna noodles, broken into pieces", "amount": 9, "unit": ""}
+        ],
+        "Cheese Topping": [
+            {"item": "ricotta cheese", "amount": 10, "unit": "Oz"},
+            {"item": "shredded mozzarella cheese", "amount": 1, "unit": "Cup"},
+            {"item": "parmesan cheese", "amount": 0.5, "unit": "Cup"}
+        ]
+    },
+    "directions": [
+        "Cook ground beef and sausage in a large pot over medium-high heat, seasoning with salt and pepper. Drain any unwanted grease and set the meat aside",
+        "Heat the olive oil in the pot over medium heat and sauté the onion until soft. Add the garlic and cook 1 to 2 minutes more",
+        "Stir in the tomato paste, marinara, red pepper flakes, parsley, oregano, basil, broth and meat to the pot",
+        "Bring to a boil, add the broken noodles, reduce heat to medium-low, and simmer, stirring occasionally, until the noodles are tender",
+        "In a small bowl, mix the ricotta, mozzarella, and Parmesan. Then, add into the pot or set aside",
+        "If cheese is not added, serve with soup and a scoop of the mixture on top. Enjoy!"
+    ],
+    "source": "https://tastesbetterfromscratch.com/lasagna-soup/"
+}

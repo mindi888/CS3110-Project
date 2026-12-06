@@ -1,0 +1,23 @@
+{
+    "name": "Yogurt Parfait",
+    "flavor": "sweet",
+    "allergens": ["dairy", "gluten"],
+    "restrictions": ["vegetarian", "halal", "kosher"],
+    "occasions": ["breakfast", "snack", "dessert"],
+    "cooking_time_min": 10,
+    "servings": 2,
+    "ingredients": {
+        "Main":[
+        {"item": "plain Greek yogurt (any yogurt will do)", "amount": 0.5, "unit": "Cup"},
+        {"item": "granola", "amount": 0.5, "unit": "Cup"},
+        {"item": "fresh berries", "amount": 0.5, "unit": "Cup"},
+        {"item": "honey or maple syrup", "amount": 1,"unit": "TBSP"}
+        ]},
+    "directions": [
+        "In a glass or bowl, place a layer (1/4 of the total amount) of yogurt at the bottom",
+        "Add a layer of the berries (1/4 of the total amount) on top of the yogurt",
+        "Add a layer of granola (1/4 of the total amount) on top of the berries",
+        "Repeat until all ingredients are used up, finishing with a layer of granola on top",
+        "Drizzle honey or maple syrup on top and enjoy!"],
+    "source": "Jennifer's Personal Recipe"
+}

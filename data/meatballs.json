@@ -1,0 +1,36 @@
+{
+    "name": "Meatballs",
+    "flavor": "savory",
+    "allergens": ["gluten", "dairy", "eggs", "meat"],
+    "restrictions": [],
+    "occasions": ["dinner", "lunch", "party"],
+    "cooking_time_min": 40,
+    "servings": 24,
+    "ingredients": {
+        "Meatballs": [
+            {"item": "panko breadcrumbs", "amount": 1, "unit": "Cup"},
+            {"item": "whole milk", "amount": 0.75, "unit": "Cup"},
+            {"item": "Parmesan cheese, grated", "amount": 0.5, "unit": "Cup"},
+            {"item": "dried Italian seasoning", "amount": 2, "unit": "TSP"},
+            {"item": "salt", "amount": 1, "unit": "TSP"},
+            {"item": "black pepper", "amount": 1, "unit": "TSP"},
+            {"item": "large egg", "amount": 1, "unit": ""},
+            {"item": "onion (finely chopped)", "amount": 0.5, "unit": ""},
+            {"item": "Italian parsley (chopped)", "amount": 0.25, "unit": "Cup"},
+            {"item": "garlic (minced)", "amount": 4, "unit": "Cloves"},
+            {"item": "ground beef", "amount": 1, "unit": "lbs"},
+            {"item": "ground pork", "amount": 1, "unit": "lbs"},
+            {"item": "olive oil", "amount": 0.25, "unit": "Cup"}
+        ]
+    },
+    "directions": [
+        "Preheat oven to 400° F and line a rimmed baking sheet with foil",
+        "Put breadcrumbs and milk into a bowl and soak for about 5 minutes",
+        "In a large bowl, combine the softened breadcrumbs, Parmesan, Italian seasoning, salt, and pepper. Let rest 10 minutes",
+        "Stir in the egg, onion, parsley, and garlic. Add the beef and pork and mix by hand until just combined",
+        "Shape meat mixture into 24 balls",
+        "Brush the foil with 2 TBSP olive oil, space the meatballs 1 inch apart, and drizzle with the remaining oil",
+        "Bake 18 to 20 minutes, then broil 1 to 3 minutes to brown, until they reach 165° F inside. Enjoy!"
+    ],
+    "source": "https://preppykitchen.com/meatballs/"
+}

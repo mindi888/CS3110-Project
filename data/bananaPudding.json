@@ -1,0 +1,29 @@
+{
+    "name": "Banana Pudding",
+    "flavor": "sweet",
+    "allergens": ["gluten", "dairy"],
+    "restrictions": ["vegetarian", "halal", "kosher"],
+    "occasions": ["dessert", "party"],
+    "cooking_time_min": 435,
+    "servings": 15,
+    "ingredients": {
+        "Pudding": [
+            {"item": "sweetened condensed milk", "amount": 14, "unit": "Oz"},
+            {"item": "ice-cold water", "amount": 1.5, "unit": "Cup"},
+            {"item": "instant vanilla pudding mix", "amount": 3.4, "unit": "Oz"},
+            {"item": "cold heavy cream", "amount": 3, "unit": "Cup"}
+        ],
+        "Layers": [
+            {"item": "sliced ripe bananas", "amount": 4, "unit": "Cup"},
+            {"item": "Nilla Wafers", "amount": 1, "unit": "box"}
+        ]
+    },
+    "directions": [
+        "Beat the condensed milk and water for about 1 minute. Add the pudding mix and beat 2 minutes.",
+        "Cover and chill 3 to 4 hours until set",
+        "Whip the heavy cream to stiff peaks and gently fold into the pudding",
+        "In a large glass bowl or 9x13 dish, layer one-third of the wafers, bananas, and pudding. Repeat twice",
+        "Cover and chill for 4 to 8 hours before serving"
+    ],
+    "source": "https://www.the-girl-who-ate-everything.com/magnolia-bakerys-famous-banana-pudding/"
+}

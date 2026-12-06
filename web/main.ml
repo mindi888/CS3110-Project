@@ -148,20 +148,6 @@ let recipe_art ?(small = true) r =
            Js._false);
       img
 
-(** [site_name url] is the website in [url] without "https://" or "www.", e.g.
-    ["tasty.co"] for ["https://tasty.co/recipe/bread"]. *)
-let site_name url =
-  let strip prefix s =
-    if String.starts_with ~prefix s then
-      String.sub s (String.length prefix)
-        (String.length s - String.length prefix)
-    else s
-  in
-  let host = url |> strip "https://" |> strip "http://" |> strip "www." in
-  match String.index_opt host '/' with
-  | Some i -> String.sub host 0 i
-  | None -> host
-
 (** [render_source box name] shows where recipe [name] came from in [box]: a
     link for a URL, plain text otherwise. *)
 let render_source box name =
@@ -169,16 +155,12 @@ let render_source box name =
   match List.assoc_opt name sources with
   | None -> set_text box "unknown"
   | Some s when String.starts_with ~prefix:"http" s ->
-      let a = el ~text:(site_name s ^ " ↗") "a" [] in
+      let a = el ~text:(Display.site_name s ^ " ↗") "a" [] in
       set_attr a "href" s;
       set_attr a "target" "_blank";
       set_attr a "rel" "noopener noreferrer";
       Dom.appendChild box a
   | Some s -> set_text box s
-
-(* Labels that mean "none of the above" on a multi-select question. Picking one
-   clears the others, and picking anything else clears it. *)
-let exclusive_labels = [ "None of these"; "Doesn't matter" ]
 
 (** [label_for options v] is the label paired with value [v] in one of the
     [Answers] options tables, e.g. ["Vegan"] for [[Recipe.Vegan]] in
@@ -199,38 +181,6 @@ let tags r =
 
 let tag_list labels =
   el ~cls:"tag-list" "div" (List.map (fun t -> el ~text:t "span" []) labels)
-
-(** [format_amount x] writes [x] the way a recipe would, e.g. [1.5] is ["1½"]
-    and [0.625] is ["⅝"]. Amounts that are not close to an eighth or a third
-    fall back to two significant digits. *)
-let format_amount x =
-  if x <= 0. then ""
-  else
-    let whole = int_of_float x in
-    let rem = x -. float_of_int whole in
-    let fractions =
-      [
-        (0., "");
-        (0.125, "⅛");
-        (0.25, "¼");
-        (1. /. 3., "⅓");
-        (0.375, "⅜");
-        (0.5, "½");
-        (0.625, "⅝");
-        (2. /. 3., "⅔");
-        (0.75, "¾");
-        (0.875, "⅞");
-        (1., "+1");
-      ]
-    in
-    match
-      List.find_opt (fun (v, _) -> Float.abs (rem -. v) < 0.03) fractions
-    with
-    | Some (_, "+1") -> string_of_int (whole + 1)
-    | Some (_, "") when whole > 0 -> string_of_int whole
-    | Some (_, glyph) when glyph <> "" ->
-        if whole = 0 then glyph else string_of_int whole ^ glyph
-    | _ -> Printf.sprintf "%.2g" x
 
 (* ------------------------------------------------------------------ *)
 (* Saved recipes (browser localStorage)                                *)
@@ -537,14 +487,7 @@ and select label =
   let current = selections.(!step) in
   selections.(!step) <-
     (match Questions.get_style questions.(!step) with
-    | Questions.Checkboxes ->
-        if List.mem label exclusive_labels then [ label ]
-        else
-          let others =
-            List.filter (fun l -> not (List.mem l exclusive_labels)) current
-          in
-          if List.mem label others then List.filter (fun l -> l <> label) others
-          else others @ [ label ]
+    | Questions.Checkboxes -> Display.toggle_choice current label
     | Questions.Buttons | Questions.Dropdown -> [ label ]);
   render_question ()
 
@@ -557,25 +500,19 @@ let start_questions ~reset =
 (* ---------- Recipe detail ---------- *)
 
 let render_ingredients r =
-  let ratio =
-    float_of_int !servings /. float_of_int (max 1 (Recipe.servings r))
-  in
   set_text (by_id "servings-count") (string_of_int !servings);
   set_text (by_id "detail-servings") (string_of_int !servings);
   let box = by_id "detail-ingredients" in
   clear box;
   List.iter
     (fun (title, items) ->
-      let row (ing : Recipe.ingredient) =
-        let amount =
-          String.trim (format_amount (ing.amount *. ratio) ^ " " ^ ing.unit)
-        in
-        el "li" [ el ~text:amount "span" []; el ~text:ing.item "p" [] ]
+      let row (amount, item) =
+        el "li" [ el ~text:amount "span" []; el ~text:item "p" [] ]
       in
       Dom.appendChild box
         (el ~cls:"ingredient-group" "div"
            [ el ~text:title "h3" []; el "ul" (List.map row items) ]))
-    (Recipe.get_ing r)
+    (Display.ingredient_groups r !servings)
 
 let render_save_button r =
   let b = by_id "save" in
@@ -677,7 +614,7 @@ let show_results () =
   chosen_servings := Answers.get_serving answers;
   let weights = Scoring.init_weights 1 1 1 in
   let top =
-    take 3 (Scoring.rank weights answers (Scoring.filter answers recipes))
+    take 6 (Scoring.rank weights answers (Recipe.shuffle (Scoring.filter answers recipes)))
   in
   (match top with
   | [] ->

@@ -18,6 +18,9 @@
   ocaml
   dune
   yojson
+  sqlite3
+  batteries
+  dream
   js_of_ocaml
   js_of_ocaml-ppx
   (ounit2 :with-test)))

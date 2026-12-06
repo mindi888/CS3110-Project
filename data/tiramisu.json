@@ -1,0 +1,32 @@
+{
+    "name": "Classic Tiramisu",
+    "flavor": "sweet",
+    "allergens": ["gluten", "dairy", "eggs"],
+    "restrictions": ["vegetarian", "kosher", "halal"],
+    "occasions": ["dessert", "party"],
+    "cooking_time_min": 140,
+    "servings": 10,
+    "ingredients": {
+        "Espresso Dip": [
+            {"item": "Dutch-processed cocoa powder", "amount": 0.25, "unit": "Cup"},
+            {"item": "brewed espresso", "amount": 1, "unit": "Cup"},
+            {"item": "hard ladyfinger cookies", "amount": 28, "unit": ""}
+        ],
+        "Cream": [
+            {"item": "large egg yolks", "amount": 5, "unit": ""},
+            {"item": "white sugar", "amount": 0.5, "unit": "Cup"},
+            {"item": "kosher salt", "amount": 0.25, "unit": "TSP"},
+            {"item": "mascarpone cheese", "amount": 16, "unit": "Oz"},
+            {"item": "heavy cream", "amount": 1.75, "unit": "Cup"}
+        ]
+    },
+    "directions": [
+        "Whisk the cocoa powder and espresso together and set aside",
+        "Beat the egg yolks and sugar until pale and thick, about 5 minutes. Add the salt and mascarpone and whip until smooth",
+        "Add the cold heavy cream and whip until it holds soft peaks",
+        "Briefly dip each ladyfinger in the espresso mixture for about 5 seconds on each side and line the bottom of a baking dish",
+        "Spread half the cream over the ladyfingers and dust with cocoa. Repeat with a second layer",
+        "Cover and refrigerate for at least 2 hours before serving"
+    ],
+    "source": "https://whatsgabycooking.com/classic-italian-tiramisu/"
+}
