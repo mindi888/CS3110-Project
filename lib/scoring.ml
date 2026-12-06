@@ -183,9 +183,8 @@ let get_score scored = scored.score
 let explain_score scored = scored.reason
 
 (** [init_weights flavor_weight time_weight occasion_weight] creates a new set
-    of category weights to be used during scoring. Assumes that flavor_weight,
-    time_weight, and occasion_weight are non-negative integers. Raises a Failure
-    exception if one or more of the weights are negative. *)
+    of category weights to be used during scoring. Raises a Failure exception if
+    one or more of the weights are negative. *)
 let init_weights flavor_weight time_weight occasion_weight =
   if flavor_weight >= 0 && time_weight >= 0 && occasion_weight >= 0 then
     { flavor_weight; cook_time_weight = time_weight; occasion_weight }
