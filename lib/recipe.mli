@@ -83,3 +83,4 @@ val get_directions : recipe -> string list
     chronological order*)
 
 val scale : ingredient -> float -> ingredient
+val shuffle: recipe list -> recipe list
