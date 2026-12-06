@@ -1,0 +1,39 @@
+{
+    "name": "Orange Chicken",
+    "flavor": "savory",
+    "allergens": ["poultry", "eggs", "gluten", "soy"],
+    "restrictions": ["halal"],
+    "occasions": ["lunch", "dinner"],
+    "cooking_time_min": 35,
+    "servings": 4,
+    "ingredients": {
+        "Chicken": [
+            {"item": "boneless skinless chicken breasts, bite-size pieces", "amount": 4, "unit": ""},
+            {"item": "eggs, whisked", "amount": 3, "unit": ""},
+            {"item": "cornstarch", "amount": 0.33, "unit": "Cup"},
+            {"item": "all-purpose flour", "amount": 0.33, "unit": "Cup"},
+            {"item": "salt, pinch", "amount": 1, "unit": "TSP"},
+            {"item": "oil", "amount": 3, "unit": "Cup"}
+        ],
+        "Sauce": [
+            {"item": "orange juice", "amount": 1, "unit": "Cup"},
+            {"item": "sugar", "amount": 0.5, "unit": "Cup"},
+            {"item": "rice vinegar", "amount": 2, "unit": "TBSP"},
+            {"item": "soy sauce", "amount": 2, "unit": "TBSP"},
+            {"item": "ground ginger", "amount": 0.25, "unit": "TSP"},
+            {"item": "garlic powder", "amount": 0.25, "unit": "TSP"},
+            {"item": "red chili flakes", "amount": 0.5, "unit": "TSP"},
+            {"item": "orange zest", "amount": 1, "unit": ""},
+            {"item": "cornstarch", "amount": 1, "unit": "TBSP"}
+        ]
+    },
+    "directions": [
+        "In a medium pot, heat the orange juice, sugar, vinegar, soy sauce, ginger, garlic powder, and chili flakes for 3 minutes",
+        "Mix 1 TBSP cornstarch with 2 TBSP water, whisk into the sauce, and cook about 5 minutes until thick. Stir in the orange zest",
+        "Mix the flour, cornstarch, and salt in a shallow dish and whisk the eggs in another",
+        "Dip each chicken piece in egg, then coat in the flour mixture",
+        "Heat 2 to 3 inches of oil to 350° F and fry the chicken in batches for 2 to 3 minutes until golden. Drain on paper towels",
+        "Toss the chicken in the orange sauce and serve"
+    ],
+    "source": "https://www.modernhoney.com/chinese-orange-chicken/"
+}

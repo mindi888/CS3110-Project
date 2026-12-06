@@ -1,0 +1,43 @@
+{
+    "name": "Vanilla Roll Cake",
+    "flavor": "sweet",
+    "allergens": ["eggs", "gluten", "dairy"],
+    "restrictions": ["vegetarian", "kosher"],
+    "occasions": ["dessert", "party"],
+    "cooking_time_min": 155,
+    "servings": 10,
+    "ingredients": {
+        "Sponge Cake": [
+            {"item": "large eggs", "amount": 4, "unit": ""},
+            {"item": "granulated sugar", "amount": 0.67, "unit": "Cup"},
+            {"item": "salt", "amount": 0.25, "unit": "TSP"},
+            {"item": "all-purpose flour", "amount": 1, "unit": "Cup"},
+            {"item": "baking powder", "amount": 0.5, "unit": "TSP"},
+            {"item": "milk", "amount": 2, "unit": "TBSP"},
+            {"item": "sunflower oil", "amount": 3, "unit": "TBSP"},
+            {"item": "apple cider vinegar", "amount": 1, "unit": "TSP"},
+            {"item": "vanilla extract", "amount": 1, "unit": "TSP"},
+            {"item": "powdered sugar", "amount": 0.25, "unit": "Cup"}
+        ],
+        "Cream Filling": [
+            {"item": "heavy whipping cream", "amount": 1.25, "unit": "Cup"},
+            {"item": "skim milk powder", "amount": 2, "unit": "TBSP"},
+            {"item": "granulated sugar", "amount": 1, "unit": "TBSP"},
+            {"item": "vanilla extract", "amount": 1, "unit": "TSP"}
+        ]
+    },
+    "directions": [
+        "Preheat oven to 350° F and line a greased 15x10 jelly roll pan with parchment",
+        "Beat the eggs on high for 3 minutes, then add the sugar a spoonful at a time and beat 5 to 8 minutes until thick and pale. Mix in the salt",
+        "Whisk the milk, oil, vinegar, and vanilla and gently mix into the eggs on low",
+        "Sift the flour and baking powder over the batter in two parts and fold in gently",
+        "Spread in the pan and bake 12 to 15 minutes",
+        "Dusttowl with with powdered sugar, flip cake onto a towel, peel off the parchment, and roll up using towel while warm.",
+        "Start on the edges facing you and towel will be rolled up with cake",
+        "Set aside and let it cool completely",
+        "Whip the cream, milk powder, and sugar to firm peaks, then mix in the vanilla",
+        "Unroll the cake, spread with fudge or jam (optional) and the cream, and roll back up",
+        "Cover and chill at least 2 hours. Dust with powdered sugar before slicing"
+    ],
+    "source": "https://scientificallysweet.com/vanilla-swiss-roll-cake-with-fudge-swirl-cream-filling/"
+}

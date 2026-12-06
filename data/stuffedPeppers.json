@@ -1,0 +1,43 @@
+{
+    "name": "Stuffed Peppers",
+    "flavor": "savory",
+    "allergens": ["meat", "dairy"],
+    "restrictions": ["halal"],
+    "occasions": ["dinner"],
+    "cooking_time_min": 50,
+    "servings": 4,
+    "ingredients": {
+        "Peppers": [
+            {"item": "bell peppers", "amount": 4, "unit": ""}
+        ],
+        "Filling": [
+            {"item": "olive oil", "amount": 1, "unit": "TBSP"},
+            {"item": "ground beef", "amount": 1, "unit": "lbs"},
+            {"item": "onion, chopped", "amount": 1, "unit": ""},
+            {"item": "garlic, chopped", "amount": 5, "unit": "Cloves"},
+            {"item": "canned fire-roasted tomatoes", "amount": 14.5, "unit": "Oz"},
+            {"item": "paprika", "amount": 1, "unit": "TBSP"},
+            {"item": "dried oregano", "amount": 1, "unit": "TSP"},
+            {"item": "dried basil", "amount": 1, "unit": "TSP"},
+            {"item": "salt and pepper, to taste", "amount": 0, "unit": ""},
+            {"item": "cooked rice", "amount": 1, "unit": "Cup"},
+            {"item": "shredded cheese", "amount": 1, "unit": "Cup"}
+        ],
+        "Optional": [
+            {"item": "jalapeño, chopped", "amount": 1, "unit": ""},
+            {"item": "fresh parsley, for garnish", "amount": 0, "unit": ""},
+            {"item": "red pepper flakes, for garnish", "amount": 0, "unit": ""}
+        ]
+    },
+    "directions": [
+        "Preheat oven to 425° F and bring a large pot of water to a boil",
+        "Cut the tops off the peppers, remove the seeds, and chop the tops (discard the stems)",
+        "Blanch the peppers for 5 minutes and stand them in a lightly oiled baking dish",
+        "Heat the oil in a pan and cook the onion, chopped pepper tops, and jalapeño (optional) for 5 minutes",
+        "Add the garlic for 1 minute, then add the beef and cook until no pink remains",
+        "Stir in the tomatoes, seasonings, and rice. Remove from heat and mix in half the cheese",
+        "Fill each pepper and top with the remaining cheese",
+        "Bake 15 to 20 minutes until the peppers are tender and the cheese is bubbly. Garnish and serve"
+    ],
+    "source": "https://www.chilipeppermadness.com/recipes/stuffed-peppers/"
+}

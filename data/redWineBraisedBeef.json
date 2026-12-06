@@ -1,0 +1,43 @@
+{
+    "name": "Red Wine Braised Beef",
+    "flavor": "savory",
+    "allergens": ["meat", "soy"],
+    "restrictions": ["kosher"],
+    "occasions": ["dinner", "party"],
+    "cooking_time_min": 270,
+    "servings": 8,
+    "ingredients": {
+        "Beef": [
+            {"item": "beef chuck roast", "amount": 3.5, "unit": "lbs"},
+            {"item": "kosher salt", "amount": 3, "unit": "TSP"},
+            {"item": "black pepper, to taste", "amount": 0, "unit": ""},
+            {"item": "neutral oil", "amount": 2, "unit": "TBSP"}
+        ],
+        "Braise": [
+            {"item": "large sweet onion, chopped", "amount": 1, "unit": ""},
+            {"item": "leeks, sliced", "amount": 2, "unit": ""},
+            {"item": "garlic, chopped", "amount": 4, "unit": "Cloves"},
+            {"item": "large carrots, chopped", "amount": 3, "unit": ""},
+            {"item": "tomato paste", "amount": 2, "unit": "TBSP"},
+            {"item": "red wine", "amount": 2, "unit": "Cup"},
+            {"item": "low-sodium beef broth", "amount": 2, "unit": "Cup"},
+            {"item": "tamari", "amount": 2, "unit": "TBSP"},
+            {"item": "Dijon mustard", "amount": 2, "unit": "TSP"},
+            {"item": "dried bay leaves", "amount": 2, "unit": ""},
+            {"item": "fresh thyme sprigs", "amount": 10, "unit": ""}
+        ]
+    },
+    "directions": [
+        "Let the roast sit at room temperature for 30 minutes",
+        "Preheat oven to 350° F. Pat the beef dry and season generously with salt and pepper",
+        "Heat the oil in a Dutch oven over medium-high heat and sear the roast about 4 minutes per side. Set aside",
+        "Cook the onion and leeks with a pinch of salt for 3 to 4 minutes, add the garlic for 1 minute, then stir in the tomato paste",
+        "Pour in the red wine, scrape up the browned bits, and simmer 2 to 3 minutes",
+        "Stir in the broth, tamari, Dijon, bay leaves, thyme, and carrots",
+        "Return the beef to the pot so the liquid covers about two-thirds of it",
+        "Cover and bake about 3 hours until fork-tender",
+        "Skim the fat, shred the beef, and remove the herbs and bay leaves",
+        "Serve the beef and sauce over mashed potatoes or rice if desired"
+    ],
+    "source": "https://pin.it/4UeLzVRKv"
+}

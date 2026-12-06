@@ -1,0 +1,38 @@
+{
+    "name": "Buffalo Cauliflower Wings",
+    "flavor": "savory",
+    "allergens": ["gluten", "dairy"],
+    "restrictions": ["vegetarian", "halal", "kosher", "vegan"],
+    "occasions": ["snack", "side dish", "party"],
+    "cooking_time_min": 50,
+    "servings": 4,
+    "ingredients": {
+        "Cauliflower": [
+            {"item": "large head cauliflower, cut into florets", "amount": 1, "unit": ""},
+            {"item": "all-purpose flour", "amount": 0.5, "unit": "Cup"},
+            {"item": "water", "amount": 0.5, "unit": "Cup"},
+            {"item": "garlic powder", "amount": 2, "unit": "TSP"},
+            {"item": "paprika", "amount": 1, "unit": "TSP"},
+            {"item": "salt", "amount": 0.5, "unit": "TSP"},
+            {"item": "black pepper", "amount": 0.25, "unit": "TSP"}
+        ],
+        "Buffalo Sauce": [
+            {"item": "hot sauce", "amount": 0.5, "unit": "Cup"},
+            {"item": "butter or non-dairy butter", "amount": 2, "unit": "TBSP"},
+            {"item": "lemon juice", "amount": 0.5, "unit": "TBSP"}
+        ],
+        "Optional": [
+            {"item": "ranch or blue cheese dressing", "amount": 0, "unit": ""},
+            {"item": "carrot and celery sticks", "amount": 0, "unit": ""}
+        ]
+    },
+    "directions": [
+        "Preheat oven to 450° F and grease a baking sheet or line with parchment",
+        "Whisk the flour, water, garlic powder, paprika, salt, and pepper until smooth. Add the cauliflower and toss to coat",
+        "Spread in a single layer and bake 20 to 25 minutes, flipping halfway",
+        "Mix the hot sauce, melted butter, and lemon juice",
+        "Brush the sauce over the cauliflower and bake about 15 minutes more",
+        "Serve hot with dressing and veggie sticks if desired"
+    ],
+    "source": "https://feelgoodfoodie.net/recipe/buffalo-cauliflower-bites/"
+}

@@ -1,0 +1,24 @@
+{
+    "name": "Toasted Peanut Butter and Jelly Sandwich",
+    "flavor": "sweet",
+    "allergens": ["gluten", "dairy", "nuts"],
+    "restrictions": ["vegetarian", "halal", "kosher"],
+    "occasions": ["breakfast", "lunch", "snack"],
+    "cooking_time_min": 8,
+    "servings": 1,
+    "ingredients": {
+        "Sandwich": [
+            {"item": "bread slices", "amount": 2, "unit": ""},
+            {"item": "butter, softened", "amount": 2, "unit": "TSP"},
+            {"item": "peanut butter", "amount": 4, "unit": "TBSP"},
+            {"item": "jam", "amount": 4, "unit": "TBSP"}
+        ]
+    },
+    "directions": [
+        "Butter one side of each slice of bread",
+        "Flip the slices, spread peanut butter on the other sides, add jelly to one slice, and close the sandwich buttered sides out",
+        "Toast in a toaster oven on medium for about 2.5 to 3 minutes until golden",
+        "Let cool slightly, slice in half, and serve"
+    ],
+    "source": "https://toasterovenlove.com/toasted-peanut-butter-and-jelly/"
+}

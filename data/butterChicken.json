@@ -1,0 +1,38 @@
+{
+    "name": "Butter Chicken",
+    "flavor": "savory",
+    "allergens": ["poultry", "dairy"],
+    "restrictions": ["halal"],
+    "occasions": ["dinner"],
+    "cooking_time_min": 215,
+    "servings": 4,
+    "ingredients": {
+        "Marinade": [
+            {"item": "plain full-fat yogurt", "amount": 0.5, "unit": "Cup"},
+            {"item": "lemon juice", "amount": 1, "unit": "TBSP"},
+            {"item": "turmeric powder", "amount": 1, "unit": "TSP"},
+            {"item": "garam masala", "amount": 2, "unit": "TSP"},
+            {"item": "chili powder or cayenne", "amount": 0.5, "unit": "TSP"},
+            {"item": "ground cumin", "amount": 1, "unit": "TSP"},
+            {"item": "fresh ginger, grated", "amount": 1, "unit": "TBSP"},
+            {"item": "garlic, crushed", "amount": 2, "unit": "Cloves"},
+            {"item": "chicken thighs (bite-size pieces)", "amount": 1.5, "unit": "lbs"}
+        ],
+        "Curry": [
+            {"item": "ghee or butter", "amount": 2, "unit": "TBSP"},
+            {"item": "tomato puree", "amount": 1, "unit": "Cup"},
+            {"item": "heavy cream", "amount": 1, "unit": "Cup"},
+            {"item": "sugar", "amount": 1, "unit": "TBSP"},
+            {"item": "salt", "amount": 1.25, "unit": "TSP"}
+        ]
+    },
+    "directions": [
+        "Mix the marinade ingredients with the chicken, cover, and refrigerate at least 3 hours or overnight",
+        "Heat the ghee or butter in a large pan over high heat",
+        "Add the chicken (leave the extra marinade in the bowl) and cook about 3 minutes until white on all sides",
+        "Add the tomato puree, cream, sugar, salt, and leftover marinade",
+        "Simmer on low for 20 minutes. Taste and add salt if needed",
+        "Garnish with cilantro and serve with rice"
+    ],
+    "source": "https://www.recipetineats.com/butter-chicken/"
+}
