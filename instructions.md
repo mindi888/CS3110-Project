@@ -1,4 +1,4 @@
-## Running the App
+### Running the App
 
 ## Install Packages/dependencies 
 
