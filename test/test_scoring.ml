@@ -543,7 +543,11 @@ let score_occasions_isolated_tests_suite =
 let adv_time_scoring_tests_suite =
   "Tests the updated scoring and bonus point system for the time category, isolated from flavor and occasion by setting the weights for both categories to 0."
   >::: [
-
+    (*
+    "If the user does not list any time preference, the time category receives a score of 0 with the appropriate reasoning" >:: no_time_preference;
+    "If the user's preferred cook time is less than the recipe's cook time, the recipe should receive a score of 0 with the appropriate reasoning" >:: recipe_overtime;
+    "If the user's preferred cook time is exactly equal to the recipe's cook time, the recipe should receive a score of 100 with the appropriate reasoning" >:: time_match_exact;
+    "If the recipe's cook time is exactly half of the user's time limit, the recipe should receive a score of 125 with the appropriate reasoning" >:: *)
   ]
 
 let _ =
