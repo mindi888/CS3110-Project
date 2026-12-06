@@ -38,7 +38,7 @@ let question_tests =
         [
           "Gluten";
           "Dairy";
-          "Meat";
+          "Red Meat";
           "Poultry";
           "Eggs";
           "Shellfish";

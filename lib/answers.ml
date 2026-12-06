@@ -23,7 +23,7 @@ let allergens_options =
   [
     ("Gluten", [ Recipe.Gluten ]);
     ("Dairy", [ Recipe.Dairy ]);
-    ("Meat", [ Recipe.Meat ]);
+    ("Red Meat", [ Recipe.Meat ]);
     ("Poultry", [ Recipe.Poultry ]);
     ("Eggs", [ Recipe.Eggs ]);
     ("Shellfish", [ Recipe.Shellfish ]);
