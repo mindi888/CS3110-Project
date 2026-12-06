@@ -151,10 +151,13 @@ let frac x =
 
 let scale i s =
   if i.unit = "Oz" then
-    { i with amount = Float.round (i.amount *. s *. 100.) /. 100. }
+    {
+      i with
+      amount = Float.max 0.125 (Float.round (i.amount *. s *. 100.) /. 100.);
+    }
   else
     let x = i.amount *. s in
     match i.unit with
     | "" | "Fillet" | "Packs" ->
         { i with amount = Float.max 1. (Float.round x) }
-    | _ -> { i with amount = frac x }
+    | _ -> { i with amount = Float.max 0.125 (frac x) }

@@ -82,4 +82,4 @@ val get_directions : recipe -> string list
 (** [get_directions r] returns a string list of all the instructions in
     chronological order*)
 
-val scale: ingredient -> float -> ingredient
+val scale : ingredient -> float -> ingredient
