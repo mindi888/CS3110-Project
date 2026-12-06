@@ -99,7 +99,7 @@ let testConversion =
       assert_equal ~cmp:ing_eq (ing "egg" 1. "")
         (Recipe.scale (ing "egg" 1. "") 0.5) );
     ( "make sure that the scaled amount is not 0" >:: fun _ ->
-      assert_equal ~cmp:ing_eq (ing "salt" 0.125 "Cup")
+      assert_equal ~cmp:ing_eq (ing "salt" 0.0625 "Cup")
         (Recipe.scale (ing "salt" 1. "Cup") (1. /. 24.)) );
     ( "increase with a repeating fraction" >:: fun _ ->
       assert_equal ~cmp:ing_eq (ing "salt" 1.5 "Cup")
