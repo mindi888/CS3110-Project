@@ -1,0 +1,37 @@
+{"name": "Chicken Pesto Sandwich",
+ "flavor": "savory",
+ "allergens": ["gluten", "dairy", "poultry"],
+ "restrictions": ["halal"],
+ "occasions": ["lunch", "dinner"],
+ "cooking_time_min": 20,
+ "servings": 2,
+ "ingredients": {
+    "Chicken": [
+         {"item": "chicken breast", "amount": 2, "unit": ""},
+         {"item": "pepper", "amount": 0.5, "unit": "TSP"},
+         {"item": "salt", "amount": 0.5, "unit": "TSP"},
+         {"item": "garlic powder", "amount": 0.5, "unit": "TSP"},
+         {"item": "onion powder", "amount": 0.5, "unit": "TSP"},
+         {"item": "paprika", "amount": 0.5, "unit": "TSP"},
+         {"item": "Worcestershire sauce", "amount": 1, "unit": "TSP"},
+         {"item": "olive oil", "amount": 1, "unit": "TBSP"}
+    ],
+     "Sandwich": [
+         {"item": "pesto sauce", "amount": 4, "unit": "TBSP"},
+         {"item": "sliced mozzarella cheese", "amount": 4, "unit": "Oz"},
+         {"item": "sliced tomatoes", "amount": 1, "unit": ""},
+         {"item": "fresh basil leaves", "amount": 4, "unit": ""},
+         {"item": "ciabatta bread or baguette", "amount": 1, "unit": ""}
+     ]
+ },
+ "directions": [
+     "Slice chicken breast in half and pound until about 1/4 in thin",
+     "Mix pepper, salt, garlic, onion, paprika, oil, and Worcestershire sauce together",
+     "Place chicken in mixture and mix until well incorporated. Set aside for 15 minutes",
+     "Place marinated chicken in a skillet over medium heat with a little oil and cook for 3-4 minutes on each side until cooked through. Keep warm and set aside",
+     "Slice bread and toast the inside to desired level",
+     "Spread pesto on both sides and place chicken on bottom slice",
+     "Add mozzarella on top of the warm chicken and add tomatoes on top",
+     "Slice and serve"], 
+     
+"source": "Jennifer's Personal Recipe"}

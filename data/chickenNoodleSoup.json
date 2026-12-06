@@ -1,0 +1,33 @@
+{
+    "name": "Chicken Noodle Soup",
+    "flavor": "savory",
+    "allergens": ["gluten", "dairy", "eggs", "poultry"],
+    "restrictions": ["halal"],
+    "occasions": ["lunch", "dinner"],
+    "cooking_time_min": 40,
+    "servings": 8,
+    "ingredients": {
+        "Soup": [
+            {"item": "butter", "amount": 0.5, "unit": "TBSP"},
+            {"item": "celery ribs, diced", "amount": 2, "unit": ""},
+            {"item": "large carrots, diced", "amount": 3, "unit": ""},
+            {"item": "garlic, minced", "amount": 1, "unit": "Cloves"},
+            {"item": "chicken stock or broth", "amount": 10, "unit": "Cup"},
+            {"item": "salt", "amount": 1, "unit": "TSP"},
+            {"item": "black pepper", "amount": 0.5, "unit": "TSP"},
+            {"item": "dried rosemary", "amount": 0.125, "unit": "TSP"},
+            {"item": "dried thyme", "amount": 0.125, "unit": "TSP"},
+            {"item": "crushed red pepper flakes", "amount": 0.125, "unit": "TSP"},
+            {"item": "dry egg noodles", "amount": 4, "unit": "Cup"},
+            {"item": "rotisserie chicken, shredded", "amount": 3, "unit": "Cup"},
+            {"item": "chicken bouillon", "amount": 1, "unit": "TSP"}
+        ]
+    },
+    "directions": [
+        "Melt the butter in a large pot over medium-high heat. Sauté the celery and carrots for about 3 minutes, then add the garlic for 30 seconds",
+        "Add the chicken stock, rosemary, thyme, red pepper flakes, salt, and pepper. Taste and add bouillon if needed",
+        "Bring to a boil, add the noodles, and cook until tender",
+        "Stir in the shredded chicken, adjust the seasoning, and serve"
+    ],
+    "source": "https://tastesbetterfromscratch.com/chicken-noodle-soup/"
+}

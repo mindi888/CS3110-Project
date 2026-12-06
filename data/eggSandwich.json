@@ -1,0 +1,32 @@
+{
+    "name": "Egg Sandwich",
+    "flavor": "savory",
+    "allergens": ["eggs", "gluten", "dairy"],
+    "restrictions": ["vegetarian", "halal", "kosher"],
+    "occasions": ["breakfast", "lunch", "snack", "party"],
+    "cooking_time_min": 28,
+    "servings": 4,
+    "ingredients": {
+        "Egg Filling": [
+            {"item": "eggs", "amount": 6, "unit": ""},
+            {"item": "mayonnaise", "amount": 2, "unit": "TBSP"},
+            {"item": "Dijon mustard", "amount": 2, "unit": "TSP"},
+            {"item": "chive (finely chopped)", "amount": 2, "unit": "TSP"},
+            {"item": "black pepper", "amount": 0.5, "unit": "TSP"},
+            {"item": "salt", "amount": 0.125, "unit": "TSP"}
+        ],
+        "Sandwich": [
+            {"item": "soft white sandwich bread slices", "amount": 8, "unit": ""},
+            {"item": "salted butter", "amount": 2, "unit": "TBSP"}
+        ]
+    },
+    "directions": [
+        "Bring a pot of water to a boil, lower in the eggs, and cook for 8 minutes until hard-boiled",
+        "Cool the eggs in ice cold water for 10 minutes, then peel",
+        "Break up the eggs with a fork, then mash finely",
+        "Add the mayonnaise, mustard, chives, pepper, and salt and stir gently. Adjust salt levels to taste",
+        "Butter the bread with about 1/4 TBSP per slice. Spread the filling evenly over 4 slices and top with the remaining slices",
+        "Trim the crusts if desired and cut. Serve"
+    ],
+    "source": "https://www.recipetineats.com/egg-sandwich/"
+}

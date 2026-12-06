@@ -61,6 +61,7 @@ let restrict = function
   | "kosher" -> Kosher
   | _ -> failwith "not a valid type restrictions"
 
+(**[allergy a] matches the allergy (string) to a allergy variant type*)
 let allergy = function
   | "gluten" -> Gluten
   | "dairy" -> Dairy
@@ -74,6 +75,7 @@ let allergy = function
   | "soy" -> Soy
   | _ -> failwith "not a valid type allergy"
 
+(**[occasion o] matches the occasion (string) to a occasion variant type*)
 let occasion = function
   | "snack" -> Snack
   | "side dish" -> SideDish

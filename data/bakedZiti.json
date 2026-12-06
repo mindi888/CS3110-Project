@@ -1,0 +1,40 @@
+{
+    "name": "Baked Ziti with Sausage",
+    "flavor": "savory",
+    "allergens": ["gluten", "dairy", "meat"],
+    "restrictions": [],
+    "occasions": ["dinner", "party"],
+    "cooking_time_min": 90,
+    "servings": 8,
+    "ingredients": {
+        "Pasta": [
+            {"item": "ziti noodles", "amount": 1, "unit": "lbs"}
+        ],
+        "Sauce": [
+            {"item": "loose Italian sausage", "amount": 1.5, "unit": "lbs"},
+            {"item": "garlic, minced", "amount": 4, "unit": "Cloves"},
+            {"item": "crushed tomatoes", "amount": 28, "unit": "Oz"},
+            {"item": "salt", "amount": 1, "unit": "TSP"},
+            {"item": "sugar", "amount": 1.5, "unit": "TSP"},
+            {"item": "crushed red pepper flakes", "amount": 0.25, "unit": "TSP"},
+            {"item": "heavy cream", "amount": 1, "unit": "Cup"},
+            {"item": "pecorino Romano, grated", "amount": 0.33, "unit": "Cup"},
+            {"item": "fresh basil, chopped", "amount": 0.33, "unit": "Cup"}
+        ],
+        "Topping": [
+            {"item": "whole milk mozzarella, shredded", "amount": 2, "unit": "Cup"},
+            {"item": "pecorino Romano, grated", "amount": 3, "unit": "TBSP"}
+        ]
+    },
+    "directions": [
+        "Boil the ziti in well-salted water according to box instructions. Drain, return to the pot, and set aside",
+        "Preheat oven to 425° F",
+        "Cook sausage in a large pan over medium-high heat for 5 to 6 minutes, breaking it up. Remove meat and leave the fat",
+        "Pour off all but 1 TBSP of fat. Over low heat, cook the garlic for about 1 minute",
+        "Add the crushed tomatoes, salt, sugar, and red pepper flakes and simmer uncovered for 10 minutes",
+        "Stir in the cream, 1/3 cup pecorino, the sausage, and the basil. Pour over the pasta and toss until fully coated",
+        "Spread half the pasta in a 9x13 baking dish and top with half the mozzarella and half the remaining pecorino. Repeat with the rest",
+        "Bake uncovered for 15 to 20 minutes until the cheese is melted and browned. Garnish with basil"
+    ],
+    "source": "https://www.onceuponachef.com/recipes/baked-ziti-with-sausage.html"
+}

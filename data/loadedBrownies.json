@@ -1,0 +1,45 @@
+{"name": "Loaded Brownies",
+    "flavor": "sweet",
+    "allergens" : ["gluten", "dairy", "eggs"],
+    "restrictions": ["vegetarian"],
+    "occasions": ["dessert", "party"],
+    "cooking_time_min": 85,
+    "servings": 24,
+    "ingredients": {
+        "Cookies": [
+            {"item": "flour", "amount": 1.25, "unit": "Cup"},
+            {"item": "butter", "amount": 0.5, "unit": "Cup"},
+            {"item": "white sugar", "amount": 0.75, "unit": "Cup"},
+            {"item": "brown sugar", "amount": 0.25, "unit": "Cup"},
+            {"item": "egg", "amount": 1, "unit": ""},
+            {"item": "vanilla extract", "amount": 1.25, "unit": "TSP"},
+            {"item": "baking soda", "amount": 0.5, "unit": "TSP"},
+            {"item": "baking powder", "amount": 0.5, "unit": "TSP"},
+            {"item": "salt", "amount": 0.5, "unit": "TSP"},
+            {"item": "chocolate chips", "amount": 1, "unit": "Cup"}
+
+        ],
+        "Brownies": [
+            {"item": "cocoa powder", "amount": 0.75, "unit": "Cup"},
+            {"item": "salt", "amount": 0.5, "unit": "TSP"},
+            {"item": "butter", "amount": 10, "unit": "TBSP"},
+            {"item": "white sugar", "amount": 1.25, "unit": "Cup"},
+            {"item": "eggs", "amount": 2, "unit": ""},
+            {"item": "vanilla extract", "amount": 2, "unit": "TSP"},
+            {"item": "flour", "amount": 0.5, "unit": "Cup"}
+        ],
+        "Oreos": [
+            {"item": "Oreos", "amount": 18, "unit": ""}
+        ]
+    },
+    "directions": [
+        "Brownies: Melt the butter and add the sugar and cocoa powder. Add in the salt, vanilla and eggs until well combined. Add flour in and mix until well combined. Set aside",
+        "Cookies: Cream together the butter and the white/brown sugar. Add the vanilla and egg and mix until well incorporated. Add in flour, baking soda/powder and mix until well combined. Add in chocolate chips and mix until combined. Set aside",
+        "Preheat oven to 350° F. Line a 9x9 pan with parchment paper or spray with non-stick cooking spray",
+        "Press the cookie dough into the bottom of the pan into a flat surface. Place the Oreos (whole) in even lay on top of the dough",
+        "Pour the brownie batter on top of the Oreos and spread evenly",
+        "Bake for 35-40 minutes or until a toothpick comes out clean on brownie layer.",
+        "Set aside to cool for at least 15 minutes and then cut into squares and serve!"
+    ],
+    "source": "https://whatsgabycooking.com/slutty-brownies/#recipeJump"
+}

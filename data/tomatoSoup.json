@@ -1,0 +1,37 @@
+{
+    "name": "Roasted Tomato Basil Soup",
+    "flavor": "savory",
+    "allergens": ["dairy"],
+    "restrictions": ["halal", "kosher", "vegetarian"],
+    "occasions": ["lunch", "dinner", "side dish"],
+    "cooking_time_min": 110,
+    "servings": 6,
+    "ingredients": {
+        "Roasted Tomatoes": [
+            {"item": "ripe plum tomatoes (halved)", "amount": 3, "unit": "lbs"},
+            {"item": "olive oil", "amount": 0.25, "unit": "Cup"},
+            {"item": "kosher salt", "amount": 1, "unit": "TBSP"},
+            {"item": "black pepper", "amount": 1.5, "unit": "TSP"}
+        ],
+        "Soup": [
+            {"item": "olive oil", "amount": 2, "unit": "TBSP"},
+            {"item": "yellow onions", "amount": 2, "unit": "Cup"},
+            {"item": "garlic", "amount": 6, "unit": "Cloves"},
+            {"item": "unsalted butter", "amount": 2, "unit": "TBSP"},
+            {"item": "crushed red pepper flakes", "amount": 0.25, "unit": "TSP"},
+            {"item": "canned plum tomatoes, with juice", "amount": 28, "unit": "Oz"},
+            {"item": "fresh basil leaves", "amount": 4, "unit": "Cup"},
+            {"item": "fresh thyme leaves", "amount": 1, "unit": "TSP"},
+            {"item": "vegetable stock or water", "amount": 4, "unit": "Cup"}
+        ]
+    },
+    "directions": [
+        "Preheat oven to 400° F",
+        "Toss the fresh tomatoes with the olive oil, salt, and pepper. Spread in a single layer on a baking sheet and roast for 45 minutes",
+        "In a large stockpot over medium heat, cook the chopped onions and minced garlic with the olive oil, butter, and red pepper flakes for about 10 minutes, until the onions start to brown",
+        "Add the canned tomatoes with their juice, the basil, thyme, and stock. Then add the roasted tomatoes and any juices from the baking sheet",
+        "Bring to a boil, then simmer uncovered for 40 minutes",
+        "Use a food mill or blend the soup until smooth. Taste and adjust the seasoning. Enjoy!"
+    ],
+    "source": "https://www.foodnetwork.com/recipes/ina-garten/roasted-tomato-basil-soup-recipe-1940376"
+}

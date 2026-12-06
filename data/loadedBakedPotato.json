@@ -1,0 +1,38 @@
+{
+    "name": "Loaded Baked Potato",
+    "flavor": "savory",
+    "allergens": [],
+    "restrictions": ["vegan", "vegetarian", "halal", "kosher"],
+    "occasions": ["lunch", "dinner", "side dish"],
+    "cooking_time_min": 75,
+    "servings": 4,
+    "ingredients": {
+        "Main": [
+        {"item": "baked potato", "amount": 4, "unit": ""},
+        {"item": "butter (non dairy is fine too)", "amount": 4, "unit": "TBSP"},
+        {"item": "sour cream or greek yogurt or nondairy option", "amount": 8, "unit": "TBSP"},
+        {"item": "shredded cheddar cheese (no dairy cheese is fine too)", "amount": 10, "unit": "TBSP"},
+        {"item": "chopped green onions", "amount": 1, "unit": "TBSP"},
+        {"item": "salt", "amount": 4, "unit": "TSP"},
+        {"item": "black pepper", "amount": 4, "unit": "TSP"},
+        {"item": "olive oil", "amount": 1, "unit": "TBSP"}
+        ],
+        "Optional": [
+        {"item": "bacon", "amount": 4, "unit": "Strips"},
+        {"item": "salsa or diced tomatoes", "amount": 4, "unit": "TBSP"},
+        {"item": "chives", "amount": 1, "unit": "TBSP"}
+        ]
+    },
+    "directions": [
+    "Preheat oven to 400° F",
+    "Scrub the potatoes clean and pat them dry with a paper towel",
+    "Poke each potato several times with a fork",
+    "Rub each potato with a little olive oil and sprinkle with salt and pepper",
+    "Wrap each potato in foil and place on the oven rack or on a lined baking sheet and bake 45 to 60 minutes, until tender when pierced with a fork",
+    "While the potatoes bake, shred the cheese, cook and crumble the bacon (optional), and chop the green onions",
+    "Remove the potatoes from the oven and let them cool slightly",
+    "Slice each potato open lengthwise, fluff the insides with a fork, and add a pat of butter",
+    "Top with cheese, sour cream (or alternative), and any other toppings you like",
+    "Season with more salt and pepper if desired and serve hot"],
+    "source": "https://www.reddit.com/r/cookingcollection/comments/13v2ewr/easy_loaded_baked_potato_recipe/"
+}

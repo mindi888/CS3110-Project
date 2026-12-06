@@ -1,0 +1,31 @@
+{
+    "name": "Mochi Bites",
+    "flavor": "sweet",
+    "allergens": ["eggs", "dairy", "gluten", "nuts"],
+    "restrictions": ["halal", "kosher", "vegetarian"],
+    "occasions": ["snack", "dessert", "party"],
+    "cooking_time_min": 60,
+    "servings": 12,
+    "ingredients": {
+        "Muffins": [
+            {"item": "glutinous rice flour", "amount": 1.5, "unit": "Cup"},
+            {"item": "baking powder", "amount": 0.5, "unit": "TSP"},
+            {"item": "sugar", "amount": 0.5, "unit": "Cup"},
+            {"item": "oil", "amount": 0.25, "unit": "Cup"},
+            {"item": "milk", "amount": 1, "unit": "Cup"},
+            {"item": "eggs", "amount": 2, "unit": ""}
+        ],
+        "Toppings": [
+            {"item": "walnuts", "amount": 0.25, "unit": "Cup"}
+        ]
+    },
+    "directions": [
+        "Preheat oven to 375° F and line a muffin tin with paper liners.",
+        "In a large bowl, combine sugar, eggs, and oil together until well combined and a little white in color",
+        "Mix in milk until well incorporated",
+        "Add in flour and powder, and mix until no clumps exist",
+        "Add batter into muffin tin (about 3/4 full) and add in walnuts on top",
+        "Bake for about 50 minutes, do not bake overtime. Take out and set aside for 15 minutes"
+    ],
+    "source": "https://www.youtube.com/watch?v=4bDIQ24DP58"
+}

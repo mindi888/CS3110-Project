@@ -1,0 +1,41 @@
+{
+    "name": "Japanese Curry",
+    "flavor": "savory",
+    "allergens": ["gluten", "meat"],
+    "restrictions": ["halal", "kosher"],
+    "occasions": ["lunch", "dinner"],
+    "cooking_time_min": 30,
+    "servings": 4,
+    "ingredients": {
+        "Meat":[
+            {"item": "beef stew meat", "amount": 1, "unit": "lbs"},
+            {"item": "cooking wine", "amount": 0.25, "unit": "Cup"},
+            {"item": "salt", "amount": 0.5, "unit": "TSP"},
+            {"item": "sugar", "amount": 0.5, "unit": "TSP"},
+            {"item": "white pepper", "amount": 0.5, "unit": "TSP"},
+            {"item": "ginger powder", "amount": 0.5, "unit": "TSP"},
+            {"item": "vegetable oil", "amount": 2, "unit": "TBSP"}
+        ],
+        "Curry":[
+            {"item": "onion", "amount": 1, "unit": ""},
+            {"item": "carrot", "amount": 4, "unit": ""},
+            {"item": "potato", "amount": 2, "unit": ""},
+            {"item": "water", "amount": 3, "unit": "Cup"},
+            {"item": "Japanese curry paste (Golden Curry Brand)", "amount": 2, "unit": "Cubes"}
+        ]
+    },
+    "directions": [
+        "Cut the beef into bite-sized pieces",
+        "Mix beef in with cooking wine, salt, sugar, white pepper, and ginger powder. Set aside for 5 minutes",
+        "Chop the onion, carrot, and potato into bite-sized pieces",
+        "Heat vegetable oil in a pot over medium heat and brown the beef on all sides this should take about 5 minutes",
+        "Add the chopped onion to the pot and cook until translucent",
+        "Add sliced carrots and potatoes, then pour in water to just cover and bring to a boil",
+        "Lower the heat and add the browned beef into the pot",
+        "Reduce heat to low, cover, and simmer for 20 minutes or until vegetables are soft and beef is fully cooked",
+        "Break the curry paste into pieces and add to the pot, keep heat on low, stirring until dissolved",
+        "Simmer for an additional 5 minutes, stirring occasionally until the sauce thickens to your desired consistency",
+        "Serve hot over steamed rice"
+    ],
+    "source": "Jennifer's Personal Recipe"
+}
