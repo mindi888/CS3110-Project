@@ -1,0 +1,34 @@
+{
+    "name": "Blueberry Muffins",
+    "flavor": "sweet",
+    "allergens": ["gluten", "dairy", "eggs"],
+    "restrictions": ["vegetarian", "halal", "kosher"],
+    "occasions": ["breakfast", "snack", "dessert"],
+    "cooking_time_min": 30,
+    "servings": 10,
+    "ingredients": {
+        "Dry": [
+            {"item": "all-purpose flour", "amount": 1.5, "unit": "Cup"},
+            {"item": "granulated sugar", "amount": 0.75, "unit": "Cup"},
+            {"item": "baking powder", "amount": 2, "unit": "TSP"},
+            {"item": "salt", "amount": 0.25, "unit": "TSP"}
+        ],
+        "Wet": [
+            {"item": "vegetable oil", "amount": 0.33, "unit": "Cup"},
+            {"item": "large egg", "amount": 1, "unit": ""},
+            {"item": "milk", "amount": 0.33, "unit": "Cup"}
+        ],
+        "Fruit": [
+            {"item": "fresh or frozen blueberries", "amount": 1, "unit": "Cup"}
+        ]
+    },
+    "directions": [
+        "Preheat oven to 400° F and line a muffin pan with paper liners",
+        "Whisk the flour, sugar, baking powder, and salt in a large bowl",
+        "Add the oil to a measuring jug, add egg and milk, and whisk",
+        "Stir the wet ingredients into the dry until just combined, then fold in the blueberries",
+        "Divide the batter among the cups",
+        "Bake 15 to 20 minutes until a toothpick comes out with crumbs, then cool on a rack"
+    ],
+    "source": "https://www.inspiredtaste.net/18982/our-favorite-easy-blueberry-muffin-recipe/"
+}

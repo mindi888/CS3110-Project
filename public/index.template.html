@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dishcovery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Silkscreen:wght@400;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="main.js"></script>
+  </head>
+  <body>
+    <!--
+      Static layout lives here. web/main.ml fills in everything with an id:
+      question text and answer cards, recipe cards, and the recipe detail page.
+      Each <section id="screen-..."> is one screen; main.ml shows one at a time.
+    -->
+    <div class="page-shell">
+      <header class="site-header">
+        <button id="home" class="brand" type="button" aria-label="Go to welcome page">
+          <span class="brand-mark">λ</span>
+          <span>dishcovery.ml</span>
+        </button>
+        <nav class="code-nav" aria-label="Site navigation">
+          <span id="username-display" class="user-nav"></span>
+
+          <button id="nav-saved" class="user-nav" type="button">
+            SAVED <b id="saved-count">00</b>
+          </button>
+
+          <button id="logout" class="user-nav" type="button">
+            LOGOUT
+          </button>
+
+          <button id="delete-account" class="user-nav" type="button">
+            DELETE ACCOUNT
+          </button>
+
+          <span>CS 3110</span>
+        </nav>
+        <span id="header-note" class="header-note" hidden>
+          status: ready_to_cook
+        </span>
+      </header>
+
+      <!-- ===================== LOGIN ===================== -->
+      <section id="screen-login">
+        <div class="welcome-grid">
+          <section class="welcome-copy">
+            <p class="kicker"><span></span>USER_PROFILE</p>
+            <h1>Welcome to <em>dishcovery.ml</em>.</h1>
+            <p class="lead">Enter a username to load or save your preferences.</p>
+
+            <label for="username-input">Username</label>
+            <input
+              id="username-input"
+              type="text"
+              placeholder="Enter username"
+            />
+
+            <p id="username-error"></p>
+
+            <button id="username-continue" class="primary-button" type="button">
+              CONTINUE
+            </button>
+          </section>
+        </div>
+      </section>
+
+      <!-- ===================== WELCOME ===================== -->
+      <section id="screen-welcome" hidden>
+        <div class="welcome-grid">
+          <section class="welcome-copy">
+            <p class="kicker"><span></span>DISHCOVERY / OCAML EDITION</p>
+            <h1>Let’s <em>pattern match</em> your appetite.</h1>
+            <p class="lead">Tell us your situation, we’ll compile the recipe.</p>
+            <div class="code-snippet" aria-label="OCaml recipe matching example">
+              <span class="code-prompt">01</span>
+              <code><b>let</b> dinner = match mood <b>with</b></code>
+              <span class="code-prompt">02</span>
+              <code>| Hungry -&gt; find_recipe ()</code>
+              <span class="code-prompt">03</span>
+              <code>| _ -&gt; make_snack ()<span class="code-cursor"></span></code>
+            </div>
+            <div class="welcome-actions">
+              <button id="start" class="primary-button" type="button">
+                RUN FIND_RECIPE.EXE
+              </button>
+
+              <button id="use-saved-preferences" class="edit-link" type="button">
+                USE SAVED PREFERENCES
+              </button>
+            </div>
+            <p class="tiny-note">6 inputs · 0 accounts · 3 delicious outputs</p>
+          </section>
+          <div class="hero-art">
+            <!-- ART SLOT: welcome hero illustration -->
+            <div class="illustration-frame" aria-label="Hero illustration">
+              <svg class="placeholder-sprig" viewBox="0 0 90 70" aria-hidden="true"><path d="M15 57c14-4 27-15 36-34M33 44c-1-10-5-16-11-20M42 35c9-1 15-5 20-11M24 51c-8 1-13 4-17 9" fill="none" stroke="currentColor" stroke-dasharray="3 5" stroke-linecap="round"/></svg>
+              <span>Your hand-drawn hero illustration here</span>
+            </div>
+            <p class="handwritten-note">(* illustration_pending *)</p>
+          </div>
+        </div>
+        <footer class="welcome-footer">
+          <span>MODULE: DISHCOVERY</span>
+          <span class="footer-flourish">type members = Alicia He | Claire Yan | Daisy Yin | Mindi Hu | Jennifer Wu</span>
+        </footer>
+      </section>
+
+      <!-- ===================== QUESTIONS ===================== -->
+      <section id="screen-questions" hidden>
+        <div class="progress-row">
+          <span id="q-progress" class="progress-label">INPUT_01 / 06</span>
+          <div id="q-dots" class="progress-dots"></div>
+        </div>
+        <section class="question-layout">
+          <div class="question-main">
+            <h1 id="q-title"></h1>
+            <div id="q-options" class="answer-grid"></div>
+          </div>
+          <aside class="question-doodle">
+            <!-- ART SLOT: one image per question -->
+            <div class="illustration-frame illustration-frame--small" aria-label="Question image">
+              <svg class="placeholder-sprig" viewBox="0 0 90 70" aria-hidden="true"><path d="M15 57c14-4 27-15 36-34M33 44c-1-10-5-16-11-20M42 35c9-1 15-5 20-11M24 51c-8 1-13 4-17 9" fill="none" stroke="currentColor" stroke-dasharray="3 5" stroke-linecap="round"/></svg>
+              <span id="q-image-label">Image spot</span>
+            </div>
+          </aside>
+        </section>
+        <nav class="question-nav">
+          <button id="q-back" class="text-button" type="button">
+            <svg class="flip" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/></svg>
+            Back
+          </button>
+          <button id="q-next" class="primary-button" type="button" disabled>NEXT INPUT</button>
+        </nav>
+      </section>
+
+      <!-- ===================== RESULTS ===================== -->
+      <section id="screen-results" hidden>
+        <section id="results-empty" class="empty-state" hidden>
+          <div class="empty-art">
+            <!-- ART SLOT: empty pantry doodle -->
+            <div class="illustration-frame illustration-frame--small" aria-label="Empty pantry doodle">
+              <svg class="placeholder-sprig" viewBox="0 0 90 70" aria-hidden="true"><path d="M15 57c14-4 27-15 36-34M33 44c-1-10-5-16-11-20M42 35c9-1 15-5 20-11M24 51c-8 1-13 4-17 9" fill="none" stroke="currentColor" stroke-dasharray="3 5" stroke-linecap="round"/></svg>
+              <span>Empty pantry doodle spot</span>
+            </div>
+          </div>
+          <p class="kicker centered"><span></span>MATCH FAILURE</p>
+          <h1>Nothing in the pantry<br>for that combo.</h1>
+          <p>That was a very specific craving. Let’s loosen one or two choices and try again.</p>
+          <button id="empty-edit" class="primary-button" type="button">
+            EDIT INPUTS
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/></svg>
+          </button>
+        </section>
+        <div id="results-list">
+          <section class="results-heading">
+            <div>
+              <p class="kicker"><span></span>MATCH YOUR_ANSWERS WITH</p>
+              <h1>Top <em id="results-count">3</em> outputs</h1>
+              <p><code>Scoring.scored_recipe list</code> · sorted by match score</p>
+            </div>
+            <div class="results-controls">
+              <button id="save-preferences" class="edit-link" type="button">SAVE PREFERENCES</button>
+              <button id="edit-answers" class="edit-link" type="button">Edit my answers</button>
+            </div>
+          </section>
+          <section id="recipe-grid" class="recipe-grid"></section>
+          <div class="results-bottom-note">(* recipes are suggestions, not rules — fork freely *)</div>
+        </div>
+      </section>
+
+      <!-- ===================== SAVED RECIPES ===================== -->
+      <section id="screen-saved" hidden>
+        <section class="results-heading saved-heading">
+          <div>
+            <p class="kicker"><span></span>USER_LIBRARY / PERSISTED</p>
+            <h1>Saved <em>recipes</em></h1>
+            <p><code>Recipe.recipe list</code> · <span id="saved-summary">0 values stored</span></p>
+          </div>
+          <button id="saved-find-new" class="edit-link" type="button">Find something new</button>
+        </section>
+        <section id="saved-empty" class="empty-state saved-empty-state" hidden>
+          <div class="empty-code" aria-hidden="true">
+            <span>01</span>
+            <code>let saved_recipes = []</code>
+            <span>02</span>
+            <code>(* no values persisted yet *)</code>
+          </div>
+          <p class="kicker centered"><span></span>EMPTY LIST</p>
+          <h1>No recipes saved<br>just yet.</h1>
+          <p>Compile a match, open a recipe, and save the ones you want to cook later.</p>
+          <button id="saved-empty-find" class="primary-button" type="button">
+            FIND A RECIPE
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/></svg>
+          </button>
+        </section>
+        <div id="saved-list">
+          <section id="saved-grid" class="recipe-grid saved-recipe-grid"></section>
+          <div class="results-bottom-note">(* saved locally — ready for your next cooking session *)</div>
+        </div>
+      </section>
+
+      <!-- ===================== RECIPE DETAIL ===================== -->
+      <section id="screen-detail" hidden>
+        <button id="detail-back" class="text-button detail-back" type="button">
+          <svg class="flip" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/></svg>
+          <span id="detail-back-label">Back to your recipes</span>
+        </button>
+        <section class="detail-hero">
+          <div class="detail-heading">
+            <p class="kicker"><span></span>SELECTED_VALUE / RECIPE</p>
+            <h1 id="detail-name"></h1>
+            <div class="recipe-meta">
+              <span><strong id="detail-time"></strong> minutes</span>
+              <i></i>
+              <span><strong id="detail-servings"></strong> servings</span>
+            </div>
+            <div id="detail-tags" class="tag-list"></div>
+            <p class="recipe-source"><span>(* source *)</span> <span id="detail-source"></span></p>
+          </div>
+          <!-- Recipe photo: main.ml fills this from the recipe JSON's "image" field. -->
+          <div id="detail-art" class="detail-art"></div>
+        </section>
+        <section class="recipe-body">
+          <aside class="ingredients-panel">
+            <div class="ingredients-title-row">
+              <div>
+                <p class="script-label">let ingredients = [</p>
+                <h2>Ingredients</h2>
+              </div>
+              <div class="servings-adjuster" aria-label="Adjust servings">
+                <button id="servings-down" type="button" aria-label="Decrease servings">−</button>
+                <span><strong id="servings-count"></strong><small>servings</small></span>
+                <button id="servings-up" type="button" aria-label="Increase servings">+</button>
+              </div>
+            </div>
+            <div id="detail-ingredients"></div>
+          </aside>
+          <article class="directions-panel">
+            <p class="script-label">let cook ingredients =</p>
+            <h2>Directions</h2>
+            <ol id="detail-directions"></ol>
+            <div class="recipe-tip">
+              <strong>(* compiler note *)</strong>
+              <p>Taste as you go. Your spoon knows what it’s doing.</p>
+            </div>
+          </article>
+        </section>
+        <div class="save-row">
+          <button id="save" class="save-button" type="button"></button>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>

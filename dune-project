@@ -18,6 +18,10 @@
   ocaml
   dune
   yojson
+  sqlite3
+  dream
+  js_of_ocaml
+  js_of_ocaml-ppx
   (ounit2 :with-test)))
 
 ; See the complete stanza docs at https://dune.readthedocs.io/en/stable/reference/dune-project/index.html

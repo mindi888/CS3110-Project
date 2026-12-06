@@ -1,0 +1,32 @@
+{
+    "name": "Broccoli Cheddar Soup",
+    "flavor": "savory",
+    "allergens": ["dairy", "gluten", "poultry"],
+    "restrictions": ["halal"],
+    "occasions": ["lunch", "dinner", "side dish"],
+    "cooking_time_min": 35,
+    "servings": 6,
+    "ingredients": {
+        "Soup": [
+            {"item": "butter", "amount": 0.25, "unit": "Cup"},
+            {"item": "onion, chopped", "amount": 0.5, "unit": ""},
+            {"item": "all-purpose flour", "amount": 0.25, "unit": "Cup"},
+            {"item": "half-and-half cream", "amount": 2, "unit": "Cup"},
+            {"item": "low-sodium chicken stock or broth", "amount": 2, "unit": "Cup"},
+            {"item": "broccoli (bite-sized pieces)", "amount": 0.5, "unit": "lbs"},
+            {"item": "matchstick carrots", "amount": 1, "unit": "Cup"},
+            {"item": "sharp cheddar cheese (grated)", "amount": 8, "unit": "Oz"},
+             {"item": "salt", "amount": 0.125, "unit": "TSP"},
+            {"item": "black pepper", "amount": 0.125, "unit": "TSP"}
+        ]
+    },
+    "directions": [
+        "Melt the butter in a pot over medium heat and cook the onion until soft, about 4 to 5 minutes",
+        "Sprinkle in the flour and stir for 1 to 2 minutes to cook off the raw flour taste",
+        "Whisk in the half-and-half and chicken broth. Bring to a boil, then reduce to a simmer",
+        "Add the broccoli and carrots and simmer over medium-low heat for 20 to 25 minutes, until the vegetables are tender",
+        "Remove from heat and stir in the cheese, salt, and pepper",
+        "Serve warm with crusty bread"
+    ],
+    "source": "https://www.the-girl-who-ate-everything.com/panera-broccoli-cheese-soup/"
+}

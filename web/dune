@@ -1,0 +1,22 @@
+; Browser frontend, compiled to JavaScript with js_of_ocaml.
+; The page itself (HTML + CSS) lives in ../public.
+
+(executable
+ (name main)
+ (modes js)
+ (js_of_ocaml (javascript_files sqlite3_stubs.js))
+ (libraries recipebook yojson js_of_ocaml)
+ (preprocess
+  (pps js_of_ocaml-ppx)))
+
+; Bake every recipe JSON file into an OCaml module, since the browser
+; cannot read the data/ directory at runtime.
+
+(rule
+ (target recipe_data.ml)
+ (deps
+  (glob_files %{project_root}/data/*.json))
+ (action
+  (with-stdout-to
+   %{target}
+   (run %{exe:gen/gen.exe} %{deps}))))
