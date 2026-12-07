@@ -183,9 +183,7 @@ let tag_list labels =
   el ~cls:"tag-list" "div" (List.map (fun t -> el ~text:t "span" []) labels)
 
 (* ------------------------------------------------------------------ *)
-(* Saved recipes (browser localStorage)                                *)
-(* TODO(Claire): placeholder so the heart button works. Move this into  *)
-(* the save module once it supports saved recipes.                     *)
+(* Saved recipes (SQLite through backend)                             *)
 (* ------------------------------------------------------------------ *)
 
 let current_username = ref None
@@ -374,12 +372,10 @@ let update_saved_preferences_button username =
 let submit_username () =
   let input = Js.Unsafe.coerce (by_id "username-input") in
   let username = String.trim (Js.to_string input##.value) in
-
   if username = "" then
     set_text (by_id "username-error") "Please enter a username."
   else begin
     let xhr = XmlHttpRequest.create () in
-
     xhr##.onreadystatechange :=
       Js.wrap_callback (fun () ->
           if xhr##.readyState = XmlHttpRequest.DONE then
@@ -390,14 +386,9 @@ let submit_username () =
               load_saved_recipes username;
               update_login_button ();
 
-              set_text (by_id "saved-count")
-                (pad2 (List.length (saved_names ())));
-
               set_text (by_id "username-error") "";
-
               set_text (by_id "username-display")
                 ("USER_" ^ String.uppercase_ascii username);
-
               update_saved_preferences_button username;
               show_user_nav ();
               go "welcome"
@@ -405,11 +396,9 @@ let submit_username () =
             else
               set_text (by_id "username-error") "Could not connect to server."
             end);
-
     xhr##_open (Js.string "POST")
       (Js.string ("http://localhost:8080/user/" ^ username))
       Js._true;
-
     xhr##send Js.null
   end
 
@@ -461,10 +450,12 @@ let delete_account () =
 
 let continue_as_guest () =
   current_username := None;
-  update_login_button ();
+  saved_names_cache := [];
   set_text (by_id "username-display") "";
+  set_text (by_id "saved-count") "00";
   hide_user_nav ();
   hide (by_id "use-saved-preferences");
+  update_login_button ();
   go "welcome"
 
 (* ---------- Questions ---------- *)
@@ -561,7 +552,7 @@ let render_save_button r =
       let saved = is_saved (Recipe.get_name r) in
       b##.className := Js.string ("save-button" ^ if saved then " saved" else "");
       set_html b
-        (heart_svg saved ^ if saved then " RECIPE SAVED" else " SAVE RECIPE")
+        (heart_svg saved ^ if saved then " VALUE SAVED" else " SAVE RECIPE")
 
 (** [open_recipe ~from ~serves r] shows the page for recipe [r], with
     ingredients scaled to [serves] servings. [from] is the list to go back to.
@@ -787,6 +778,7 @@ let () =
   on_click (by_id "delete-account") delete_account;
   on_click (by_id "save-preferences") save_preferences;
   on_click (by_id "use-saved-preferences") use_saved_preferences;
+  on_click (by_id "continue-guest") continue_as_guest;
   set_text (by_id "saved-count") (pad2 (List.length (saved_recipes ())));
   on_click (by_id "home") (fun () -> go "welcome");
   on_click (by_id "nav-saved") show_saved;
@@ -822,15 +814,9 @@ let () =
     (with_recipe (fun r ->
          incr servings;
          render_ingredients r));
-  on_click (by_id "save") (fun () ->
-      match (!current_username, !current_recipe) with
-      | None, _ ->
-          Dom_html.window##alert (Js.string "Enter a username to save recipes.")
-      | Some _, Some r ->
-          toggle_saved (Recipe.get_name r) (fun () -> render_save_button r)
-      | Some _, None -> ());
-  on_click (by_id "use-saved-preferences") use_saved_preferences;
-  on_click (by_id "continue-guest") continue_as_guest;
+  on_click (by_id "save")
+    (with_recipe (fun r ->
+         toggle_saved (Recipe.get_name r) (fun () -> render_save_button r)));
   on_click (by_id "login-button") (fun () ->
       let input = Js.Unsafe.coerce (by_id "username-input") in
       input##.value := Js.string "";
