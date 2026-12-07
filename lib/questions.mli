@@ -41,4 +41,6 @@ val to_answers :
   occasion:string list ->
   Answers.answers
 (** [to_answers ~flavor ~allergens ~restrict ~time ~serving ~occasion] is the
-    answers built from the labels the user selected. *)
+    answers built from the labels the user selected. Raises: [Not_found] if a
+    label is not one of the choices of its question, and [Invalid_argument] if
+    the time or serving is less than 1 (from [Answers.make]). *)

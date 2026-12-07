@@ -2,10 +2,8 @@
     restrictions, and occasions use [Recipe]'s variant types, so they can be
     compared directly against a recipe's fields. *)
 
-(** {1 Options tables}
-
-    Each table pairs the label shown to the user with the value that label
-    stands for. *)
+(** Each table pairs the label (answer choice) shown to the user with the value
+    that label stands for. *)
 
 val flavor_options : (string * Recipe.flavor option) list
 (** Flavor labels. ["No preference"] maps to [None]. *)
@@ -40,11 +38,8 @@ val make :
   occasion:Recipe.occasions list ->
   answers
 (** [make ~flavor ~allergens ~restrict ~time ~serving ~occasion] is the answers
-    with flavor preference [flavor] ([None] for no preference), allergens to
-    avoid [allergens], dietary restrictions a recipe must meet [restrict],
-    maximum cooking time [time] in minutes, [serving] servings, and occasions
-    [occasion] (empty means any). Raises: [Invalid_argument] if [time < 1] or
-    [serving < 1]. *)
+    with those fields. Raises: [Invalid_argument] if [time] or [serving] is less
+    than 1, which keeps the representation invariant. *)
 
 val get_flavor : answers -> Recipe.flavor option
 (** [get_flavor a] is the flavor preference in [a], e.g. [Some Recipe.Sweet];
