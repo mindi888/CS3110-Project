@@ -27,15 +27,15 @@ In a new terminal window, run:
 
 **macOs** 
 ```sh
-    open _build/default/public/index.html 
+open _build/default/public/index.html 
 ```
 **Linux** 
 ```sh
-    xdg-open _build/default/public/index.html   
+xdg-open _build/default/public/index.html   
 ```
 **Windows(WSL)** 
 ``` sh
-    explorer.exe "$(wslpath -w _build/default/public/index.html)"  
+explorer.exe "$(wslpath -w _build/default/public/index.html)"  
 ```
 
 Type in a username, and click the buttons to continue and get your recipes!
@@ -44,24 +44,24 @@ Type in a username, and click the buttons to continue and get your recipes!
 To run everything in one terminal, enter:
 **macOs** 
 ```sh
-    dune exec bin/server.exe &
-    open _build/default/public/index.html 
+dune exec bin/server.exe &
+open _build/default/public/index.html 
 ```
 **Linux** 
 ```sh
-    dune exec bin/server.exe &
-    dg-open _build/default/public/index.html  
+dune exec bin/server.exe &
+dg-open _build/default/public/index.html  
 ```
 **Windows(WSL)** 
 ``` sh
-    dune exec bin/server.exe &
-    explorer.exe "$(wslpath -w _build/default/public/index.html)"  
+dune exec bin/server.exe &
+explorer.exe "$(wslpath -w _build/default/public/index.html)"  
 ```
 This will start the backend in the background and open the frontend at the same time 
 
 NOTE: If you run the backend using this method, stop it before running it again:
 ```sh
-    jobs
-    kill %1
+jobs
+kill %1
 ```
 If you run the backend normally in its own terminal, use Ctrl+C to stop it.
