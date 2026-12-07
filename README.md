@@ -1,9 +1,9 @@
 # CS 3110 Project — Team 10 (out of 10)
 
 ## Dishcovery
-A webpage application that recommends 6 recipes based off a 6 question questionaire on
-allergies, dietary restrictions, and occasion. Users can scale servings, save recipes 
-and view each recipes in detail on the web page
+A webpage application that recommends 6 recipes based off a questionaire on
+allergies, dietary restrictions, occasions, cooking time, and amount of servings. 
+Users can scale servings, save recipes and view each recipes in detail on the web page
 
 ## Team Members
 
