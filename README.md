@@ -27,27 +27,27 @@ Run all aspect of the project in one terminal by using :
 
 **macOs** 
 ```sh
-    dune exec bin/server.exe &
-    open _build/default/public/index.html 
+dune exec bin/server.exe &
+open _build/default/public/index.html 
 ```
 **Linux** 
 ```sh
-    dune exec bin/server.exe &
-    xdg-open _build/default/public/index.html  
+dune exec bin/server.exe &
+xdg-open _build/default/public/index.html  
 ```
 **Windows(WSL)** 
 ``` sh
-    dune exec bin/server.exe &
-    explorer.exe "$(wslpath -w _build/default/public/index.html)"   
+dune exec bin/server.exe &
+explorer.exe "$(wslpath -w _build/default/public/index.html)"   
 ```
 
 This will start the backend in the background and open the frontend at the same time
 Then enter username and enjoy! 
 
-NOTE: If you run the backend using this method, stop it before running it again:
+**NOTE**: If you run the backend using this method, stop it before running it again:
 ```sh
-    jobs
-    kill %1
+jobs
+kill %1
 ```
 If you run the backend normally in its own terminal, use Ctrl+C to stop it.
 
