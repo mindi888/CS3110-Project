@@ -19,7 +19,7 @@
     <div class="page-shell">
       <header class="site-header">
         <button id="home" class="brand" type="button" aria-label="Go to welcome page">
-          <span class="brand-mark">λ</span>
+          <img class="brand-logo" src="images/logo.png" alt="">
           <span>dishcovery.ml</span>
         </button>
         <nav class="code-nav" aria-label="Site navigation">
@@ -92,15 +92,11 @@
                 USE SAVED PREFERENCES
               </button>
             </div>
-            <p class="tiny-note">6 inputs · 0 accounts · 3 delicious outputs</p>
           </section>
           <div class="hero-art">
-            <!-- ART SLOT: welcome hero illustration -->
             <div class="illustration-frame" aria-label="Hero illustration">
-              <svg class="placeholder-sprig" viewBox="0 0 90 70" aria-hidden="true"><path d="M15 57c14-4 27-15 36-34M33 44c-1-10-5-16-11-20M42 35c9-1 15-5 20-11M24 51c-8 1-13 4-17 9" fill="none" stroke="currentColor" stroke-dasharray="3 5" stroke-linecap="round"/></svg>
-              <span>Your hand-drawn hero illustration here</span>
+              <img class="hero-gif" src="images/chef-camel-wave.gif" alt="Chef camel waving">
             </div>
-            <p class="handwritten-note">(* illustration_pending *)</p>
           </div>
         </div>
         <footer class="welcome-footer">
@@ -125,6 +121,19 @@
             <div class="illustration-frame illustration-frame--small" aria-label="Question image">
               <svg class="placeholder-sprig" viewBox="0 0 90 70" aria-hidden="true"><path d="M15 57c14-4 27-15 36-34M33 44c-1-10-5-16-11-20M42 35c9-1 15-5 20-11M24 51c-8 1-13 4-17 9" fill="none" stroke="currentColor" stroke-dasharray="3 5" stroke-linecap="round"/></svg>
               <span id="q-image-label">Image spot</span>
+              <!--
+                One <img> per question that has art. data-question is the
+                0-based question number: 0 flavor, 1 allergens, 2 restrictions,
+                3 time, 4 servings, 5 occasion. Questions with no <img> here
+                show the "Image spot" placeholder. To add art, copy a line
+                below, change data-question, src and alt.
+              -->
+              <img class="question-img" data-question="0" src="images/foods pixelated/tiramisu.png" alt="Pixel art tiramisu" hidden>
+              <img class="question-img" data-question="1" src="images/foods pixelated/sushi.png" alt="Pixel art sushi roll" hidden>
+              <img class="question-img" data-question="2" src="images/foods pixelated/mago sago.png" alt="Pixel art mango sago" hidden>
+              <img class="question-img" data-question="3" src="images/foods pixelated/spaghetti.png" alt="Pixel art spaghetti" hidden>
+              <img class="question-img" data-question="4" src="images/foods pixelated/ice cream.png" alt="Pixel art ice cream sundae" hidden>
+              <img class="question-img" data-question="5" src="images/foods pixelated/hotpot.png" alt="Pixel art hot pot" hidden>
             </div>
           </aside>
         </section>
@@ -243,10 +252,6 @@
             <p class="script-label">let cook ingredients =</p>
             <h2>Directions</h2>
             <ol id="detail-directions"></ol>
-            <div class="recipe-tip">
-              <strong>(* compiler note *)</strong>
-              <p>Taste as you go. Your spoon knows what it’s doing.</p>
-            </div>
           </article>
         </section>
         <div class="save-row">

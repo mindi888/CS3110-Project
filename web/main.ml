@@ -421,6 +421,28 @@ let grid_class n =
   else if n = 4 then "answer-grid"
   else "answer-grid answer-grid--many"
 
+(* Shows the <img class="question-img" data-question="N"> from the template
+   whose N is the current step (0-based), or the "Image spot" placeholder if
+   that question has no image. To add art, edit only index.template.html. *)
+let show_question_image () =
+  let imgs =
+    Dom.list_of_nodeList (doc##querySelectorAll (Js.string ".question-img"))
+  in
+  let wanted = string_of_int !step in
+  let found = ref false in
+  List.iter
+    (fun img ->
+      let here =
+        Js.Opt.case
+          (img##getAttribute (Js.string "data-question"))
+          (fun () -> false)
+          (fun n -> Js.to_string n = wanted)
+      in
+      if here then found := true;
+      (if here then show else hide) img)
+    imgs;
+  (if !found then hide else show) (by_id "q-image-label")
+
 let rec render_question () =
   let q = questions.(!step) in
   let picked = selections.(!step) in
@@ -436,6 +458,7 @@ let rec render_question () =
     (Printf.sprintf "Question %d of %d" (!step + 1) n_questions);
   set_text (by_id "q-title") (Questions.get_prompt q);
   set_text (by_id "q-image-label") (Printf.sprintf "Image spot %d" (!step + 1));
+  show_question_image ();
   let choices = Questions.get_choices q in
   let grid = by_id "q-options" in
   clear grid;
