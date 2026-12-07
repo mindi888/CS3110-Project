@@ -35,7 +35,7 @@ Type in a username, and click the buttons to continue and get your recipes!
 ## Running Everything in one terminal:
 To run everything in one terminal, enter:
 ```sh
-    dune exec bin/server.exe &.
+    dune exec bin/server.exe &
     open _build/default/public/index.html
 ```
 This will start the backend in the background and open the frontend at the same time 

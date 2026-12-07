@@ -1,6 +1,7 @@
 (library
  (name recipebook)
- (modules (:standard \ database display))
+ (modules
+  (:standard \ database display))
  (libraries yojson batteries.unthreaded))
 
 (library

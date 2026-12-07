@@ -24,6 +24,7 @@ A correctly formatted recipe file is a JSON file as such:
  Ingredient name are forated with title case.  
  Amount can not equal 0
  - `directions` is a list of strings, in chronological order
+ - `image` is the image of the food being made
  - `source` is a URL link of what recipe was used or modified from. Some may say "Jennifer's Personal Recipe"
  as it is from a personal collection
 
