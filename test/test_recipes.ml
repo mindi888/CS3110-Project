@@ -29,9 +29,9 @@ let testMatcha =
         (List.hd (List.rev directions));
       let ing_lst = Recipe.get_ing matcha in
       let headers = List.map fst ing_lst in
-      assert_equal [ "dry"; "wet"; "optional topping" ] headers;
+      assert_equal [ "Dry"; "Wet"; "Optional Topping" ] headers;
       assert_bool "check if group sizes wrong" (checkIng [ 4; 5; 2 ] ing_lst);
-      let ing = List.assoc "optional topping" ing_lst in
+      let ing = List.assoc "Optional Topping" ing_lst in
       assert_equal
         [
           { Recipe.item = "White Chocolate Chips"; amount = 0.5; unit = "Cup" };
