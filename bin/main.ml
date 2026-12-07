@@ -1,7 +1,6 @@
 open Recipebook
 
 let rec run recipes =
-  Display.welcome ();
   let answers = Display.final_answers () in
   let filtered = Scoring.filter answers recipes in
   let weights = Scoring.init_weights 5 5 5 in
