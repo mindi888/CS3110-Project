@@ -2130,3 +2130,83 @@ h1 em::after {
   display: block;
   image-rendering: pixelated;
 }
+
+/* ---------------------------------------------------------- */
+/* Login                                                      */
+/* ---------------------------------------------------------- */
+
+.login-page {
+  max-width: 765px;
+  margin: 70px auto 0;
+}
+
+.login-page h1 {
+  margin-bottom: 18px;
+}
+
+.login-page .lead {
+  margin-bottom: 30px;
+}
+
+.login-code {
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+.login-input-line {
+  display: flex;
+  align-items: center;
+}
+
+.login-input-wrap {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 8px;
+}
+
+.code-username-input {
+  width: 220px;
+  padding: 4px 8px;
+  border: 1px solid #aaa;
+  background: rgba(255,255,255,0.55);
+  color: inherit;
+  font: inherit;
+  outline: none;
+  caret-color: #f36a2d;
+}
+
+.code-username-input:focus {
+  border-color: #f36a2d;
+}
+
+.code-username-input::placeholder {
+  color: #888;
+  opacity: 1;
+}
+
+.login-cursor {
+  flex: 0 0 auto;
+}
+
+.login-input-wrap:not(:focus-within) .login-cursor {
+  visibility: hidden;
+}
+
+#username-error {
+  min-height: 0;
+  margin: 0;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 13px;
+}
+
+#username-error:not(:empty) {
+  margin-top: 8px;
+  margin-bottom: 8px;
+}
+
+.login-actions {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin-top: 6px;
+}

@@ -6,6 +6,6 @@
 
 (test
  (name test_database)
- (libraries recipebook ounit2)
+ (libraries recipebook backend ounit2)
  (action
   (run %{test} -runner sequential)))
