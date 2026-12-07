@@ -7,7 +7,7 @@ started from, so starting it anywhere else gives you an empty database.
 ## Supported setups
 - **Operating systems:** macOS, Ubuntu/Debian Linux, Windows through WSL 2 (Ubuntu)
 - **OCaml:** 5.x
-- **Dune:** 3.24 or later (installed in step 3)
+- **Dune:** 3.24 or later 
 - **Tested setup:** <author's OS>, OCaml <version>, opam <version>
 
 ## Getting the code 
