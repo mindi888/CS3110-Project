@@ -14,7 +14,7 @@ Users can scale servings, save recipes and view each recipes in detail on the we
 - Alicia He (ah2445)
 
 ## Installing Instructions
-Required packages for installing and running the program in the document **INSTALL.md** 
+Required packages for installing and details of running the program are in the document: **INSTALL.md** 
 
 In short after instaling packages and dune build:
 
