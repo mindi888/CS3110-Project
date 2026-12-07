@@ -1,19 +1,34 @@
 ## Running the App
 
+Run every command from the project root.
+
+Supported: macOS and Linux (Windows through WSL), OCaml 5.3.0. Tested on macOS with OCaml 5.3.0.
+
 ### Install Packages/dependencies 
 
-To run the backend and start the recipebook, install the needed packages with
+To run the backend and start the recipebook, create a fresh OPAM switch and install the needed packages with
 
 ```sh
+# Linux / WSL
 sudo apt update
 sudo apt install -y libsqlite3-dev
-opam install dream yojson lwt sqlite3 js_of_ocaml js_of_ocaml-ppx batteries
+# macOS
+brew install sqlite pkg-config
+
+opam switch create dishcovery 5.3.0
+eval $(opam env --switch=dishcovery)
+opam install dream yojson lwt sqlite3 js_of_ocaml js_of_ocaml-ppx batteries ounit2
 ```
 ### Commands to build app
 ```sh
 eval $(opam env)
 dune build
 ```
+### Run the tests
+```sh
+dune test
+```
+All tests should pass.
 ### Running Backend 
 In one terminal window, enter: 
 
@@ -30,12 +45,19 @@ open _build/default/public/index.html       # macOS
 xdg-open _build/default/public/index.html   # Linux
 explorer.exe "$(wslpath -w _build/default/public/index.html)"   # Windows (WSL)
 ```
-Type in a username, and click the buttons to continue and get your recipes!
+The backend must be running (it listens on Dream's default port, 8080).
+
+Example to try:
+
+1. Type a username, for example `camel`, and continue.
+2. Answer the questions: flavor **Sweet**, allergens **None of these**, restrictions **None of these**, time **Under 1 hour**, servings **4**, occasion **Party**.
+3. You should see a ranked list of the top 6 matching recipes, each with a score and an explanation. Open a recipe to see its ingredients scaled to 4 servings and its directions.
+4. Reload the page and log in as `camel` again. Your saved preferences should be loaded.
 
 ## Running Everything in one terminal:
 To run everything in one terminal, enter:
 ```sh
-    dune exec bin/server.exe &.
+    dune exec bin/server.exe &
     open _build/default/public/index.html
 ```
 This will start the backend in the background and open the frontend at the same time 
@@ -46,3 +68,9 @@ NOTE: If you run the backend using this method, stop it before running it again:
     kill %1
 ```
 If you run the backend normally in its own terminal, use Ctrl+C to stop it.
+
+## Installation check on a fresh clone and fresh OPAM switch
+
+- Tester (not the author): TODO
+- Operating system: TODO
+- OCaml version: TODO
