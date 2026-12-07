@@ -1,3 +1,5 @@
+open Recipebook
+
 let db = lazy (Sqlite3.db_open "users.db")
 
 let create_tables () =

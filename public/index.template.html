@@ -54,14 +54,25 @@
           <section class="welcome-copy">
             <p class="kicker"><span></span>USER_PROFILE</p>
             <h1>Welcome to <em>dishcovery.ml</em>.</h1>
-            <p class="lead">Enter a username to load or save your preferences.</p>
+            <p class="lead">Enter your username below to load or save your preferences.</p>
 
-            <label for="username-input">Username</label>
-            <input
-              id="username-input"
-              type="text"
-              placeholder="Enter username"
-            />
+            <div class="code-snippet login-code" aria-label="Username login">
+              <span class="code-prompt">01</span>
+              <code>
+                <b>let</b> chef =
+                <input
+                  id="username-input"
+                  class="code-username-input"
+                  type="text"
+                  placeholder="type_username_here"
+                  autocomplete="off"
+                  spellcheck="false"
+                />
+              </code>
+
+              <span class="code-prompt">02</span>
+              <code>| Some chef -&gt; start_cooking ()</code>
+            </div>
 
             <p id="username-error"></p>
 

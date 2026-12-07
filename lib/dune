@@ -1,3 +1,10 @@
 (library
  (name recipebook)
- (libraries yojson sqlite3 batteries.unthreaded))
+ (modules (:standard \ database display))
+ (libraries yojson batteries.unthreaded))
+
+(library
+ (name backend)
+ (wrapped false)
+ (modules database display)
+ (libraries recipebook sqlite3))
