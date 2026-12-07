@@ -23,7 +23,7 @@ eval $(opam env)
 dune build
 ```
 
-Run all aspect of the project in one terminal by using : 
+Then run all aspects of the project in one terminal by using : 
 
 **macOs** 
 ```sh
