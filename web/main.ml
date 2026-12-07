@@ -189,42 +189,77 @@ let tag_list labels =
 (* ------------------------------------------------------------------ *)
 
 let current_username = ref None
-
-let saved_key () =
-  match !current_username with
-  | Some username -> Js.string ("dishcovery.saved." ^ username)
-  | None -> Js.string "dishcovery.saved.guest"
-
-let storage () = Js.Optdef.to_option Dom_html.window##.localStorage
-
-let delete_saved_recipes username =
-  match storage () with
-  | None -> ()
-  | Some s -> s##removeItem (Js.string ("dishcovery.saved." ^ username))
-
-let saved_names () =
-  match storage () with
-  | None -> []
-  | Some s -> (
-      match Js.Opt.to_option (s##getItem (saved_key ())) with
-      | None -> []
-      | Some v ->
-          String.split_on_char '\n' (Js.to_string v)
-          |> List.filter (fun n -> n <> ""))
-
+let saved_names_cache = ref []
+let saved_names () = !saved_names_cache
 let is_saved name = List.mem name (saved_names ())
 
-let toggle_saved name =
-  let names = saved_names () in
-  let updated =
-    if List.mem name names then List.filter (fun n -> n <> name) names
-    else names @ [ name ]
-  in
-  Option.iter
-    (fun s ->
-      s##setItem (saved_key ()) (Js.string (String.concat "\n" updated)))
-    (storage ());
-  set_text (by_id "saved-count") (pad2 (List.length updated))
+let update_saved_count () =
+  set_text (by_id "saved-count") (pad2 (List.length (saved_names ())))
+
+let load_saved_recipes username =
+  let xhr = XmlHttpRequest.create () in
+
+  xhr##.onreadystatechange :=
+    Js.wrap_callback (fun () ->
+        if xhr##.readyState = XmlHttpRequest.DONE then
+          if xhr##.status >= 200 && xhr##.status < 300 then begin
+            let body =
+              match Js.Opt.to_option xhr##.responseText with
+              | Some text -> Js.to_string text
+              | None -> "[]"
+            in
+
+            let json = Yojson.Basic.from_string body in
+
+            let names =
+              match json with
+              | `List xs -> List.map Yojson.Basic.Util.to_string xs
+              | _ -> []
+            in
+
+            saved_names_cache := names;
+            update_saved_count ()
+          end);
+
+  xhr##_open (Js.string "GET")
+    (Js.string ("http://localhost:8080/saved/" ^ username))
+    Js._true;
+
+  xhr##send Js.null
+
+let toggle_saved name after =
+  match !current_username with
+  | None -> Dom_html.window##alert (Js.string "Please log in to save recipes.")
+  | Some username ->
+      let already_saved = is_saved name in
+
+      let method_name = if already_saved then "DELETE" else "POST" in
+
+      let xhr = XmlHttpRequest.create () in
+
+      xhr##.onreadystatechange :=
+        Js.wrap_callback (fun () ->
+            if xhr##.readyState = XmlHttpRequest.DONE then
+              if xhr##.status >= 200 && xhr##.status < 300 then begin
+                if already_saved then
+                  saved_names_cache :=
+                    List.filter
+                      (fun saved_name -> saved_name <> name)
+                      !saved_names_cache
+                else saved_names_cache := !saved_names_cache @ [ name ];
+
+                update_saved_count ();
+                after ()
+              end
+              else
+                Dom_html.window##alert
+                  (Js.string "Could not update saved recipes."));
+
+      xhr##_open (Js.string method_name)
+        (Js.string ("http://localhost:8080/saved/" ^ username ^ "/" ^ name))
+        Js._true;
+
+      xhr##send Js.null
 
 (** [saved_recipes ()] is the saved recipes, oldest first. Names that no longer
     match a recipe in data/ are skipped. *)
@@ -232,6 +267,11 @@ let saved_recipes () =
   List.filter_map
     (fun name -> List.find_opt (fun r -> Recipe.get_name r = name) recipes)
     (saved_names ())
+
+let update_login_button () =
+  match !current_username with
+  | None -> show (by_id "login-button")
+  | Some _ -> hide (by_id "login-button")
 
 (* ------------------------------------------------------------------ *)
 (* State                                                               *)
@@ -297,6 +337,8 @@ let go screen =
       if s = screen then show e else hide e)
     [ "login"; "welcome"; "questions"; "results"; "saved"; "detail" ];
   (if screen = "welcome" then show else hide) (by_id "header-note");
+  if screen = "login" then hide (by_id "login-button")
+  else update_login_button ();
   scroll_top ()
 
 let update_saved_preferences_button username =
@@ -343,15 +385,21 @@ let submit_username () =
           if xhr##.readyState = XmlHttpRequest.DONE then
             begin if xhr##.status >= 200 && xhr##.status < 300 then begin
               current_username := Some username;
+              saved_names_cache := [];
+              set_text (by_id "saved-count") "00";
+              load_saved_recipes username;
+              update_login_button ();
+
               set_text (by_id "saved-count")
                 (pad2 (List.length (saved_names ())));
+
               set_text (by_id "username-error") "";
+
               set_text (by_id "username-display")
                 ("USER_" ^ String.uppercase_ascii username);
+
               update_saved_preferences_button username;
               show_user_nav ();
-              current_username := Some username;
-              set_text (by_id "username-display") ("USER: " ^ username);
               go "welcome"
             end
             else
@@ -367,6 +415,7 @@ let submit_username () =
 
 let logout () =
   current_username := None;
+  saved_names_cache := [];
   let input = Js.Unsafe.coerce (by_id "username-input") in
   input##.value := Js.string "";
 
@@ -398,7 +447,6 @@ let delete_account () =
           Js.wrap_callback (fun () ->
               if xhr##.readyState = XmlHttpRequest.DONE then
                 if xhr##.status >= 200 && xhr##.status < 300 then begin
-                  delete_saved_recipes username;
                   logout ()
                 end
                 else
@@ -410,6 +458,14 @@ let delete_account () =
 
         xhr##send Js.null
       end
+
+let continue_as_guest () =
+  current_username := None;
+  update_login_button ();
+  set_text (by_id "username-display") "";
+  hide_user_nav ();
+  hide (by_id "use-saved-preferences");
+  go "welcome"
 
 (* ---------- Questions ---------- *)
 
@@ -497,10 +553,15 @@ let render_ingredients r =
     (Display.ingredient_groups r !servings)
 
 let render_save_button r =
-  let saved = is_saved (Recipe.get_name r) in
   let b = by_id "save" in
-  b##.className := Js.string ("save-button" ^ if saved then " saved" else "");
-  set_html b (heart_svg saved ^ if saved then " VALUE SAVED" else " SAVE RECIPE")
+  match !current_username with
+  | None -> hide b
+  | Some _ ->
+      show b;
+      let saved = is_saved (Recipe.get_name r) in
+      b##.className := Js.string ("save-button" ^ if saved then " saved" else "");
+      set_html b
+        (heart_svg saved ^ if saved then " RECIPE SAVED" else " SAVE RECIPE")
 
 (** [open_recipe ~from ~serves r] shows the page for recipe [r], with
     ingredients scaled to [serves] servings. [from] is the list to go back to.
@@ -591,7 +652,9 @@ let show_results () =
   chosen_servings := Answers.get_serving answers;
   let weights = Scoring.init_weights 1 1 1 in
   let top =
-    take 3 (Scoring.rank weights answers (Recipe.shuffle (Scoring.filter answers recipes)))
+    take 6
+      (Scoring.rank weights answers
+         (Recipe.shuffle (Scoring.filter answers recipes)))
   in
   (match top with
   | [] ->
@@ -613,6 +676,9 @@ let show_results () =
                  (text_button ~arrow:true "OPEN DISHCOVERY.ML" (fun () ->
                       open_recipe ~from:From_results ~serves:!chosen_servings r))))
         top);
+  (match !current_username with
+  | None -> hide (by_id "save-preferences")
+  | Some _ -> show (by_id "save-preferences"));
   go "results"
 
 (* ---------- Saved recipes ---------- *)
@@ -646,8 +712,7 @@ let rec show_saved () =
                 text_button ~arrow:true "OPEN DISHCOVERY.ML" (fun () ->
                     open_recipe ~from:From_saved ~serves:(Recipe.servings r) r);
                 text_button ~cls:"remove-saved" "REMOVE" (fun () ->
-                    toggle_saved (Recipe.get_name r);
-                    show_saved ());
+                    toggle_saved (Recipe.get_name r) (fun () -> show_saved ()));
               ]
           in
           Dom.appendChild grid
@@ -757,8 +822,17 @@ let () =
     (with_recipe (fun r ->
          incr servings;
          render_ingredients r));
-  on_click (by_id "save")
-    (with_recipe (fun r ->
-         toggle_saved (Recipe.get_name r);
-         render_save_button r));
-  on_click (by_id "use-saved-preferences") use_saved_preferences
+  on_click (by_id "save") (fun () ->
+      match (!current_username, !current_recipe) with
+      | None, _ ->
+          Dom_html.window##alert (Js.string "Enter a username to save recipes.")
+      | Some _, Some r ->
+          toggle_saved (Recipe.get_name r) (fun () -> render_save_button r)
+      | Some _, None -> ());
+  on_click (by_id "use-saved-preferences") use_saved_preferences;
+  on_click (by_id "continue-guest") continue_as_guest;
+  on_click (by_id "login-button") (fun () ->
+      let input = Js.Unsafe.coerce (by_id "username-input") in
+      input##.value := Js.string "";
+      set_text (by_id "username-error") "";
+      go "login")
