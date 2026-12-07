@@ -91,7 +91,7 @@ let testConversion =
         (Recipe.scale (ing "flour" 1. "Cup") 0.25) );
     ( "Increase by 1.5 but with object with only whole values" >:: fun _ ->
       assert_equal ~cmp:ing_eq (ing "egg" 2. "")
-        (Recipe.scale (ing "egg" 1. "") 2.) );
+        (Recipe.scale (ing "egg" 1. "") 1.5) );
     ( "decrease by a repeating fraction" >:: fun _ ->
       assert_equal ~cmp:ing_eq (ing "salt" 0.25 "Cup")
         (Recipe.scale (ing "salt" 2. "Cup") (1. /. 7.)) );
