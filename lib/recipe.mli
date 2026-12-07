@@ -5,7 +5,7 @@ type recipe
 
 type flavor =
   | Sweet
-  | Savory
+  | Savory  (**Variant types that represent possible recipe flavors*)
 
 type restrictions =
   | Vegan
@@ -48,7 +48,7 @@ val create : Yojson.Basic.t -> recipe
 
 val load_all : string -> recipe list
 (** [load_all dir] returns a list of recpie objects that represent all recipes
-    (json files) in the directory [dir]*)
+    (json files) in the directory [dir] (Used for testing purposes) *)
 
 val get_name : recipe -> string
 (** [get_name r] returns the name of the recipe [r]*)
@@ -83,8 +83,11 @@ val get_directions : recipe -> string list
     chronological order*)
 
 val scale : ingredient -> float -> ingredient
-(** [scale i s] returns a new ingredient object with the amount of ingredients scaled by [s] to the nearest us measurment value. The smallest possible value will be 1/16. 
-    Ingredients that have units lbs and oz are not rounded and units of Fillets, Cloves, Pieces, box, Cubes will be rounded to the nearest integer. Requires s >= 0 *)
+(** [scale i s] returns a new ingredient object with the amount of ingredients
+    scaled by [s] to the nearest us measurment value. The smallest possible
+    value will be 1/16. Ingredients that have units lbs and oz are not rounded
+    and units of Fillets, Cloves, Pieces, box, Cubes will be rounded to the
+    nearest integer. Requires s >= 0 *)
 
-val shuffle: recipe list -> recipe list
+val shuffle : recipe list -> recipe list
 (** [shuffle l] shuffles a list of recipes that are in alphabedical order*)

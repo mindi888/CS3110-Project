@@ -219,7 +219,11 @@ let amount_text x =
 
 let format_amount (ing : Recipe.ingredient) s =
   let scaled = Recipe.scale ing s in
-  let amount = if (scaled.unit = "Oz" || scaled.unit = "lbs") then (Printf.sprintf "%g" scaled.amount) else amount_text scaled.amount in 
+  let amount =
+    if scaled.unit = "Oz" || scaled.unit = "lbs" then
+      Printf.sprintf "%g" scaled.amount
+    else amount_text scaled.amount
+  in
   String.trim (amount ^ " " ^ scaled.unit)
 
 let ingredient_groups r n =
