@@ -1,0 +1,28 @@
+{
+  "name": "Strawberry Ice Cream",
+  "flavor": "sweet",
+  "allergens": ["dairy"],
+  "restrictions": ["vegetarian"],
+  "occasions": ["snack", "dessert"],
+  "cooking_time_min": 40,
+  "servings": 12,
+  "ingredients": {
+    "Main": [
+      { "item": "chopped strawberries", "amount": 2, "unit": "Cup" },
+      { "item": "sugar, divided", "amount": 1, "unit": "Cup" },
+      { "item": "heavy cream", "amount": 2, "unit": "Cup" },
+      { "item": "whole milk", "amount": 1, "unit": "Cup" },
+      { "item": "vanilla extract", "amount": 0.5, "unit": "tsp" },
+      { "item": "salt", "amount": 1, "unit": "dash" }
+    ]
+  },
+  "directions": [
+    "Freeze the bowl of a 2-quart ice cream maker ahead of time according to the machine's instructions.",
+    "Mix the chopped strawberries with half of the sugar and let them sit for about 15 minutes.",
+    "Blend or mash the strawberries to the texture you prefer.",
+    "Combine the strawberry mixture with the heavy cream, whole milk, vanilla, salt, and remaining sugar.",
+    "Pour the mixture into the prepared ice cream maker and churn until thick, about 30 minutes depending on the machine.",
+    "Serve immediately for soft-serve texture, or transfer to a covered container and freeze for several hours for firmer scoops."
+  ],
+  "source": "https://lmld.org/strawberry-ice-cream/"
+}
