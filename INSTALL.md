@@ -19,6 +19,8 @@ opam switch create dishcovery 5.3.0
 eval $(opam env --switch=dishcovery)
 opam install dream yojson lwt sqlite3 js_of_ocaml js_of_ocaml-ppx batteries ounit2
 ```
+Note: the install takes a while (it installs over 100 packages, since `dream` depends on many others). Answer `Y` when opam asks to continue.
+
 ### Commands to build app
 ```sh
 eval $(opam env)
@@ -38,7 +40,7 @@ dune exec bin/server.exe
 Leave that terminal running and open a new terminal window to start the website. Make sure to keep this terminal running while using the website. The users.db database should create itself automatically when the backend starts. 
 
 ### Open the frontend 
-In a new terminal window, run: 
+Use the terminal you installed the packages in (it is not running the backend), or open a new terminal window. If you open a new one, `cd` into the project folder first. Then run: 
 
 ```sh
 open _build/default/public/index.html       # macOS
@@ -68,6 +70,13 @@ NOTE: If you run the backend using this method, stop it before running it again:
     kill %1
 ```
 If you run the backend normally in its own terminal, use Ctrl+C to stop it.
+
+## Cleanup
+
+When you are done, you can delete the OPAM switch (and every package installed in it) with:
+```sh
+opam switch remove dishcovery
+```
 
 ## Installation check on a fresh clone and fresh OPAM switch
 
