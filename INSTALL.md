@@ -39,3 +39,10 @@ To run everything in one terminal, enter:
     open _build/default/public/index.html
 ```
 This will start the backend in the background and open the frontend at the same time 
+
+NOTE: If you run the backend using this method, stop it before running it again:
+```sh
+    jobs
+    kill %1
+```
+If you run the backend normally in its own terminal, use Ctrl+C to stop it.
