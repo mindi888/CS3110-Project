@@ -28,17 +28,17 @@ Run all aspect of the project in one terminal by using :
 **macOs** 
 ```sh
     dune exec bin/server.exe &
-    open _build/default/public/index.html #macOs
+    open _build/default/public/index.html 
 ```
 **Linux** 
 ```sh
     dune exec bin/server.exe &
-    xdg-open _build/default/public/index.html   # Linux
+    xdg-open _build/default/public/index.html  
 ```
 **Windows(WSL)** 
 ``` sh
     dune exec bin/server.exe &
-    explorer.exe "$(wslpath -w _build/default/public/index.html)"   # Windows (WSL)
+    explorer.exe "$(wslpath -w _build/default/public/index.html)"   
 ```
 
 This will start the backend in the background and open the frontend at the same time
