@@ -155,7 +155,7 @@ let render_source box name =
   match List.assoc_opt name sources with
   | None -> set_text box "unknown"
   | Some s when String.starts_with ~prefix:"http" s ->
-      let a = el ~text:(Display.site_name s ^ " ↗") "a" [] in
+      let a = el ~text:(Web_display.site_name s ^ " ↗") "a" [] in
       set_attr a "href" s;
       set_attr a "target" "_blank";
       set_attr a "rel" "noopener noreferrer";
@@ -539,7 +539,7 @@ and select label =
   let current = selections.(!step) in
   selections.(!step) <-
     (match Questions.get_style questions.(!step) with
-    | Questions.Checkboxes -> Display.toggle_choice current label
+    | Questions.Checkboxes -> Web_display.toggle_choice current label
     | Questions.Buttons | Questions.Dropdown -> [ label ]);
   render_question ()
 
@@ -564,7 +564,7 @@ let render_ingredients r =
       Dom.appendChild box
         (el ~cls:"ingredient-group" "div"
            [ el ~text:title "h3" []; el "ul" (List.map row items) ]))
-    (Display.ingredient_groups r !servings)
+    (Web_display.ingredient_groups r !servings)
 
 let render_save_button r =
   let b = by_id "save" in
@@ -653,6 +653,7 @@ let recipe_card i r ~why_title ~why_text ~actions =
 (* ---------- Results ---------- *)
 
 let show_results () =
+  set_text (by_id "save-preferences") "SAVE PREFERENCES";
   Array.iteri
     (fun i xs ->
       Console.console##log
@@ -796,6 +797,7 @@ let use_saved_preferences () =
 
 let () =
   hide_user_nav ();
+  go "login";
   on_click (by_id "username-continue") submit_username;
   on_click (by_id "logout") logout;
   on_click (by_id "delete-account") delete_account;

@@ -1,3 +1,5 @@
+open Recipebook
+
 val create_tables : unit -> unit
 (** [create_tables ()] creates the table used to store usernames and preferences
     if it does not already exist. *)
