@@ -3,6 +3,12 @@ type style =
   | Checkboxes
   | Dropdown
 
+(* Abstraction function: a record [{prompt; choices; style}] represents a
+   question that asks [prompt], offers the labels in [choices] in display order,
+   and is shown as [style].
+
+   Representation invariant: [choices] is the list of labels of the matching
+   options table in [Answers], so every label has a value to be parsed into. *)
 type question = {
   prompt : string;
   choices : string list;
@@ -15,15 +21,17 @@ let get_style q = q.style
 
 (* PRIVATE HELPERS *)
 
-(* getting the answer choices to display*)
+(* [labels options] is the labels in [options], in order. These are the answer
+   choices to display. *)
 let labels options = List.map (fun (label, _) -> label) options
 
-(* getting the option the user selected *)
+(* [parse options label] is the value that [label] stands for in [options].
+   Raises: [Not_found] if [label] is not in [options]. *)
 let parse options label = List.assoc label options
 
-(* getting the multiple options the user selected *)
-(* NOTE: If user selects None of the above, then the display must uncheck 
-previously checked options *)
+(* [parse_multiple options labels] is the values of all of [labels] in
+   [options], joined into one list. A label like "None of these" stands for [[]]
+   so it adds nothing. Raises: [Not_found] if a label is not in [options]. *)
 let parse_multiple options label = List.concat_map (parse options) label
 
 (* QUESTIONS *)
@@ -73,6 +81,10 @@ let occasion_q =
 let questions =
   [ flavor_q; allergens_q; restrict_q; time_q; serving_q; occasion_q ]
 
+(* [to_answers ~flavor ~allergens ~restrict ~time ~serving ~occasion] is the
+   answers built from the selected labels. Raises: [Not_found] if a label is not
+   one of the choices of its question, and [Invalid_argument] if the time or
+   serving is less than 1 (from [Answers.make]). *)
 let to_answers ~flavor ~allergens ~restrict ~time ~serving ~occasion =
   Answers.make
     ~flavor:(parse Answers.flavor_options flavor)
@@ -82,6 +94,13 @@ let to_answers ~flavor ~allergens ~restrict ~time ~serving ~occasion =
     ~serving:(parse Answers.serving_options serving)
     ~occasion:(parse_multiple Answers.occasion_options occasion)
 
+(** [selections_to_answers sel] is the answers built from the labels the user
+    picked, where [sel] pairs each question with its selected labels: exactly
+    one for [Buttons] and [Dropdown], any number for [Checkboxes]. Requires:
+    every question in [questions] is in [sel], and every label is one of that
+    question's [get_choices]. Raises: [Not_found] if a question is missing from
+    [sel], and [Invalid_argument] if a single-choice question has more or fewer
+    than one label. *)
 let selections_to_answers sel =
   let multi_ans q = List.assq q sel in
   let single_ans q =
