@@ -25,18 +25,37 @@ Leave that terminal running and open a new terminal window to start the website.
 ### Open the frontend 
 In a new terminal window, run: 
 
+**macOs** 
 ```sh
-open _build/default/public/index.html       # macOS
-xdg-open _build/default/public/index.html   # Linux
-explorer.exe "$(wslpath -w _build/default/public/index.html)"   # Windows (WSL)
+    open _build/default/public/index.html 
 ```
+**Linux** 
+```sh
+    xdg-open _build/default/public/index.html   
+```
+**Windows(WSL)** 
+``` sh
+    explorer.exe "$(wslpath -w _build/default/public/index.html)"  
+```
+
 Type in a username, and click the buttons to continue and get your recipes!
 
 ## Running Everything in one terminal:
 To run everything in one terminal, enter:
+**macOs** 
 ```sh
     dune exec bin/server.exe &
-    open _build/default/public/index.html
+    open _build/default/public/index.html #macOs
+```
+**Linux** 
+```sh
+    dune exec bin/server.exe &
+    dg-open _build/default/public/index.html   # Linux
+```
+**Windows(WSL)** 
+``` sh
+    dune exec bin/server.exe &
+    explorer.exe "$(wslpath -w _build/default/public/index.html)"   # Windows (WSL)
 ```
 This will start the backend in the background and open the frontend at the same time 
 
