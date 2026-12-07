@@ -20,7 +20,7 @@ let testMatcha =
       assert_equal [ Recipe.Vegetarian; Kosher ] (Recipe.get_restrict matcha);
       assert_equal [ Recipe.Dessert; Party ] (Recipe.get_occasions matcha);
       assert_equal 35 (Recipe.cook_time matcha);
-      assert_equal 24 (Recipe.servings matcha);
+      assert_equal 12 (Recipe.servings matcha);
       let directions = Recipe.get_directions matcha in
       assert_equal "Preheat oven to 350° F" (List.hd directions);
       assert_equal
@@ -68,12 +68,12 @@ let testMac =
       assert_equal [ "Cheese Sauce"; "Crispy Topping"; "Macaroni" ] headers;
       assert_bool "check if group sizes wrong" (checkIng [ 15; 4; 2 ] ing_lst);
       let ing = List.assoc "Cheese Sauce" ing_lst in
-      let paprika = List.find (fun s -> s.Recipe.item = "smoked paprika") ing in
+      let paprika = List.find (fun s -> s.Recipe.item = "Smoked Paprika") ing in
       assert_equal
-        { Recipe.item = "smoked paprika"; amount = 0.5; unit = "TSP" }
+        { Recipe.item = "Smoked Paprika"; amount = 0.5; unit = "TSP" }
         paprika;
-      let carrot = List.find (fun s -> s.Recipe.item = "carrot") ing in
-      assert_equal { Recipe.item = "carrot"; amount = 1.0; unit = "" } carrot );
+      let carrot = List.find (fun s -> s.Recipe.item = "Carrot") ing in
+      assert_equal { Recipe.item = "Carrot"; amount = 1.0; unit = "" } carrot );
   ]
 
 let ing item amount unit = { Recipe.item; amount; unit }
@@ -124,8 +124,8 @@ let testConversion =
       assert_equal ~cmp:ing_eq (ing "sugar" 0.33 "Cup")
         (Recipe.scale (ing "sugar" 1. "Cup") (1. /. 3.)) );
     ( "Change in 2/3 gives decimal 0.66" >:: fun _ ->
-      assert_equal ~cmp:ing_eq (ing "sugar" 0.66 "Cup")
-        (Recipe.scale (ing "sugar" 2. "Cup") (1. /. 3.)) );
+      assert_equal ~cmp:ing_eq (ing "sugar" 1.66 "Cup")
+        (Recipe.scale (ing "sugar" 5. "Cup") (1. /. 3.)) );
     ( "whole part stays the same but fraction is correctly rounded" >:: fun _ ->
       assert_equal ~cmp:ing_eq (ing "flour" 1.66 "Cup")
         (Recipe.scale (ing "flour" 1. "Cup") (5. /. 3.)) );

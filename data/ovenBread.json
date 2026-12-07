@@ -7,10 +7,10 @@
     "servings": 1, 
     "ingredients": {
         "Dough": [
-            { "item": "Lukewarm water", "amount": 2, "unit": "Cup"},
-            { "item": "Active dry yeast", "amount": 1, "unit": "Envelope"},
+            { "item": "Lukewarm Water", "amount": 2, "unit": "Cup"},
+            { "item": "Active Dry Yeast", "amount": 1, "unit": "Envelope"},
             { "item": "All Purpose Flour", "amount": 4, "unit": "Cup"},
-            { "item": "salt", "amount": 1.5, "unit": "TSP"},
+            { "item": "Salt", "amount": 1.5, "unit": "TSP"},
             { "item": "Olive Oil", "amount": 1, "unit": "TSP" }
         ]
     },

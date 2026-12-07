@@ -8,23 +8,23 @@
     "servings": 10,
     "ingredients": {
         "Shrimp": [
-            {"item": "shrimp (cooked)", "amount": 0.5, "unit": "lbs"},
-            {"item": "salt", "amount": 0.25, "unit": "TSP"}
+            {"item": "Shrimp (Cooked)", "amount": 0.5, "unit": "lbs"},
+            {"item": "Salt", "amount": 0.25, "unit": "TSP"}
         ],
         "Veggies and Wrapping": [
-            {"item": "green lettuce (head)", "amount": 1, "unit": ""},
-            {"item": "mint", "amount": 0.5, "unit": ""},
-            {"item": "chives", "amount": 0.5, "unit": ""},
-            {"item": "dried rice paper wrappers", "amount": 0.5, "unit": "Packs"},
-            {"item": "dried rice noodles", "amount": 0.33, "unit": "Packs"}
+            {"item": "Green Lettuce (Head)", "amount": 1, "unit": ""},
+            {"item": "Mint", "amount": 0.5, "unit": ""},
+            {"item": "Chives", "amount": 0.5, "unit": ""},
+            {"item": "Dried Rice Paper Wrappers", "amount": 0.5, "unit": "Packs"},
+            {"item": "Dried Rice Noodles", "amount": 0.33, "unit": "Packs"}
         ],
         "Peanut Dipping Sauce": [
-            {"item": "garlic (minced)", "amount": 2, "unit": "TBSP"},
-            {"item": "neutral oil", "amount": 2, "unit": "TBSP"},
-            {"item": "hoisin sauce", "amount": 8, "unit": "TBSP"},
-            {"item": "peanut butter", "amount": 2, "unit": "TBSP"},
-            {"item": "water", "amount": 0.5, "unit": "Cup"},
-            {"item": "ground peanuts, for topping", "amount": 1, "unit": "TBSP"}
+            {"item": "Garlic (Minced)", "amount": 2, "unit": "TBSP"},
+            {"item": "Neutral Oil", "amount": 2, "unit": "TBSP"},
+            {"item": "Hoisin Sauce", "amount": 8, "unit": "TBSP"},
+            {"item": "Peanut Butter", "amount": 2, "unit": "TBSP"},
+            {"item": "Water", "amount": 0.5, "unit": "Cup"},
+            {"item": "Ground Peanuts, for Topping", "amount": 1, "unit": "TBSP"}
         ]
     },
     "directions": [

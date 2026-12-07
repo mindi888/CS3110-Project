@@ -20,7 +20,8 @@ A correctly formatted recipe file is a JSON file as such:
  savory dishes it is the estimated number of people that it will serve
  - `ingredients` is an object of named groups, separated by usage, such as wet and dry. Each ingredient is
  in this format: {"item", "amount", "unit"}. Unit follows conventional US Measurements or conventional units for that item, 
- amount is in decimals , and item is the ingredient name. Ingredients that do not have measurements havee unit "". 
+ amount is in decimals , and item is the ingredient name. Ingredients that do not have measurements havee unit "".
+ Ingredient name are forated with title case.  
  Amount can not equal 0
  - `directions` is a list of strings, in chronological order
  - `source` is a URL link of what recipe was used or modified from. Some may say "Jennifer's Personal Recipe"

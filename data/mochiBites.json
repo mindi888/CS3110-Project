@@ -8,15 +8,15 @@
     "servings": 12,
     "ingredients": {
         "Muffins": [
-            {"item": "glutinous rice flour", "amount": 1.5, "unit": "Cup"},
-            {"item": "baking powder", "amount": 0.5, "unit": "TSP"},
-            {"item": "sugar", "amount": 0.5, "unit": "Cup"},
-            {"item": "oil", "amount": 0.25, "unit": "Cup"},
-            {"item": "milk", "amount": 1, "unit": "Cup"},
-            {"item": "eggs", "amount": 2, "unit": ""}
+            {"item": "Glutinous Rice Flour", "amount": 1.5, "unit": "Cup"},
+            {"item": "Baking Powder", "amount": 0.5, "unit": "TSP"},
+            {"item": "Sugar", "amount": 0.5, "unit": "Cup"},
+            {"item": "Oil", "amount": 0.25, "unit": "Cup"},
+            {"item": "Milk", "amount": 1, "unit": "Cup"},
+            {"item": "Eggs", "amount": 2, "unit": ""}
         ],
         "Toppings": [
-            {"item": "walnuts", "amount": 0.25, "unit": "Cup"}
+            {"item": "Walnuts", "amount": 0.25, "unit": "Cup"}
         ]
     },
     "directions": [

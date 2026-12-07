@@ -8,16 +8,16 @@
     "servings": 8,
     "ingredients": {
         "Main": [
-            {"item": "elbow pasta", "amount": 1, "unit": "lbs"},
-            {"item": "unsalted butter", "amount": 0.5, "unit": "Cup"},
-            {"item": "all-purpose flour", "amount": 0.5, "unit": "Cup"},
-            {"item": "whole milk", "amount": 1.5, "unit": "Cup"},
-            {"item": "half and half", "amount": 2.5, "unit": "Cup"},
-            {"item": "medium cheddar (shredded)", "amount": 4, "unit": "Cup"},
-            {"item": "Gruyère (shredded) ", "amount": 2, "unit": "Cup"},
-            {"item": "salt", "amount": 0.5, "unit": "TBSP"},
-            {"item": "black pepper", "amount": 0.5, "unit": "TSP"},
-            {"item": "smoked paprika", "amount": 0.25, "unit": "TSP"}
+            {"item": "Elbow Pasta", "amount": 1, "unit": "lbs"},
+            {"item": "Unsalted Butter", "amount": 0.5, "unit": "Cup"},
+            {"item": "All-Purpose Flour", "amount": 0.5, "unit": "Cup"},
+            {"item": "Whole Milk", "amount": 1.5, "unit": "Cup"},
+            {"item": "Half and Half", "amount": 2.5, "unit": "Cup"},
+            {"item": "Medium Cheddar (Shredded)", "amount": 4, "unit": "Cup"},
+            {"item": "Gruyère (Shredded) ", "amount": 2, "unit": "Cup"},
+            {"item": "Salt", "amount": 0.5, "unit": "TBSP"},
+            {"item": "Black Pepper", "amount": 0.5, "unit": "TSP"},
+            {"item": "Smoked Paprika", "amount": 0.25, "unit": "TSP"}
         ]
     },
     "directions": [

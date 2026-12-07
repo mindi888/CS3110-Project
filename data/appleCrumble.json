@@ -17,54 +17,54 @@
     "ingredients": {
         "Crumble": [
             {
-                "item": "unsalted butter",
+                "item": "Unsalted Butter",
                 "amount": 12,
                 "unit": "TBSP"
             },
             {
-                "item": "all-purpose flour",
+                "item": "All-Purpose Flour",
                 "amount": 1.5,
                 "unit": "Cup"
             },
             {
-                "item": "dark brown sugar, packed",
+                "item": "Dark Brown Sugar, Packed",
                 "amount": 1,
                 "unit": "Cup"
             },
             {
-                "item": "old-fashioned rolled oats",
+                "item": "Old-Fashioned Rolled Oats",
                 "amount": 1,
                 "unit": "Cup"
             },
             {
-                "item": "pecans (chopped)",
+                "item": "Pecans (Chopped)",
                 "amount": 1,
                 "unit": "Cup"
             },
             {
-                "item": "kosher salt",
+                "item": "Kosher Salt",
                 "amount": 1,
                 "unit": "TSP"
             }
         ],
         "Filling": [
             {
-                "item": "mixed apples of choice",
+                "item": "Mixed Apples of Choice",
                 "amount": 3.5,
                 "unit": "lbs"
             },
             {
-                "item": "dark brown sugar, packed",
+                "item": "Dark Brown Sugar, Packed",
                 "amount": 0.5,
                 "unit": "Cup"
             },
             {
-                "item": "ground cinnamon",
+                "item": "Ground Cinnamon",
                 "amount": 1,
                 "unit": "TBSP"
             },
             {
-                "item": "fresh lemon juice",
+                "item": "Fresh Lemon Juice",
                 "amount": 2,
                 "unit": "TBSP"
             }

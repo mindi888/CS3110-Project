@@ -14,61 +14,61 @@
     "ingredients": {
         "Vegetables": [
             {
-                "item": "russet potatoes",
+                "item": "Russet Potatoes",
                 "amount": 12.5,
                 "unit": "Oz"
             },
             {
-                "item": "carrot",
+                "item": "Carrot",
                 "amount": 1,
                 "unit": ""
             },
             {
-                "item": "thinly sliced green bell pepper",
+                "item": "Thinly Sliced Green Bell Pepper",
                 "amount": 0.5,
                 "unit": "Cup"
             }
         ],
         "Seasoning": [
             {
-                "item": "canola or vegetable oil",
+                "item": "Canola or Vegetable Oil",
                 "amount": 2.5,
                 "unit": "TBSP"
             },
             {
-                "item": "minced garlic",
+                "item": "Minced Garlic",
                 "amount": 2,
                 "unit": "TBSP"
             },
             {
-                "item": "minced ginger",
+                "item": "Minced Ginger",
                 "amount": 1,
                 "unit": "TBSP"
             },
             {
-                "item": "Sichuan peppercorns",
+                "item": "Sichuan Peppercorns",
                 "amount": 1.5,
                 "unit": "TSP"
             },
             {
-                "item": "white pepper",
+                "item": "White Pepper",
                 "amount": 0.25,
                 "unit": "TSP"
             },
             {
-                "item": "kosher salt",
+                "item": "Kosher Salt",
                 "amount": 1.5,
                 "unit": "TSP"
             }
         ],
         "Optional": [
             {
-                "item": "red pepper flakes",
+                "item": "Red Pepper Flakes",
                 "amount": 0.0625,
                 "unit": "TSP"
             },
             {
-                "item": "chili oil",
+                "item": "Chili Oil",
                 "amount": 1,
                 "unit": "TSP"
             }

@@ -8,22 +8,22 @@
     "servings": 10,
     "ingredients": {
         "Sponge Cake": [
-            {"item": "large eggs", "amount": 4, "unit": ""},
-            {"item": "granulated sugar", "amount": 0.67, "unit": "Cup"},
-            {"item": "salt", "amount": 0.25, "unit": "TSP"},
-            {"item": "all-purpose flour", "amount": 1, "unit": "Cup"},
-            {"item": "baking powder", "amount": 0.5, "unit": "TSP"},
-            {"item": "milk", "amount": 2, "unit": "TBSP"},
-            {"item": "sunflower oil", "amount": 3, "unit": "TBSP"},
-            {"item": "apple cider vinegar", "amount": 1, "unit": "TSP"},
-            {"item": "vanilla extract", "amount": 1, "unit": "TSP"},
-            {"item": "powdered sugar", "amount": 0.25, "unit": "Cup"}
+            {"item": "Large Eggs", "amount": 4, "unit": ""},
+            {"item": "Granulated Sugar", "amount": 0.67, "unit": "Cup"},
+            {"item": "Salt", "amount": 0.25, "unit": "TSP"},
+            {"item": "All-Purpose Flour", "amount": 1, "unit": "Cup"},
+            {"item": "Baking Powder", "amount": 0.5, "unit": "TSP"},
+            {"item": "Milk", "amount": 2, "unit": "TBSP"},
+            {"item": "Sunflower Oil", "amount": 3, "unit": "TBSP"},
+            {"item": "Apple Cider Vinegar", "amount": 1, "unit": "TSP"},
+            {"item": "Vanilla Extract", "amount": 1, "unit": "TSP"},
+            {"item": "Powdered Sugar", "amount": 0.25, "unit": "Cup"}
         ],
         "Cream Filling": [
-            {"item": "heavy whipping cream", "amount": 1.25, "unit": "Cup"},
-            {"item": "skim milk powder", "amount": 2, "unit": "TBSP"},
-            {"item": "granulated sugar", "amount": 1, "unit": "TBSP"},
-            {"item": "vanilla extract", "amount": 1, "unit": "TSP"}
+            {"item": "Heavy Whipping Cream", "amount": 1.25, "unit": "Cup"},
+            {"item": "Skim Milk Powder", "amount": 2, "unit": "TBSP"},
+            {"item": "Granulated Sugar", "amount": 1, "unit": "TBSP"},
+            {"item": "Vanilla Extract", "amount": 1, "unit": "TSP"}
         ]
     },
     "directions": [

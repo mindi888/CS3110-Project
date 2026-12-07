@@ -7,15 +7,15 @@
     "servings": 32, 
     "ingredients": {
         "Main" : [
-            {"item": "all purpose flour", "amount": 2.5, "unit": "Cup"},
-            {"item": "baking soda", "amount": 0.75, "unit": "TSP"},
-            {"item": "salt", "amount": 0.75, "unit": "TSP"},
-            {"item": "unsalted butter", "amount": 1, "unit": "Cup"},
-            {"item": "brown sugar", "amount": 0.75, "unit": "Cup"},
-            {"item": "white sugar", "amount": 0.75, "unit": "Cup"},
-            {"item": "vanilla extract", "amount": 1, "unit": "TBSP"},
-            {"item": "eggs", "amount": 1, "unit": ""},
-            {"item": "chocolate chips", "amount": 1.5, "unit": "Cup"}
+            {"item": "All Purpose Flour", "amount": 2.5, "unit": "Cup"},
+            {"item": "Baking Soda", "amount": 0.75, "unit": "TSP"},
+            {"item": "Salt", "amount": 0.75, "unit": "TSP"},
+            {"item": "Unsalted Butter", "amount": 1, "unit": "Cup"},
+            {"item": "Brown Sugar", "amount": 0.75, "unit": "Cup"},
+            {"item": "White Sugar", "amount": 0.75, "unit": "Cup"},
+            {"item": "Vanilla Extract", "amount": 1, "unit": "TBSP"},
+            {"item": "Eggs", "amount": 1, "unit": ""},
+            {"item": "Chocolate Chips", "amount": 1.5, "unit": "Cup"}
             
         ]
     },

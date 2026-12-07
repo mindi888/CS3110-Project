@@ -7,10 +7,10 @@
     "servings": 4, 
     "ingredients": {
         "All" : [
-            {"item": "Cream cheese", "amount": 1.33, "unit": "Cup"},
-            {"item": "eggs", "amount": 2, "unit": ""},
-            {"item": "heavy cream", "amount": 0.75, "unit": "Cup"},
-            {"item": "corn starch", "amount": 1, "unit": "TBSP"}
+            {"item": "Cream Cheese", "amount": 1.33, "unit": "Cup"},
+            {"item": "Eggs", "amount": 2, "unit": ""},
+            {"item": "Heavy Cream", "amount": 0.75, "unit": "Cup"},
+            {"item": "Corn Starch", "amount": 1, "unit": "TBSP"}
         ]
     },
      "directions": [

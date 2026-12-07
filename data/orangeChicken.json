@@ -8,23 +8,23 @@
     "servings": 4,
     "ingredients": {
         "Chicken": [
-            {"item": "boneless skinless chicken breasts, bite-size pieces", "amount": 4, "unit": ""},
-            {"item": "eggs, whisked", "amount": 3, "unit": ""},
-            {"item": "cornstarch", "amount": 0.33, "unit": "Cup"},
-            {"item": "all-purpose flour", "amount": 0.33, "unit": "Cup"},
-            {"item": "salt, pinch", "amount": 1, "unit": "TSP"},
-            {"item": "oil", "amount": 3, "unit": "Cup"}
+            {"item": "Boneless Skinless Chicken Breasts, Bite-Size Pieces", "amount": 4, "unit": ""},
+            {"item": "Eggs, Whisked", "amount": 3, "unit": ""},
+            {"item": "Cornstarch", "amount": 0.33, "unit": "Cup"},
+            {"item": "All-Purpose Flour", "amount": 0.33, "unit": "Cup"},
+            {"item": "Salt, Pinch", "amount": 1, "unit": "TSP"},
+            {"item": "Oil", "amount": 3, "unit": "Cup"}
         ],
         "Sauce": [
-            {"item": "orange juice", "amount": 1, "unit": "Cup"},
-            {"item": "sugar", "amount": 0.5, "unit": "Cup"},
-            {"item": "rice vinegar", "amount": 2, "unit": "TBSP"},
-            {"item": "soy sauce", "amount": 2, "unit": "TBSP"},
-            {"item": "ground ginger", "amount": 0.25, "unit": "TSP"},
-            {"item": "garlic powder", "amount": 0.25, "unit": "TSP"},
-            {"item": "red chili flakes", "amount": 0.5, "unit": "TSP"},
-            {"item": "orange zest", "amount": 1, "unit": ""},
-            {"item": "cornstarch", "amount": 1, "unit": "TBSP"}
+            {"item": "Orange Juice", "amount": 1, "unit": "Cup"},
+            {"item": "Sugar", "amount": 0.5, "unit": "Cup"},
+            {"item": "Rice Vinegar", "amount": 2, "unit": "TBSP"},
+            {"item": "Soy Sauce", "amount": 2, "unit": "TBSP"},
+            {"item": "Ground Ginger", "amount": 0.25, "unit": "TSP"},
+            {"item": "Garlic Powder", "amount": 0.25, "unit": "TSP"},
+            {"item": "Red Chili Flakes", "amount": 0.5, "unit": "TSP"},
+            {"item": "Orange Zest", "amount": 1, "unit": ""},
+            {"item": "Cornstarch", "amount": 1, "unit": "TBSP"}
         ]
     },
     "directions": [

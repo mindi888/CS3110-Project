@@ -8,20 +8,20 @@
     "servings": 4,
     "ingredients": {
         "Batter": [
-            {"item": "eggs", "amount": 3, "unit": ""},
-            {"item": "all-purpose flour", "amount": 0.75, "unit": "Cup"},
-            {"item": "whole milk", "amount": 0.75, "unit": "Cup"},
-            {"item": "lemon zest", "amount": 1, "unit": "TSP"},
-            {"item": "granulated sugar", "amount": 2, "unit": "TBSP"},
-            {"item": "salt", "amount": 0.125, "unit": "TSP"},
-            {"item": "vanilla extract", "amount": 0.5, "unit": "TSP"},
-            {"item": "unsalted butter", "amount": 3, "unit": "TBSP"}
+            {"item": "Eggs", "amount": 3, "unit": ""},
+            {"item": "All-Purpose Flour", "amount": 0.75, "unit": "Cup"},
+            {"item": "Whole Milk", "amount": 0.75, "unit": "Cup"},
+            {"item": "Lemon Zest", "amount": 1, "unit": "TSP"},
+            {"item": "Granulated Sugar", "amount": 2, "unit": "TBSP"},
+            {"item": "Salt", "amount": 0.125, "unit": "TSP"},
+            {"item": "Vanilla Extract", "amount": 0.5, "unit": "TSP"},
+            {"item": "Unsalted Butter", "amount": 3, "unit": "TBSP"}
         ],
         "Toppings": [
-            {"item": "confectioners' sugar", "amount": 2, "unit": "TBSP"}
+            {"item": "Confectioners' Sugar", "amount": 2, "unit": "TBSP"}
         ],
         "Optional": [
-            {"item": "berries, whipped cream, or maple syrup", "amount": 1, "unit": "Cup"}
+            {"item": "Berries, Whipped Cream, or Maple Syrup", "amount": 1, "unit": "Cup"}
         ]
     },
     "directions": [

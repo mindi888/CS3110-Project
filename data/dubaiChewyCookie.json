@@ -8,20 +8,20 @@
     "servings": 7,
     "ingredients": {
         "Filling": [
-            {"item": "kadayif (shredded phyllo), chopped", "amount": 1.25, "unit": "Cup"},
-            {"item": "pistachio cream", "amount": 0.5, "unit": "Cup"},
-            {"item": "tahini", "amount": 1, "unit": "TBSP"},
-            {"item": "unsalted butter", "amount": 1.5, "unit": "TBSP"},
-            {"item": "salt, pinch", "amount": 0, "unit": ""}
+            {"item": "Kadayif (Shredded Phyllo), Chopped", "amount": 1.25, "unit": "Cup"},
+            {"item": "Pistachio Cream", "amount": 0.5, "unit": "Cup"},
+            {"item": "Tahini", "amount": 1, "unit": "TBSP"},
+            {"item": "Unsalted Butter", "amount": 1.5, "unit": "TBSP"},
+            {"item": "Salt, Pinch", "amount": 0, "unit": ""}
         ],
         "Chocolate Shell": [
-            {"item": "marshmallows", "amount": 4, "unit": "Cup"},
-            {"item": "cocoa powder, plus extra for dusting", "amount": 2, "unit": "TBSP"},
-            {"item": "unsalted butter", "amount": 2.5, "unit": "TBSP"},
-            {"item": "neutral oil", "amount": 3, "unit": "TBSP"}
+            {"item": "Marshmallows", "amount": 4, "unit": "Cup"},
+            {"item": "Cocoa Powder, Plus Extra for Dusting", "amount": 2, "unit": "TBSP"},
+            {"item": "Unsalted Butter", "amount": 2.5, "unit": "TBSP"},
+            {"item": "Neutral Oil", "amount": 3, "unit": "TBSP"}
         ],
         "Optional": [
-            {"item": "milk powder", "amount": 1, "unit": "TBSP"}
+            {"item": "Milk Powder", "amount": 1, "unit": "TBSP"}
         ]
     },
     "directions": [

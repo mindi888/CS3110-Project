@@ -8,23 +8,23 @@
     "servings": 4,
     "ingredients": {
         "Peppers": [
-            {"item": "bell peppers", "amount": 4, "unit": ""}
+            {"item": "Bell Peppers", "amount": 4, "unit": ""}
         ],
         "Filling": [
-            {"item": "olive oil", "amount": 1, "unit": "TBSP"},
-            {"item": "ground beef", "amount": 1, "unit": "lbs"},
-            {"item": "onion, chopped", "amount": 1, "unit": ""},
-            {"item": "garlic, chopped", "amount": 5, "unit": "Cloves"},
-            {"item": "canned fire-roasted tomatoes", "amount": 14.5, "unit": "Oz"},
-            {"item": "paprika", "amount": 1, "unit": "TBSP"},
-            {"item": "dried oregano", "amount": 1, "unit": "TSP"},
-            {"item": "dried basil", "amount": 1, "unit": "TSP"},
-            {"item": "salt and pepper, to taste", "amount": 0, "unit": ""},
-            {"item": "cooked rice", "amount": 1, "unit": "Cup"},
-            {"item": "shredded cheese", "amount": 1, "unit": "Cup"}
+            {"item": "Olive Oil", "amount": 1, "unit": "TBSP"},
+            {"item": "Ground Beef", "amount": 1, "unit": "lbs"},
+            {"item": "Onion, Chopped", "amount": 1, "unit": ""},
+            {"item": "Garlic, Chopped", "amount": 5, "unit": "Cloves"},
+            {"item": "Canned Fire-Roasted Tomatoes", "amount": 14.5, "unit": "Oz"},
+            {"item": "Paprika", "amount": 1, "unit": "TBSP"},
+            {"item": "Dried Oregano", "amount": 1, "unit": "TSP"},
+            {"item": "Dried Basil", "amount": 1, "unit": "TSP"},
+            {"item": "Salt and Pepper, to Taste", "amount": 0, "unit": ""},
+            {"item": "Cooked Rice", "amount": 1, "unit": "Cup"},
+            {"item": "Shredded Cheese", "amount": 1, "unit": "Cup"}
         ],
         "Optional": [
-            {"item": "jalapeño, chopped", "amount": 1, "unit": ""}
+            {"item": "Jalapeño, Chopped", "amount": 1, "unit": ""}
         ]
     },
     "directions": [

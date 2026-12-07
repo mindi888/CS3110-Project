@@ -7,14 +7,14 @@
     "servings": 4, 
     "ingredients": {
         "Main" : [
-            {"item": "Salmon, 8oz", "amount": 4, "unit": "Fillets"},
+            {"item": "Salmon, 8Oz", "amount": 4, "unit": "Fillets"},
             {"item": "Lemon", "amount": 1, "unit": ""},
-            {"item": "Minced garlic", "amount": 4, "unit": "Cloves"},
+            {"item": "Minced Garlic", "amount": 4, "unit": "Cloves"},
             {"item": "Olive Oil", "amount": 4, "unit": "TBSP"},
             {"item": "Salt", "amount": 1, "unit": "TSP"},
             {"item": "Lemon Pepper", "amount": 1, "unit": "TBSP"},
             {"item": "Paprika", "amount": 1, "unit": "TBSP"},
-            {"item": "unsalted butter", "amount": 4, "unit": "TSP"}
+            {"item": "Unsalted Butter", "amount": 4, "unit": "TSP"}
         ]
     },
      "directions": [

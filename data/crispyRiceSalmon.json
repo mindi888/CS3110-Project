@@ -8,26 +8,26 @@
     "servings": 7,
     "ingredients": {
         "Crispy Rice": [
-            {"item": "cooked sushi rice", "amount": 2.5, "unit": "Cup"},
-            {"item": "kosher salt", "amount": 0.5, "unit": "TSP"},
-            {"item": "rice vinegar", "amount": 2, "unit": "TBSP"},
-            {"item": "sugar", "amount": 1, "unit": "TBSP"},
-            {"item": "oil, for frying", "amount": 2, "unit": "Cup"}
+            {"item": "Cooked Sushi Rice", "amount": 2.5, "unit": "Cup"},
+            {"item": "Kosher Salt", "amount": 0.5, "unit": "TSP"},
+            {"item": "Rice Vinegar", "amount": 2, "unit": "TBSP"},
+            {"item": "Sugar", "amount": 1, "unit": "TBSP"},
+            {"item": "Oil, for Frying", "amount": 2, "unit": "Cup"}
         ],
         "Spicy Salmon": [
-            {"item": "sushi-grade salmon", "amount": 8, "unit": "Oz"},
-            {"item": "Kewpie mayonnaise", "amount": 2, "unit": "TBSP"},
-            {"item": "green onions, sliced", "amount": 2, "unit": "TBSP"},
-            {"item": "lime juice", "amount": 2, "unit": "TSP"},
-            {"item": "sriracha", "amount": 1, "unit": "TBSP"},
-            {"item": "toasted sesame oil", "amount": 1, "unit": "TSP"},
-            {"item": "low-sodium soy sauce", "amount": 1, "unit": "TSP"}
+            {"item": "Sushi-Grade Salmon", "amount": 8, "unit": "Oz"},
+            {"item": "Kewpie Mayonnaise", "amount": 2, "unit": "TBSP"},
+            {"item": "Green Onions, Sliced", "amount": 2, "unit": "TBSP"},
+            {"item": "Lime Juice", "amount": 2, "unit": "TSP"},
+            {"item": "Sriracha", "amount": 1, "unit": "TBSP"},
+            {"item": "Toasted Sesame Oil", "amount": 1, "unit": "TSP"},
+            {"item": "Low-Sodium Soy Sauce", "amount": 1, "unit": "TSP"}
         ],
         "Optional": [
-            {"item": "avocado, mashed", "amount": 1, "unit": ""},
-            {"item": "wasabi paste", "amount": 1, "unit": "TSP"},
-            {"item": "jalapeño (sliced)", "amount": 1, "unit": ""},
-            {"item": "toasted sesame seeds", "amount": 1, "unit": "TBSP"}
+            {"item": "Avocado, Mashed", "amount": 1, "unit": ""},
+            {"item": "Wasabi Paste", "amount": 1, "unit": "TSP"},
+            {"item": "Jalapeño (Sliced)", "amount": 1, "unit": ""},
+            {"item": "Toasted Sesame Seeds", "amount": 1, "unit": "TBSP"}
         ]
     },
     "directions": [
