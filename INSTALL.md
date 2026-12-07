@@ -57,6 +57,7 @@ If you open a new terminal window later, run `eval $(opam env --switch=dishcover
 dune test
 ```
 If tests have all passed, the terminal should display:
+```
 .........                             
 Ran: 9 tests in: 0.01 seconds.
 OK
@@ -72,7 +73,7 @@ OK
 ...............................................
 Ran: 47 tests in: 0.11 seconds.
 OK
-
+```
 
 ## Commands to build and run app
 
