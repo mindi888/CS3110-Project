@@ -8,22 +8,22 @@
     "servings": 32,
     "ingredients": {
         "Dry": [
-            {"item": "all-purpose flour", "amount": 1.67, "unit": "Cup"},
-            {"item": "ground cinnamon", "amount": 1, "unit": "TSP"},
-            {"item": "baking soda", "amount": 1, "unit": "TSP"},
-            {"item": "salt", "amount": 0.75, "unit": "TSP"},
-            {"item": "old-fashioned rolled oats", "amount": 3, "unit": "Cup"}
+            {"item": "All-Purpose Flour", "amount": 1.67, "unit": "Cup"},
+            {"item": "Ground Cinnamon", "amount": 1, "unit": "TSP"},
+            {"item": "Baking Soda", "amount": 1, "unit": "TSP"},
+            {"item": "Salt", "amount": 0.75, "unit": "TSP"},
+            {"item": "Old-Fashioned Rolled Oats", "amount": 3, "unit": "Cup"}
         ],
         "Wet": [
-            {"item": "softened unsalted butter", "amount": 1, "unit": "Cup"},
-            {"item": "brown sugar", "amount": 1, "unit": "Cup"},
-            {"item": "granulated sugar", "amount": 0.5, "unit": "Cup"},
-            {"item": "large eggs", "amount": 2, "unit": ""},
-            {"item": "molasses", "amount": 1, "unit": "TBSP"},
-            {"item": "vanilla extract", "amount": 2, "unit": "TSP"}
+            {"item": "Softened Unsalted Butter", "amount": 1, "unit": "Cup"},
+            {"item": "Brown Sugar", "amount": 1, "unit": "Cup"},
+            {"item": "Granulated Sugar", "amount": 0.5, "unit": "Cup"},
+            {"item": "Large Eggs", "amount": 2, "unit": ""},
+            {"item": "Molasses", "amount": 1, "unit": "TBSP"},
+            {"item": "Vanilla Extract", "amount": 2, "unit": "TSP"}
         ],
         "Mix-ins": [
-            {"item": "semi-sweet chocolate chips", "amount": 1.75, "unit": "Cup"}
+            {"item": "Semi-Sweet Chocolate Chips", "amount": 1.75, "unit": "Cup"}
         ]
     },
     "directions": [

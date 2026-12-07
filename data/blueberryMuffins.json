@@ -8,18 +8,18 @@
     "servings": 10,
     "ingredients": {
         "Dry": [
-            {"item": "all-purpose flour", "amount": 1.5, "unit": "Cup"},
-            {"item": "granulated sugar", "amount": 0.75, "unit": "Cup"},
-            {"item": "baking powder", "amount": 2, "unit": "TSP"},
-            {"item": "salt", "amount": 0.25, "unit": "TSP"}
+            {"item": "All-Purpose Flour", "amount": 1.5, "unit": "Cup"},
+            {"item": "Granulated Sugar", "amount": 0.75, "unit": "Cup"},
+            {"item": "Baking Powder", "amount": 2, "unit": "TSP"},
+            {"item": "Salt", "amount": 0.25, "unit": "TSP"}
         ],
         "Wet": [
-            {"item": "vegetable oil", "amount": 0.33, "unit": "Cup"},
-            {"item": "large egg", "amount": 1, "unit": ""},
-            {"item": "milk", "amount": 0.33, "unit": "Cup"}
+            {"item": "Vegetable Oil", "amount": 0.33, "unit": "Cup"},
+            {"item": "Large Egg", "amount": 1, "unit": ""},
+            {"item": "Milk", "amount": 0.33, "unit": "Cup"}
         ],
         "Fruit": [
-            {"item": "fresh or frozen blueberries", "amount": 1, "unit": "Cup"}
+            {"item": "Fresh or Frozen Blueberries", "amount": 1, "unit": "Cup"}
         ]
     },
     "directions": [

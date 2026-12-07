@@ -8,16 +8,16 @@
     "servings": 4,
     "ingredients": {
         "Egg Filling": [
-            {"item": "eggs", "amount": 6, "unit": ""},
-            {"item": "mayonnaise", "amount": 2, "unit": "TBSP"},
-            {"item": "Dijon mustard", "amount": 2, "unit": "TSP"},
-            {"item": "chive (finely chopped)", "amount": 2, "unit": "TSP"},
-            {"item": "black pepper", "amount": 0.5, "unit": "TSP"},
-            {"item": "salt", "amount": 0.125, "unit": "TSP"}
+            {"item": "Eggs", "amount": 6, "unit": ""},
+            {"item": "Mayonnaise", "amount": 2, "unit": "TBSP"},
+            {"item": "Dijon Mustard", "amount": 2, "unit": "TSP"},
+            {"item": "Chive (Finely Chopped)", "amount": 2, "unit": "TSP"},
+            {"item": "Black Pepper", "amount": 0.5, "unit": "TSP"},
+            {"item": "Salt", "amount": 0.125, "unit": "TSP"}
         ],
         "Sandwich": [
-            {"item": "soft white sandwich bread slices", "amount": 8, "unit": ""},
-            {"item": "salted butter", "amount": 2, "unit": "TBSP"}
+            {"item": "Soft White Sandwich Bread Slices", "amount": 8, "unit": ""},
+            {"item": "Salted Butter", "amount": 2, "unit": "TBSP"}
         ]
     },
     "directions": [

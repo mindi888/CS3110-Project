@@ -7,26 +7,26 @@
     "servings": 24,
     "ingredients": {
         "Cookies": [
-            {"item": "flour", "amount": 1.25, "unit": "Cup"},
-            {"item": "unsalted butter", "amount": 0.5, "unit": "Cup"},
-            {"item": "white sugar", "amount": 0.75, "unit": "Cup"},
-            {"item": "brown sugar", "amount": 0.25, "unit": "Cup"},
-            {"item": "egg", "amount": 1, "unit": ""},
-            {"item": "vanilla extract", "amount": 1.25, "unit": "TSP"},
-            {"item": "baking soda", "amount": 0.5, "unit": "TSP"},
-            {"item": "baking powder", "amount": 0.5, "unit": "TSP"},
-            {"item": "salt", "amount": 0.5, "unit": "TSP"},
-            {"item": "chocolate chips", "amount": 1, "unit": "Cup"}
+            {"item": "Flour", "amount": 1.25, "unit": "Cup"},
+            {"item": "Unsalted Butter", "amount": 0.5, "unit": "Cup"},
+            {"item": "White Sugar", "amount": 0.75, "unit": "Cup"},
+            {"item": "Brown Sugar", "amount": 0.25, "unit": "Cup"},
+            {"item": "Egg", "amount": 1, "unit": ""},
+            {"item": "Vanilla Extract", "amount": 1.25, "unit": "TSP"},
+            {"item": "Baking Soda", "amount": 0.5, "unit": "TSP"},
+            {"item": "Baking Powder", "amount": 0.5, "unit": "TSP"},
+            {"item": "Salt", "amount": 0.5, "unit": "TSP"},
+            {"item": "Chocolate Chips", "amount": 1, "unit": "Cup"}
 
         ],
         "Brownies": [
-            {"item": "cocoa powder", "amount": 0.75, "unit": "Cup"},
-            {"item": "salt", "amount": 0.5, "unit": "TSP"},
-            {"item": "unsalted butter", "amount": 10, "unit": "TBSP"},
-            {"item": "white sugar", "amount": 1.25, "unit": "Cup"},
-            {"item": "eggs", "amount": 2, "unit": ""},
-            {"item": "vanilla extract", "amount": 2, "unit": "TSP"},
-            {"item": "flour", "amount": 0.5, "unit": "Cup"}
+            {"item": "Cocoa Powder", "amount": 0.75, "unit": "Cup"},
+            {"item": "Salt", "amount": 0.5, "unit": "TSP"},
+            {"item": "Unsalted Butter", "amount": 10, "unit": "TBSP"},
+            {"item": "White Sugar", "amount": 1.25, "unit": "Cup"},
+            {"item": "Eggs", "amount": 2, "unit": ""},
+            {"item": "Vanilla Extract", "amount": 2, "unit": "TSP"},
+            {"item": "Flour", "amount": 0.5, "unit": "Cup"}
         ],
         "Oreos": [
             {"item": "Oreos", "amount": 18, "unit": ""}

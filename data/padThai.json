@@ -11,93 +11,93 @@
     "ingredients": {
         "Noodles": [
             {
-                "item": "dried pad thai rice sticks",
+                "item": "Dried Pad Thai Rice Sticks",
                 "amount": 4,
                 "unit": "Oz"
             }
         ],
         "Sauce": [
             {
-                "item": "tamarind puree",
+                "item": "Tamarind Puree",
                 "amount": 1.5,
                 "unit": "TBSP"
             },
             {
-                "item": "brown sugar, packed",
+                "item": "Brown Sugar, Packed",
                 "amount": 3,
                 "unit": "TBSP"
             },
             {
-                "item": "fish sauce",
+                "item": "Fish Sauce",
                 "amount": 2,
                 "unit": "TBSP"
             },
             {
-                "item": "oyster sauce",
+                "item": "Oyster Sauce",
                 "amount": 1.5,
                 "unit": "TBSP"
             }
         ],
         "Stir Fry": [
             {
-                "item": "vegetable or canola oil",
+                "item": "Vegetable or Canola Oil",
                 "amount": 2.5,
                 "unit": "TBSP"
             },
             {
-                "item": "onion, sliced",
+                "item": "Onion, Sliced",
                 "amount": 0.5,
                 "unit": ""
             },
             {
-                "item": "garlic cloves, finely chopped",
+                "item": "Garlic Cloves, Finely Chopped",
                 "amount": 2,
                 "unit": ""
             },
             {
-                "item": "chicken breast or thigh, thinly sliced",
+                "item": "Chicken Breast or Thigh, Thinly Sliced",
                 "amount": 5,
                 "unit": "Oz"
             },
             {
-                "item": "eggs, lightly whisked",
+                "item": "Eggs, Lightly Whisked",
                 "amount": 2,
                 "unit": ""
             },
             {
-                "item": "bean sprouts",
+                "item": "Bean Sprouts",
                 "amount": 1.5,
                 "unit": "Cup"
             },
             {
-                "item": "firm tofu, cut into batons",
+                "item": "Firm Tofu, Cut into Batons",
                 "amount": 0.5,
                 "unit": "Cup"
             },
             {
-                "item": "garlic chives, cut into pieces",
+                "item": "Garlic Chives, Cut into Pieces",
                 "amount": 0.25,
                 "unit": "Cup"
             },
             {
-                "item": "finely chopped peanuts",
+                "item": "Finely Chopped Peanuts",
                 "amount": 0.25,
                 "unit": "Cup"
             }
         ],
         "Optional": [
             {
-                "item": "lime wedges",
+                "item": "Lime Wedges",
                 "amount": 1,
                 "unit": ""
             },
             {
-                "item": "ground chili or cayenne pepper",
+                "item": "Ground Chili or Cayenne Pepper",
                 "amount": 0.0625,
                 "unit": "TSP"
             },
             {
-                "item": "extra bean sprouts",
+                "item": "Extra Bean Sprouts",
                 "amount": 0.5,
                 "unit": "Cup"
             }

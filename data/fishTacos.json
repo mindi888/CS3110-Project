@@ -8,32 +8,32 @@
     "servings": 24,
     "ingredients": {
         "Fish": [
-            {"item": "small corn tortillas", "amount": 24, "unit": ""},
-            {"item": "tilapia", "amount": 1.5, "unit": "lbs"},
-            {"item": "ground cumin", "amount": 0.5, "unit": "TSP"},
-            {"item": "cayenne pepper", "amount": 0.5, "unit": "TSP"},
-            {"item": "salt", "amount": 1, "unit": "TSP"},
-            {"item": "black pepper", "amount": 0.25, "unit": "TSP"},
-            {"item": "olive oil", "amount": 1, "unit": "TBSP"},
-            {"item": "unsalted butter", "amount": 1, "unit": "TBSP"}
+            {"item": "Small Corn Tortillas", "amount": 24, "unit": ""},
+            {"item": "Tilapia", "amount": 1.5, "unit": "lbs"},
+            {"item": "Ground Cumin", "amount": 0.5, "unit": "TSP"},
+            {"item": "Cayenne Pepper", "amount": 0.5, "unit": "TSP"},
+            {"item": "Salt", "amount": 1, "unit": "TSP"},
+            {"item": "Black Pepper", "amount": 0.25, "unit": "TSP"},
+            {"item": "Olive Oil", "amount": 1, "unit": "TBSP"},
+            {"item": "Unsalted Butter", "amount": 1, "unit": "TBSP"}
         ],
         "Toppings": [
-            {"item": "small purple cabbage, shredded", "amount": 0.5, "unit": ""},
-            {"item": "avocados, sliced", "amount": 2, "unit": ""},
-            {"item": "red onion, diced", "amount": 0.5, "unit": ""},
-            {"item": "cilantro, bunch", "amount": 0.5, "unit": ""},
-            {"item": "cotija cheese, grated", "amount": 1, "unit": "Cup"},
-            {"item": "lime, cut into wedges", "amount": 1, "unit": ""}
+            {"item": "Small Purple Cabbage, Shredded", "amount": 0.5, "unit": ""},
+            {"item": "Avocados, Sliced", "amount": 2, "unit": ""},
+            {"item": "Red Onion, Diced", "amount": 0.5, "unit": ""},
+            {"item": "Cilantro, Bunch", "amount": 0.5, "unit": ""},
+            {"item": "Cotija Cheese, Grated", "amount": 1, "unit": "Cup"},
+            {"item": "Lime, Cut into Wedges", "amount": 1, "unit": ""}
         ],
         "Sauce": [
-            {"item": "sour cream", "amount": 0.5, "unit": "Cup"},
-            {"item": "mayonnaise", "amount": 0.33, "unit": "Cup"},
-            {"item": "lime juice", "amount": 2, "unit": "TBSP"},
-            {"item": "garlic powder", "amount": 1, "unit": "TSP"},
-            {"item": "sriracha", "amount": 1, "unit": "TSP"}
+            {"item": "Sour Cream", "amount": 0.5, "unit": "Cup"},
+            {"item": "Mayonnaise", "amount": 0.33, "unit": "Cup"},
+            {"item": "Lime Juice", "amount": 2, "unit": "TBSP"},
+            {"item": "Garlic Powder", "amount": 1, "unit": "TSP"},
+            {"item": "Sriracha", "amount": 1, "unit": "TSP"}
         ],
         "Optional": [
-            {"item": "Roma tomatoes, diced", "amount": 2, "unit": ""}
+            {"item": "Roma Tomatoes, Diced", "amount": 2, "unit": ""}
         ]
     },
     "directions": [

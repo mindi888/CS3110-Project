@@ -6,16 +6,16 @@
     "cooking_time_min": 90,
     "servings": 9, 
     "ingredients": {
-        "Dough": [{ "item": "vegan butter", "amount": 0.5, "unit": "Cup" }, 
-        { "item": "cane sugar", "amount": 0.66, "unit": "Cup" },
-        { "item": "lemon zest", "amount": 2.5, "unit": "TSP" },
-        { "item": "ground flaxseed", "amount": 1, "unit": "TBSP" },
-        { "item": "water", "amount": 3, "unit": "TBSP" },
-        { "item": "vanilla bean paste", "amount": 1, "unit": "TSP" },
-        { "item": "all purpose flour", "amount": 1, "unit": "Cup" },
-        { "item": "salt", "amount": 0.25, "unit": "TSP" },
-        { "item": "baking powder", "amount": 0.5, "unit": "TSP" }],
-        "Mix-ins": [{ "item": "FROZEN chopped raspberries", "amount": 6, "unit": "TBSP" }]
+        "Dough": [{ "item": "Vegan Butter", "amount": 0.5, "unit": "Cup" }, 
+        { "item": "Cane Sugar", "amount": 0.66, "unit": "Cup" },
+        { "item": "Lemon Zest", "amount": 2.5, "unit": "TSP" },
+        { "item": "Ground Flaxseed", "amount": 1, "unit": "TBSP" },
+        { "item": "Water", "amount": 3, "unit": "TBSP" },
+        { "item": "Vanilla Bean Paste", "amount": 1, "unit": "TSP" },
+        { "item": "All Purpose Flour", "amount": 1, "unit": "Cup" },
+        { "item": "Salt", "amount": 0.25, "unit": "TSP" },
+        { "item": "Baking Powder", "amount": 0.5, "unit": "TSP" }],
+        "Mix-ins": [{ "item": "FROZEN Chopped Raspberries", "amount": 6, "unit": "TBSP" }]
     },
     "directions":
     ["Mix flaxseed and water and set aside for at least 5 min until thickened",

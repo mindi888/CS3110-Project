@@ -16,93 +16,93 @@
     "ingredients": {
         "Fish and Batter": [
             {
-                "item": "cod or other white fish",
+                "item": "Cod or Other White Fish",
                 "amount": 6,
                 "unit": "Oz"
             },
             {
-                "item": "self-raising flour (plus extra for coating)",
+                "item": "Self-Raising Flour (Plus Extra for Coating)",
                 "amount": 1,
                 "unit": "Cup"
             },
             {
-                "item": "egg white",
+                "item": "Egg White",
                 "amount": 1,
                 "unit": ""
             },
             {
-                "item": "light beer or lager",
+                "item": "Light Beer or Lager",
                 "amount": 0.66,
                 "unit": "Cup"
             },
             {
-                "item": "baking powder",
+                "item": "Baking Powder",
                 "amount": 1,
                 "unit": "TSP"
             },
             {
-                "item": "curry powder",
+                "item": "Curry Powder",
                 "amount": 1,
                 "unit": "TSP"
             },
             {
-                "item": "salt",
+                "item": "Salt",
                 "amount": 0.5,
                 "unit": "TSP"
             },
             {
-                "item": "sunflower oil",
+                "item": "Sunflower Oil",
                 "amount": 2,
                 "unit": "Cup"
             }
         ],
         "Chips": [
             {
-                "item": "large waxy potato, peeled",
+                "item": "Large Waxy Potato, Peeled",
                 "amount": 1,
                 "unit": ""
             },
             {
-                "item": "sunflower oil",
+                "item": "Sunflower Oil",
                 "amount": 2,
                 "unit": "Cup"
             },
             {
-                "item": "salt",
+                "item": "Salt",
                 "amount": 0.5,
                 "unit": "TSP"
             }
         ],
         "Tartar Sauce": [
             {
-                "item": "gherkins, chopped",
+                "item": "Gherkins, Chopped",
                 "amount": 1,
                 "unit": "TBSP"
             },
             {
-                "item": "crème fraîche",
+                "item": "Crème Fraîche",
                 "amount": 0.25,
                 "unit": "Cup"
             },
             {
-                "item": "mayonnaise",
+                "item": "Mayonnaise",
                 "amount": 0.875,
                 "unit": "Cup"
             },
             {
-                "item": "shallot, diced",
+                "item": "Shallot, Diced",
                 "amount": 0.75,
                 "unit": ""
             },
             {
-                "item": "lemon juice",
+                "item": "Lemon Juice",
                 "amount": 1,
                 "unit": "TSP"
             }
         ],
         "Optional": [
             {
-                "item": "hot sauce",
+                "item": "Hot Sauce",
                 "amount": 0.5,
                 "unit": "TSP"
             }

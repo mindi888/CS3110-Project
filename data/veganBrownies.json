@@ -7,15 +7,15 @@
     "servings": 12, 
     "ingredients": {
         "Main" : [
-            {"item": "gluten-free flour", "amount": 1, "unit": "Cup"},
-            {"item": "white sugar", "amount": 1.5, "unit": "Cup"},
-            {"item": "dark cocoa powder", "amount": 0.75, "unit": "Cup"},
-            {"item": "baking powder", "amount": 1, "unit": "TSP"},
-            {"item": "salt", "amount": 0.25, "unit": "TSP"},
-            {"item": "vegan butter", "amount": 0.5, "unit": "Cup"},
-            {"item": "maple syrup", "amount": 1, "unit": "TBSP"},
-            {"item": "soy milk or any plant based milk", "amount": 0.25, "unit": "Cup"},
-            {"item": "dairy-free chocolate chips", "amount": 0.5, "unit": "Cup"}
+            {"item": "Gluten-Free Flour", "amount": 1, "unit": "Cup"},
+            {"item": "White Sugar", "amount": 1.5, "unit": "Cup"},
+            {"item": "Dark Cocoa Powder", "amount": 0.75, "unit": "Cup"},
+            {"item": "Baking Powder", "amount": 1, "unit": "TSP"},
+            {"item": "Salt", "amount": 0.25, "unit": "TSP"},
+            {"item": "Vegan Butter", "amount": 0.5, "unit": "Cup"},
+            {"item": "Maple Syrup", "amount": 1, "unit": "TBSP"},
+            {"item": "Soy Milk or Any Plant Based Milk", "amount": 0.25, "unit": "Cup"},
+            {"item": "Dairy-Free Chocolate Chips", "amount": 0.5, "unit": "Cup"}
         ]
     },
      "directions": [

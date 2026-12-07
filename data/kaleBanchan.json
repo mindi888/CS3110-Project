@@ -15,8 +15,8 @@
             { "item": "Soy Sauce", "amount": 0.5, "unit": "TSP"},
             { "item": "Black Pepper", "amount": 0.125, "unit": "TSP"},
             { "item": "Salt", "amount": 0.125, "unit": "TSP"},
-            { "item": "Sesame seeds", "amount": 0.125, "unit": "TSP"},
-            { "item": "Sesame oil", "amount": 0.125, "unit": "TBSP"}
+            { "item": "Sesame Seeds", "amount": 0.125, "unit": "TSP"},
+            { "item": "Sesame Oil", "amount": 0.125, "unit": "TBSP"}
         ]
     },
      "directions": [

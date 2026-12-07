@@ -8,10 +8,10 @@
     "servings": 1,
     "ingredients": {
         "Sandwich": [
-            {"item": "bread slices", "amount": 2, "unit": ""},
-            {"item": "unsalted butter, softened", "amount": 2, "unit": "TSP"},
-            {"item": "peanut butter", "amount": 4, "unit": "TBSP"},
-            {"item": "jam", "amount": 4, "unit": "TBSP"}
+            {"item": "Bread Slices", "amount": 2, "unit": ""},
+            {"item": "Unsalted Butter, Softened", "amount": 2, "unit": "TSP"},
+            {"item": "Peanut Butter", "amount": 4, "unit": "TBSP"},
+            {"item": "Jam", "amount": 4, "unit": "TBSP"}
         ]
     },
     "directions": [

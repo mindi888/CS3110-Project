@@ -8,18 +8,18 @@
     "servings": 25,
     "ingredients": {
         "Filling": [
-            {"item": "imitation crab sticks or crab claw meat", "amount": 6, "unit": "Oz"},
-            {"item": "cream cheese", "amount": 8, "unit": "Oz"},
-            {"item": "garlic, grated", "amount": 1, "unit": "Cloves"},
-            {"item": "scallions, finely chopped", "amount": 2, "unit": "TBSP"},
-            {"item": "light soy sauce", "amount": 2, "unit": "TSP"},
-            {"item": "toasted sesame oil", "amount": 1, "unit": "TSP"},
-            {"item": "sugar", "amount": 0.5, "unit": "TSP"},
-            {"item": "garlic powder", "amount": 0.5, "unit": "TSP"}
+            {"item": "Imitation Crab Sticks or Crab Claw Meat", "amount": 6, "unit": "Oz"},
+            {"item": "Cream Cheese", "amount": 8, "unit": "Oz"},
+            {"item": "Garlic, Grated", "amount": 1, "unit": "Cloves"},
+            {"item": "Scallions, Finely Chopped", "amount": 2, "unit": "TBSP"},
+            {"item": "Light Soy Sauce", "amount": 2, "unit": "TSP"},
+            {"item": "Toasted Sesame Oil", "amount": 1, "unit": "TSP"},
+            {"item": "Sugar", "amount": 0.5, "unit": "TSP"},
+            {"item": "Garlic Powder", "amount": 0.5, "unit": "TSP"}
         ],
         "Wrapping": [
-            {"item": "square wonton wrappers", "amount": 12, "unit": "Oz"},
-            {"item": "cooking spray or neutral oil, for frying", "amount": 0, "unit": ""}
+            {"item": "Square Wonton Wrappers", "amount": 12, "unit": "Oz"},
+            {"item": "Cooking Spray or Neutral Oil, for Frying", "amount": 0, "unit": ""}
         ],
         "Optional": [
             {"item": "MSG", "amount": 0.5, "unit": "TSP"}

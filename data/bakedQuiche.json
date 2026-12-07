@@ -8,18 +8,18 @@
     "servings": 8,
     "ingredients": {
         "Crust": [
-            {"item": "unbaked pie crust", "amount": 1, "unit": ""}
+            {"item": "Unbaked Pie Crust", "amount": 1, "unit": ""}
         ],
         "Filling": [
-            {"item": "large eggs", "amount": 4, "unit": ""},
-            {"item": "whole milk", "amount": 0.5, "unit": "Cup"},
-            {"item": "heavy cream", "amount": 0.5, "unit": "Cup"},
-            {"item": "salt", "amount": 0.25, "unit": "TSP"},
-            {"item": "pepper", "amount": 0.25, "unit": "TSP"},
-            {"item": "shredded cheese of choice", "amount": 1, "unit": "Cup"}
+            {"item": "Large Eggs", "amount": 4, "unit": ""},
+            {"item": "Whole Milk", "amount": 0.5, "unit": "Cup"},
+            {"item": "Heavy Cream", "amount": 0.5, "unit": "Cup"},
+            {"item": "Salt", "amount": 0.25, "unit": "TSP"},
+            {"item": "Pepper", "amount": 0.25, "unit": "TSP"},
+            {"item": "Shredded Cheese of Choice", "amount": 1, "unit": "Cup"}
         ],
         "Optional": [
-            {"item": "vegetables, meat, cheese of choice", "amount": 2, "unit": "Cup"}
+            {"item": "Vegetables, Meat, Cheese of Choice", "amount": 2, "unit": "Cup"}
         ]
     },
     "directions": [

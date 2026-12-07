@@ -12,101 +12,101 @@
     "ingredients": {
         "Rice": [
             {
-                "item": "long grain rice",
+                "item": "Long Grain Rice",
                 "amount": 1.5,
                 "unit": "Cup"
             },
             {
-                "item": "rice vinegar",
+                "item": "Rice Vinegar",
                 "amount": 0.25,
                 "unit": "Cup"
             },
             {
-                "item": "sugar",
+                "item": "Sugar",
                 "amount": 0.25,
                 "unit": "Cup"
             },
             {
-                "item": "salt",
+                "item": "Salt",
                 "amount": 1.5,
                 "unit": "TSP"
             }
         ],
         "Salad": [
             {
-                "item": "sesame seeds",
+                "item": "Sesame Seeds",
                 "amount": 1,
                 "unit": "TBSP"
             },
             {
-                "item": "unseasoned rice vinegar",
+                "item": "Unseasoned Rice Vinegar",
                 "amount": 3,
                 "unit": "TBSP"
             },
             {
-                "item": "oil",
+                "item": "Oil",
                 "amount": 3,
                 "unit": "TBSP"
             },
             {
-                "item": "pickled ginger, finely chopped",
+                "item": "Pickled Ginger, Finely Chopped",
                 "amount": 2,
                 "unit": "TBSP"
             },
             {
-                "item": "scallions",
+                "item": "Scallions",
                 "amount": 4,
                 "unit": ""
             },
             {
-                "item": "carrot, finely shredded",
+                "item": "Carrot, Finely Shredded",
                 "amount": 0.5,
                 "unit": "Cup"
             },
             {
-                "item": "cucumber",
+                "item": "Cucumber",
                 "amount": 1,
                 "unit": ""
             },
             {
-                "item": "nori sheets",
+                "item": "Nori Sheets",
                 "amount": 2,
                 "unit": ""
             },
             {
-                "item": "avocado",
+                "item": "Avocado",
                 "amount": 1,
                 "unit": ""
             },
             {
-                "item": "mock crab (surimi)",
+                "item": "Mock Crab (Surimi)",
                 "amount": 4,
                 "unit": "Oz"
             }
         ],
         "Dressing": [
             {
-                "item": "wasabi powder",
+                "item": "Wasabi Powder",
                 "amount": 2,
                 "unit": "TSP"
             },
             {
-                "item": "hot water",
+                "item": "Hot Water",
                 "amount": 1,
                 "unit": "TBSP"
             },
             {
-                "item": "cold water",
+                "item": "Cold Water",
                 "amount": 2,
                 "unit": "TBSP"
             },
             {
-                "item": "soy sauce",
+                "item": "Soy Sauce",
                 "amount": 2,
                 "unit": "TBSP"
             },
             {
-                "item": "ginger juice (from freshly grated ginger)",
+                "item": "Ginger Juice (From Freshly Grated Ginger)",
                 "amount": 2,
                 "unit": "TSP"
             }

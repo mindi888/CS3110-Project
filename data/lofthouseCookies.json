@@ -17,26 +17,26 @@
   "servings": 28,
   "ingredients": {
     "Cookies": [
-      { "item": "all-purpose flour", "amount": 2.25, "unit": "Cup" },
-      { "item": "baking powder", "amount": 0.5, "unit": "TSP" },
-      { "item": "baking soda", "amount": 0.25, "unit": "TSP" },
-      { "item": "cornstarch", "amount": 1, "unit": "TBSP" },
-      { "item": "salt", "amount": 0.5, "unit": "TSP" },
-      { "item": "unsalted butter", "amount": 0.5, "unit": "Cup" },
-      { "item": "granulated sugar", "amount": 1,  "unit": "Cup" },
-      { "item": "egg", "amount": 1, "unit": "" },
-      { "item": "sour cream", "amount": 0.25, "unit": "Cup" },
-      { "item": "vanilla extract", "amount": 1.5, "unit": "TSP" },
-      { "item": "almond extract (optional)", "amount": 0.25, "unit": "TSP" }
+      { "item": "All-Purpose Flour", "amount": 2.25, "unit": "Cup" },
+      { "item": "Baking Powder", "amount": 0.5, "unit": "TSP" },
+      { "item": "Baking Soda", "amount": 0.25, "unit": "TSP" },
+      { "item": "Cornstarch", "amount": 1, "unit": "TBSP" },
+      { "item": "Salt", "amount": 0.5, "unit": "TSP" },
+      { "item": "Unsalted Butter", "amount": 0.5, "unit": "Cup" },
+      { "item": "Granulated Sugar", "amount": 1,  "unit": "Cup" },
+      { "item": "Egg", "amount": 1, "unit": "" },
+      { "item": "Sour Cream", "amount": 0.25, "unit": "Cup" },
+      { "item": "Vanilla Extract", "amount": 1.5, "unit": "TSP" },
+      { "item": "Almond Extract (Optional)", "amount": 0.25, "unit": "TSP" }
     ],
     "Buttercream": [
-      { "item": "unsalted butter", "amount": 0.5, "unit": "Cup" },
-      { "item": "powdered sugar", "amount": 2, "unit": "Cup" },
-      { "item": "vanilla extract", "amount": 1, "unit": "TSP" },
-      { "item": "milk, plus more if needed", "amount": 2, "unit": "TBSP" }],
+      { "item": "Unsalted Butter", "amount": 0.5, "unit": "Cup" },
+      { "item": "Powdered Sugar", "amount": 2, "unit": "Cup" },
+      { "item": "Vanilla Extract", "amount": 1, "unit": "TSP" },
+      { "item": "Milk, Plus More if Needed", "amount": 2, "unit": "TBSP" }],
     "Optional" : [
-      { "item": "food coloring", "amount": 0.0625, "unit": "TSP" },
-      { "item": "sprinkles", "amount": 5, "unit": "TBSP" }
+      { "item": "Food Coloring", "amount": 0.0625, "unit": "TSP" },
+      { "item": "Sprinkles", "amount": 5, "unit": "TBSP" }
     ]
   },
   "directions": [

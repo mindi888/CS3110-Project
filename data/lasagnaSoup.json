@@ -8,26 +8,26 @@
     "servings": 7,
     "ingredients": {
         "Soup": [
-            {"item": "lean ground beef", "amount": 0.5, "unit": "lbs"},
-            {"item": "ground Italian sausage", "amount": 0.5, "unit": "lbs"},
-            {"item": "salt", "amount": 0.125, "unit": "TSP"},
-            {"item": "black pepper", "amount": 0.125, "unit": "TSP"},
-            {"item": "yellow onion, chopped", "amount": 1, "unit": ""},
-            {"item": "olive oil", "amount": 1, "unit": "TBSP"},
-            {"item": "garlic, minced", "amount": 3, "unit": "Cloves"},
-            {"item": "tomato paste", "amount": 2, "unit": "TBSP"},
-            {"item": "marinara sauce", "amount": 24, "unit": "Oz"},
-            {"item": "red pepper flakes", "amount": 0.25, "unit": "TSP"},
-            {"item": "fresh parsley, chopped", "amount": 2, "unit": "TBSP"},
-            {"item": "dried oregano", "amount": 0.5, "unit": "TSP"},
-            {"item": "dried basil", "amount": 1, "unit": "TSP"},
-            {"item": "low sodium chicken broth", "amount": 7, "unit": "Cup"},
-            {"item": "lasagna noodles, broken into pieces", "amount": 9, "unit": ""}
+            {"item": "Lean Ground Beef", "amount": 0.5, "unit": "lbs"},
+            {"item": "Ground Italian Sausage", "amount": 0.5, "unit": "lbs"},
+            {"item": "Salt", "amount": 0.125, "unit": "TSP"},
+            {"item": "Black Pepper", "amount": 0.125, "unit": "TSP"},
+            {"item": "Yellow Onion, Chopped", "amount": 1, "unit": ""},
+            {"item": "Olive Oil", "amount": 1, "unit": "TBSP"},
+            {"item": "Garlic, Minced", "amount": 3, "unit": "Cloves"},
+            {"item": "Tomato Paste", "amount": 2, "unit": "TBSP"},
+            {"item": "Marinara Sauce", "amount": 24, "unit": "Oz"},
+            {"item": "Red Pepper Flakes", "amount": 0.25, "unit": "TSP"},
+            {"item": "Fresh Parsley, Chopped", "amount": 2, "unit": "TBSP"},
+            {"item": "Dried Oregano", "amount": 0.5, "unit": "TSP"},
+            {"item": "Dried Basil", "amount": 1, "unit": "TSP"},
+            {"item": "Low Sodium Chicken Broth", "amount": 7, "unit": "Cup"},
+            {"item": "Lasagna Noodles, Broken into Pieces", "amount": 9, "unit": ""}
         ],
         "Cheese Topping": [
-            {"item": "ricotta cheese", "amount": 10, "unit": "Oz"},
-            {"item": "shredded mozzarella cheese", "amount": 1, "unit": "Cup"},
-            {"item": "parmesan cheese", "amount": 0.5, "unit": "Cup"}
+            {"item": "Ricotta Cheese", "amount": 10, "unit": "Oz"},
+            {"item": "Shredded Mozzarella Cheese", "amount": 1, "unit": "Cup"},
+            {"item": "Parmesan Cheese", "amount": 0.5, "unit": "Cup"}
         ]
     },
     "directions": [

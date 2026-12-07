@@ -8,18 +8,18 @@
     "servings": 8,
     "ingredients": {
         "Bread": [
-            {"item": "French bread loaf, sliced 1/4 inch", "amount": 1, "unit": ""},
-            {"item": "extra-virgin olive oil", "amount": 1, "unit": "TBSP"}
+            {"item": "French Bread Loaf, Sliced 1/4 Inch", "amount": 1, "unit": ""},
+            {"item": "Extra-Virgin Olive Oil", "amount": 1, "unit": "TBSP"}
         ],
         "Topping": [
-            {"item": "Roma tomatoes, diced", "amount": 8, "unit": ""},
-            {"item": "fresh basil, chopped", "amount": 0.33, "unit": "Cup"},
-            {"item": "fresh mozzarella", "amount": 1, "unit": "Oz"},
-            {"item": "garlic, minced", "amount": 2, "unit": "Cloves"},
-            {"item": "balsamic vinegar", "amount": 1, "unit": "TBSP"},
-            {"item": "extra-virgin olive oil", "amount": 2, "unit": "TSP"},
-            {"item": "kosher salt", "amount": 0.25, "unit": "TSP"},
-            {"item": "black pepper", "amount": 0.25, "unit": "TSP"}
+            {"item": "Roma Tomatoes, Diced", "amount": 8, "unit": ""},
+            {"item": "Fresh Basil, Chopped", "amount": 0.33, "unit": "Cup"},
+            {"item": "Fresh Mozzarella", "amount": 1, "unit": "Oz"},
+            {"item": "Garlic, Minced", "amount": 2, "unit": "Cloves"},
+            {"item": "Balsamic Vinegar", "amount": 1, "unit": "TBSP"},
+            {"item": "Extra-Virgin Olive Oil", "amount": 2, "unit": "TSP"},
+            {"item": "Kosher Salt", "amount": 0.25, "unit": "TSP"},
+            {"item": "Black Pepper", "amount": 0.25, "unit": "TSP"}
         ]
     },
     "directions": [

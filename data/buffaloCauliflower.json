@@ -8,18 +8,18 @@
     "servings": 4,
     "ingredients": {
         "Cauliflower": [
-            {"item": "large head cauliflower, cut into florets", "amount": 1, "unit": ""},
-            {"item": "all-purpose flour", "amount": 0.5, "unit": "Cup"},
-            {"item": "water", "amount": 0.5, "unit": "Cup"},
-            {"item": "garlic powder", "amount": 2, "unit": "TSP"},
-            {"item": "paprika", "amount": 1, "unit": "TSP"},
-            {"item": "salt", "amount": 0.5, "unit": "TSP"},
-            {"item": "black pepper", "amount": 0.25, "unit": "TSP"}
+            {"item": "Large Head Cauliflower, Cut into Florets", "amount": 1, "unit": ""},
+            {"item": "All-Purpose Flour", "amount": 0.5, "unit": "Cup"},
+            {"item": "Water", "amount": 0.5, "unit": "Cup"},
+            {"item": "Garlic Powder", "amount": 2, "unit": "TSP"},
+            {"item": "Paprika", "amount": 1, "unit": "TSP"},
+            {"item": "Salt", "amount": 0.5, "unit": "TSP"},
+            {"item": "Black Pepper", "amount": 0.25, "unit": "TSP"}
         ],
         "Buffalo Sauce": [
-            {"item": "hot sauce", "amount": 0.5, "unit": "Cup"},
-            {"item": "unsalted butter or non-dairy butter", "amount": 2, "unit": "TBSP"},
-            {"item": "lemon juice", "amount": 0.5, "unit": "TBSP"}
+            {"item": "Hot Sauce", "amount": 0.5, "unit": "Cup"},
+            {"item": "Unsalted Butter or Non-Dairy Butter", "amount": 2, "unit": "TBSP"},
+            {"item": "Lemon Juice", "amount": 0.5, "unit": "TBSP"}
         ]
     },
     "directions": [

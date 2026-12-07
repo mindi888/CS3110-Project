@@ -8,14 +8,14 @@
     "servings": 10,
     "ingredients": {
         "Main": [
-            {"item": "russet or Yukon gold potatoes", "amount": 4, "unit": "lbs"},
-            {"item": "salted butter, melted", "amount": 0.33, "unit": "Cup"},
-            {"item": "milk or cream", "amount": 1, "unit": "Cup"},
-            {"item": "salt, to taste", "amount": 0, "unit": ""},
-            {"item": "black pepper, to taste", "amount": 0, "unit": ""}
+            {"item": "Russet or Yukon Gold Potatoes", "amount": 4, "unit": "lbs"},
+            {"item": "Salted Butter, Melted", "amount": 0.33, "unit": "Cup"},
+            {"item": "Milk or Cream", "amount": 1, "unit": "Cup"},
+            {"item": "Salt, to Taste", "amount": 0, "unit": ""},
+            {"item": "Black Pepper, to Taste", "amount": 0, "unit": ""}
         ],
         "Optional": [
-            {"item": "garlic", "amount": 3, "unit": "Cloves"}
+            {"item": "Garlic", "amount": 3, "unit": "Cloves"}
         ]
     },
     "directions": [

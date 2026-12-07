@@ -9,8 +9,8 @@
         "Rice" : [
             {"item": "White Rice", "amount": 4, "unit": "Cup"},
             {"item": "Water", "amount": 5.5, "unit": "Cup"},
-            {"item": "Chinese cured Pork", "amount": 2, "unit": "Strips"},
-            {"item": "Chinese sausage", "amount": 5, "unit": "Links"}
+            {"item": "Chinese Cured Pork", "amount": 2, "unit": "Strips"},
+            {"item": "Chinese Sausage", "amount": 5, "unit": "Links"}
         ],
         "Sauce": [
             {"item": "Soy Sauce", "amount": 4, "unit": "TBSP"},

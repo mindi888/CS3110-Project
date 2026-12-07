@@ -8,12 +8,12 @@
     "servings": 2,
     "ingredients": {
         "Main": [
-            {"item": "medium sweet potatoes", "amount": 2, "unit": ""},
-            {"item": "extra virgin olive oil", "amount": 1, "unit": "TBSP"},
-            {"item": "salt", "amount": 0.5, "unit": "TSP"},
-            {"item": "garlic powder", "amount": 0.5, "unit": "TSP"},
-            {"item": "paprika", "amount": 0.5, "unit": "TSP"},
-            {"item": "black pepper", "amount": 0.25, "unit": "TSP"}
+            {"item": "Medium Sweet Potatoes", "amount": 2, "unit": ""},
+            {"item": "Extra Virgin Olive Oil", "amount": 1, "unit": "TBSP"},
+            {"item": "Salt", "amount": 0.5, "unit": "TSP"},
+            {"item": "Garlic Powder", "amount": 0.5, "unit": "TSP"},
+            {"item": "Paprika", "amount": 0.5, "unit": "TSP"},
+            {"item": "Black Pepper", "amount": 0.25, "unit": "TSP"}
         ]
     },
     "directions": [

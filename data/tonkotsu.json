@@ -14,93 +14,93 @@
     "ingredients": {
         "Ramen": [
             {
-                "item": "tonkotsu pork broth",
+                "item": "Tonkotsu Pork Broth",
                 "amount": 8,
                 "unit": "Cup"
             },
             {
-                "item": "dried ramen noodles",
+                "item": "Dried Ramen Noodles",
                 "amount": 12,
                 "unit": "Oz"
             },
             {
-                "item": "large eggs",
+                "item": "Large Eggs",
                 "amount": 4,
                 "unit": ""
             },
             {
-                "item": "enoki or other mushrooms",
+                "item": "Enoki or Other Mushrooms",
                 "amount": 2.5,
                 "unit": "Oz"
             },
             {
-                "item": "green onions, thinly sliced",
+                "item": "Green Onions, Thinly Sliced",
                 "amount": 2,
                 "unit": ""
             }
         ],
         "Chashu Pork Belly": [
             {
-                "item": "pork belly, rolled and tied",
+                "item": "Pork Belly, Rolled and Tied",
                 "amount": 2,
                 "unit": "lbs"
             },
             {
-                "item": "soy sauce",
+                "item": "Soy Sauce",
                 "amount": 0.25,
                 "unit": "Cup"
             },
             {
-                "item": "sake",
+                "item": "Sake",
                 "amount": 0.5,
                 "unit": "Cup"
             },
             {
-                "item": "mirin",
+                "item": "Mirin",
                 "amount": 0.5,
                 "unit": "Cup"
             },
             {
-                "item": "sugar",
+                "item": "Sugar",
                 "amount": 0.25,
                 "unit": "Cup"
             },
             {
-                "item": "whole garlic cloves",
+                "item": "Whole Garlic Cloves",
                 "amount": 3,
                 "unit": ""
             },
             {
-                "item": "green onions, coarsely chopped",
+                "item": "Green Onions, Coarsely Chopped",
                 "amount": 2,
                 "unit": ""
             }
         ],
         "Miso Tare": [
             {
-                "item": "shiro miso",
+                "item": "Shiro Miso",
                 "amount": 0.5,
                 "unit": "Cup"
             },
             {
-                "item": "sake",
+                "item": "Sake",
                 "amount": 0.25,
                 "unit": "Cup"
             },
             {
-                "item": "mirin",
+                "item": "Mirin",
                 "amount": 0.25,
                 "unit": "Cup"
             },
             {
-                "item": "kosher salt",
+                "item": "Kosher Salt",
                 "amount": 1.5,
                 "unit": "TSP"
             }
         ],
         "Optional": [
             {
-                "item": "shichimi togarashi",
+                "item": "Shichimi Togarashi",
                 "amount": 0.0625,
                 "unit": "TSP"
             }

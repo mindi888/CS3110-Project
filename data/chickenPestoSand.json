@@ -7,21 +7,21 @@
  "servings": 2,
  "ingredients": {
     "Chicken": [
-         {"item": "chicken breast", "amount": 2, "unit": ""},
-         {"item": "pepper", "amount": 0.5, "unit": "TSP"},
-         {"item": "salt", "amount": 0.5, "unit": "TSP"},
-         {"item": "garlic powder", "amount": 0.5, "unit": "TSP"},
-         {"item": "onion powder", "amount": 0.5, "unit": "TSP"},
-         {"item": "paprika", "amount": 0.5, "unit": "TSP"},
-         {"item": "Worcestershire sauce", "amount": 1, "unit": "TSP"},
-         {"item": "olive oil", "amount": 1, "unit": "TBSP"}
+         {"item": "Chicken Breast", "amount": 2, "unit": ""},
+         {"item": "Pepper", "amount": 0.5, "unit": "TSP"},
+         {"item": "Salt", "amount": 0.5, "unit": "TSP"},
+         {"item": "Garlic Powder", "amount": 0.5, "unit": "TSP"},
+         {"item": "Onion Powder", "amount": 0.5, "unit": "TSP"},
+         {"item": "Paprika", "amount": 0.5, "unit": "TSP"},
+         {"item": "Worcestershire Sauce", "amount": 1, "unit": "TSP"},
+         {"item": "Olive Oil", "amount": 1, "unit": "TBSP"}
     ],
      "Sandwich": [
-         {"item": "pesto sauce", "amount": 4, "unit": "TBSP"},
-         {"item": "sliced mozzarella cheese", "amount": 4, "unit": "Oz"},
-         {"item": "sliced tomatoes", "amount": 1, "unit": ""},
-         {"item": "fresh basil leaves", "amount": 4, "unit": ""},
-         {"item": "ciabatta bread or baguette", "amount": 1, "unit": ""}
+         {"item": "Pesto Sauce", "amount": 4, "unit": "TBSP"},
+         {"item": "Sliced Mozzarella Cheese", "amount": 4, "unit": "Oz"},
+         {"item": "Sliced Tomatoes", "amount": 1, "unit": ""},
+         {"item": "Fresh Basil Leaves", "amount": 4, "unit": ""},
+         {"item": "Ciabatta Bread or Baguette", "amount": 1, "unit": ""}
      ]
  },
  "directions": [

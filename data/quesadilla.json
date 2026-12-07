@@ -8,45 +8,45 @@
     "servings": 6,
     "ingredients": {
         "Quesadillas": [
-            {"item": "flour tortillas (8 inch)", "amount": 6, "unit": ""},
-            {"item": "Monterey Jack cheese, shredded", "amount": 2, "unit": "Cup"},
-            {"item": "cilantro, roughly chopped", "amount": 0.75, "unit": "Cup"},
-            {"item": "corn kernels (skip for vegetable filling)", "amount": 1, "unit": "Cup"}
+            {"item": "Flour Tortillas (8 Inch)", "amount": 6, "unit": ""},
+            {"item": "Monterey Jack Cheese, Shredded", "amount": 2, "unit": "Cup"},
+            {"item": "Cilantro, Roughly Chopped", "amount": 0.75, "unit": "Cup"},
+            {"item": "Corn Kernels (Skip for Vegetable Filling)", "amount": 1, "unit": "Cup"}
         ],
         "Spice Mix": [
-            {"item": "onion powder", "amount": 1, "unit": "TSP"},
-            {"item": "dried oregano", "amount": 1, "unit": "TSP"},
-            {"item": "salt", "amount": 1, "unit": "TSP"},
-            {"item": "cumin powder", "amount": 2, "unit": "TSP"},
-            {"item": "paprika", "amount": 2, "unit": "TSP"},
-            {"item": "black pepper", "amount": 0.25, "unit": "TSP"},
-            {"item": "cayenne pepper (optional)", "amount": 0.25, "unit": "TSP"}
+            {"item": "Onion Powder", "amount": 1, "unit": "TSP"},
+            {"item": "Dried Oregano", "amount": 1, "unit": "TSP"},
+            {"item": "Salt", "amount": 1, "unit": "TSP"},
+            {"item": "Cumin Powder", "amount": 2, "unit": "TSP"},
+            {"item": "Paprika", "amount": 2, "unit": "TSP"},
+            {"item": "Black Pepper", "amount": 0.25, "unit": "TSP"},
+            {"item": "Cayenne Pepper (Optional)", "amount": 0.25, "unit": "TSP"}
         ],
         "Beef Filling (Option 1)": [
-            {"item": "olive oil", "amount": 0.5, "unit": "TBSP"},
-            {"item": "garlic, minced", "amount": 2, "unit": "Cloves"},
-            {"item": "onion, finely chopped", "amount": 0.5, "unit": ""},
-            {"item": "ground beef", "amount": 1, "unit": "lbs"},
-            {"item": "small red bell pepper, diced", "amount": 1, "unit": ""},
-            {"item": "tomato paste", "amount": 2, "unit": "TBSP"},
-            {"item": "water", "amount": 0.25, "unit": "Cup"}
+            {"item": "Olive Oil", "amount": 0.5, "unit": "TBSP"},
+            {"item": "Garlic, Minced", "amount": 2, "unit": "Cloves"},
+            {"item": "Onion, Finely Chopped", "amount": 0.5, "unit": ""},
+            {"item": "Ground Beef", "amount": 1, "unit": "lbs"},
+            {"item": "Small Red Bell Pepper, Diced", "amount": 1, "unit": ""},
+            {"item": "Tomato Paste", "amount": 2, "unit": "TBSP"},
+            {"item": "Water", "amount": 0.25, "unit": "Cup"}
         ],
         "Chicken Filling (Option 2)": [
-            {"item": "olive oil", "amount": 2.5, "unit": "TBSP"},
-            {"item": "boneless, skinless chicken thighs", "amount": 1, "unit": "lbs"},
-            {"item": "garlic, minced", "amount": 2, "unit": "Cloves"},
-            {"item": "small onion, sliced", "amount": 1, "unit": ""},
-            {"item": "small red bell pepper, diced", "amount": 1, "unit": ""}
+            {"item": "Olive Oil", "amount": 2.5, "unit": "TBSP"},
+            {"item": "Boneless, Skinless Chicken Thighs", "amount": 1, "unit": "lbs"},
+            {"item": "Garlic, Minced", "amount": 2, "unit": "Cloves"},
+            {"item": "Small Onion, Sliced", "amount": 1, "unit": ""},
+            {"item": "Small Red Bell Pepper, Diced", "amount": 1, "unit": ""}
         ],
         "Vegetable Filling (Option 3)": [
-            {"item": "vegetable oil", "amount": 2, "unit": "TBSP"},
-            {"item": "onion, diced", "amount": 1, "unit": ""},
-            {"item": "garlic, minced", "amount": 2, "unit": "Cloves"},
-            {"item": "canned black beans, drained", "amount": 14, "unit": "Oz"},
-            {"item": "bell pepper, diced", "amount": 1, "unit": ""},
-            {"item": "corn kernels", "amount": 1, "unit": "Cup"},
-            {"item": "tomato paste", "amount": 0.25, "unit": "Cup"},
-            {"item": "water", "amount": 0.25, "unit": "Cup"}
+            {"item": "Vegetable Oil", "amount": 2, "unit": "TBSP"},
+            {"item": "Onion, Diced", "amount": 1, "unit": ""},
+            {"item": "Garlic, Minced", "amount": 2, "unit": "Cloves"},
+            {"item": "Canned Black Beans, Drained", "amount": 14, "unit": "Oz"},
+            {"item": "Bell Pepper, Diced", "amount": 1, "unit": ""},
+            {"item": "Corn Kernels", "amount": 1, "unit": "Cup"},
+            {"item": "Tomato Paste", "amount": 0.25, "unit": "Cup"},
+            {"item": "Water", "amount": 0.25, "unit": "Cup"}
         ]
     },
     "directions": [

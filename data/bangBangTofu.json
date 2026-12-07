@@ -8,23 +8,23 @@
     "servings": 4,
     "ingredients": {
         "Tofu": [
-            {"item": "extra-firm tofu", "amount": 14, "unit": "Oz"},
-            {"item": "low-sodium tamari", "amount": 1, "unit": "TBSP"},
-            {"item": "tapioca starch", "amount": 1.5, "unit": "TSP"},
-            {"item": "garlic powder", "amount": 0.5, "unit": "TSP"},
-            {"item": "onion powder", "amount": 0.5, "unit": "TSP"},
-            {"item": "paprika", "amount": 0.5, "unit": "TSP"},
-            {"item": "salt", "amount": 0.5, "unit": "TSP"},
-            {"item": "olive oil", "amount": 1, "unit": "TBSP"}
+            {"item": "Extra-Firm Tofu", "amount": 14, "unit": "Oz"},
+            {"item": "Low-Sodium Tamari", "amount": 1, "unit": "TBSP"},
+            {"item": "Tapioca Starch", "amount": 1.5, "unit": "TSP"},
+            {"item": "Garlic Powder", "amount": 0.5, "unit": "TSP"},
+            {"item": "Onion Powder", "amount": 0.5, "unit": "TSP"},
+            {"item": "Paprika", "amount": 0.5, "unit": "TSP"},
+            {"item": "Salt", "amount": 0.5, "unit": "TSP"},
+            {"item": "Olive Oil", "amount": 1, "unit": "TBSP"}
         ],
         "Sauce": [
-            {"item": "vegan mayonnaise", "amount": 0.33, "unit": "Cup"},
-            {"item": "sweet chili sauce", "amount": 0.33, "unit": "Cup"},
-            {"item": "low-sodium tamari", "amount": 1, "unit": "TSP"}
+            {"item": "Vegan Mayonnaise", "amount": 0.33, "unit": "Cup"},
+            {"item": "Sweet Chili Sauce", "amount": 0.33, "unit": "Cup"},
+            {"item": "Low-Sodium Tamari", "amount": 1, "unit": "TSP"}
         ],
         "Optional": [
-            {"item": "sriracha", "amount": 1, "unit": "TBSP"},
-            {"item": "honey", "amount": 1, "unit": "TBSP"}
+            {"item": "Sriracha", "amount": 1, "unit": "TBSP"},
+            {"item": "Honey", "amount": 1, "unit": "TBSP"}
         ]
     },
     "directions": [

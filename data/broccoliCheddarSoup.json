@@ -8,16 +8,16 @@
     "servings": 6,
     "ingredients": {
         "Soup": [
-            {"item": "unsalted butter", "amount": 0.25, "unit": "Cup"},
-            {"item": "onion, chopped", "amount": 0.5, "unit": ""},
-            {"item": "all-purpose flour", "amount": 0.25, "unit": "Cup"},
-            {"item": "half-and-half cream", "amount": 2, "unit": "Cup"},
-            {"item": "low-sodium chicken stock or broth", "amount": 2, "unit": "Cup"},
-            {"item": "broccoli (bite-sized pieces)", "amount": 0.5, "unit": "lbs"},
-            {"item": "matchstick carrots", "amount": 1, "unit": "Cup"},
-            {"item": "sharp cheddar cheese (grated)", "amount": 8, "unit": "Oz"},
-             {"item": "salt", "amount": 0.125, "unit": "TSP"},
-            {"item": "black pepper", "amount": 0.125, "unit": "TSP"}
+            {"item": "Unsalted Butter", "amount": 0.25, "unit": "Cup"},
+            {"item": "Onion, Chopped", "amount": 0.5, "unit": ""},
+            {"item": "All-Purpose Flour", "amount": 0.25, "unit": "Cup"},
+            {"item": "Half-And-Half Cream", "amount": 2, "unit": "Cup"},
+            {"item": "Low-Sodium Chicken Stock or Broth", "amount": 2, "unit": "Cup"},
+            {"item": "Broccoli (Bite-Sized Pieces)", "amount": 0.5, "unit": "lbs"},
+            {"item": "Matchstick Carrots", "amount": 1, "unit": "Cup"},
+            {"item": "Sharp Cheddar Cheese (Grated)", "amount": 8, "unit": "Oz"},
+             {"item": "Salt", "amount": 0.125, "unit": "TSP"},
+            {"item": "Black Pepper", "amount": 0.125, "unit": "TSP"}
         ]
     },
     "directions": [

@@ -8,7 +8,7 @@
     "servings": 6, 
     "ingredients": {
         "Rice" : [
-            { "item": "Cooked rice", "amount": 2, "unit": "Cup" },
+            { "item": "Cooked Rice", "amount": 2, "unit": "Cup" },
             { "item": "Rice Wine Vinegar", "amount": 2, "unit": "TBSP" },
             { "item": "Sugar", "amount": 1, "unit": "TBSP" }
         ],
@@ -22,7 +22,7 @@
             { "item": "Pepper", "amount": 1, "unit": "TSP" }
         ],
         "Mix-ins":[
-            { "item": "Imitation crab leg", "amount": 10, "unit": "Oz" },
+            { "item": "Imitation Crab Leg", "amount": 10, "unit": "Oz" },
             { "item": "Cream Cheese", "amount": 4, "unit": "Oz" },
             { "item": "Kewpie Mayonnaise", "amount": 0.33, "unit": "Cup" },
             { "item": "Sriracha", "amount": 0.33, "unit": "Cup" }

@@ -8,12 +8,12 @@
     "servings": 1,
     "ingredients": {
         "Sandwich": [
-            {"item": "multigrain or whole-wheat bread slices", "amount": 2, "unit": ""},
-            {"item": "mayonnaise", "amount": 2, "unit": "TBSP"},
-            {"item": "provolone, Swiss, or cheddar slices", "amount": 2, "unit": ""},
-            {"item": "sliced turkey deli meat", "amount": 3, "unit": "Oz"},
-            {"item": "beefsteak tomato, sliced", "amount": 0.5, "unit": ""},
-            {"item": "green leaf or romaine lettuce leaves", "amount": 2, "unit": ""}
+            {"item": "Multigrain or Whole-Wheat Bread Slices", "amount": 2, "unit": ""},
+            {"item": "Mayonnaise", "amount": 2, "unit": "TBSP"},
+            {"item": "Provolone, Swiss, or Cheddar Slices", "amount": 2, "unit": ""},
+            {"item": "Sliced Turkey Deli Meat", "amount": 3, "unit": "Oz"},
+            {"item": "Beefsteak Tomato, Sliced", "amount": 0.5, "unit": ""},
+            {"item": "Green Leaf or Romaine Lettuce Leaves", "amount": 2, "unit": ""}
         ]
     },
     "directions": [

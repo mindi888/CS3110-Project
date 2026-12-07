@@ -8,33 +8,33 @@
     "servings": 15,
     "ingredients": {
         "Wrappers": [
-            {"item": "large spring roll wrappers", "amount": 15, "unit": ""}
+            {"item": "Large Spring Roll Wrappers", "amount": 15, "unit": ""}
         ],
         "Filling": [
-            {"item": "minced pork", "amount": 7, "unit": "Oz"},
-            {"item": "shrimp, shelled and cubed", "amount": 4, "unit": "Oz"},
-            {"item": "carrot, grated", "amount": 2, "unit": "Cup"},
-            {"item": "bean sprouts", "amount": 2, "unit": "Cup"},
-            {"item": "Chinese chives", "amount": 2, "unit": "Cup"},
-            {"item": "shiitake mushrooms", "amount": 6, "unit": ""},
-            {"item": "scallions", "amount": 2, "unit": ""},
-            {"item": "mung bean vermicelli (rehydrated)", "amount": 2, "unit": "Cup"},
-            {"item": "eggs", "amount": 2, "unit": ""}
+            {"item": "Minced Pork", "amount": 7, "unit": "Oz"},
+            {"item": "Shrimp, Shelled and Cubed", "amount": 4, "unit": "Oz"},
+            {"item": "Carrot, Grated", "amount": 2, "unit": "Cup"},
+            {"item": "Bean Sprouts", "amount": 2, "unit": "Cup"},
+            {"item": "Chinese Chives", "amount": 2, "unit": "Cup"},
+            {"item": "Shiitake Mushrooms", "amount": 6, "unit": ""},
+            {"item": "Scallions", "amount": 2, "unit": ""},
+            {"item": "Mung Bean Vermicelli (Rehydrated)", "amount": 2, "unit": "Cup"},
+            {"item": "Eggs", "amount": 2, "unit": ""}
         ],
         "Seasoning": [
-            {"item": "oyster sauce", "amount": 2, "unit": "TBSP"},
-            {"item": "sesame oil", "amount": 1, "unit": "TSP"},
-            {"item": "salt", "amount": 0.5, "unit": "TSP"},
-            {"item": "sugar", "amount": 0.5, "unit": "TSP"},
-            {"item": "ground white pepper", "amount": 0.25, "unit": "TSP"}
+            {"item": "Oyster Sauce", "amount": 2, "unit": "TBSP"},
+            {"item": "Sesame Oil", "amount": 1, "unit": "TSP"},
+            {"item": "Salt", "amount": 0.5, "unit": "TSP"},
+            {"item": "Sugar", "amount": 0.5, "unit": "TSP"},
+            {"item": "Ground White Pepper", "amount": 0.25, "unit": "TSP"}
         ],
         "Dipping Sauce": [
-            {"item": "white rice vinegar", "amount": 2, "unit": "TBSP"},
-            {"item": "light soy sauce", "amount": 1, "unit": "TSP"},
-            {"item": "garlic, minced", "amount": 1, "unit": "Cloves"}
+            {"item": "White Rice Vinegar", "amount": 2, "unit": "TBSP"},
+            {"item": "Light Soy Sauce", "amount": 1, "unit": "TSP"},
+            {"item": "Garlic, Minced", "amount": 1, "unit": "Cloves"}
         ],
         "Frying": [
-            {"item": "neutral cooking oil, for frying", "amount": 4, "unit": "Cup"}
+            {"item": "Neutral Cooking Oil, for Frying", "amount": 4, "unit": "Cup"}
         ]
     },
     "directions": [

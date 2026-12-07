@@ -14,138 +14,138 @@
     "ingredients": {
         "Broth": [
             {
-                "item": "Little Sheep hot pot soup base packet (hot)",
+                "item": "Little Sheep Hot Pot Soup Base Packet (Hot)",
                 "amount": 1,
                 "unit": ""
             },
             {
-                "item": "Haidilao hot pot seasoning packet",
+                "item": "Haidilao Hot Pot Seasoning Packet",
                 "amount": 1,
                 "unit": ""
             },
             {
-                "item": "chicken broth",
+                "item": "Chicken Broth",
                 "amount": 8,
                 "unit": "Cup"
             },
             {
-                "item": "water",
+                "item": "Water",
                 "amount": 4,
                 "unit": "Cup"
             },
             {
-                "item": "green onions",
+                "item": "Green Onions",
                 "amount": 4,
                 "unit": ""
             },
             {
-                "item": "yellow onion",
+                "item": "Yellow Onion",
                 "amount": 1,
                 "unit": ""
             },
             {
-                "item": "garlic cloves",
+                "item": "Garlic Cloves",
                 "amount": 6,
                 "unit": ""
             },
             {
-                "item": "ginger (1 inch pieces)",
+                "item": "Ginger (1 Inch Pieces)",
                 "amount": 2,
                 "unit": ""
             }
         ],
         "Proteins": [
             {
-                "item": "thinly sliced beef ribeye",
+                "item": "Thinly Sliced Beef Ribeye",
                 "amount": 1,
                 "unit": "lbs"
             },
             {
-                "item": "thinly sliced beef brisket",
+                "item": "Thinly Sliced Beef Brisket",
                 "amount": 1,
                 "unit": "lbs"
             },
             {
-                "item": "thinly sliced lamb shoulder",
+                "item": "Thinly Sliced Lamb Shoulder",
                 "amount": 1,
                 "unit": "lbs"
             },
             {
-                "item": "frozen dumplings or wontons",
+                "item": "Frozen Dumplings or Wontons",
                 "amount": 1,
                 "unit": "lbs"
             },
             {
-                "item": "assorted fish balls",
+                "item": "Assorted Fish Balls",
                 "amount": 1,
                 "unit": "lbs"
             }
         ],
         "Carbs and Vegetables": [
             {
-                "item": "cooked noodles, udon, or rice",
+                "item": "Cooked Noodles, Udon, or Rice",
                 "amount": 6,
                 "unit": "Cup"
             },
             {
-                "item": "kabocha squash",
+                "item": "Kabocha Squash",
                 "amount": 1,
                 "unit": ""
             },
             {
-                "item": "napa cabbage",
+                "item": "Napa Cabbage",
                 "amount": 1,
                 "unit": ""
             },
             {
-                "item": "enoki mushrooms",
+                "item": "Enoki Mushrooms",
                 "amount": 7,
                 "unit": "Oz"
             },
             {
-                "item": "bok choy",
+                "item": "Bok Choy",
                 "amount": 1,
                 "unit": "lbs"
             },
             {
-                "item": "fried tofu puffs",
+                "item": "Fried Tofu Puffs",
                 "amount": 4,
                 "unit": "Oz"
             }
         ],
         "Dipping Sauce (per person)": [
             {
-                "item": "ponzu",
+                "item": "Ponzu",
                 "amount": 2,
                 "unit": "TBSP"
             },
             {
-                "item": "soy sauce",
+                "item": "Soy Sauce",
                 "amount": 1,
                 "unit": "TBSP"
             },
             {
-                "item": "sesame oil",
+                "item": "Sesame Oil",
                 "amount": 1,
                 "unit": "TSP"
             },
             {
-                "item": "chili oil",
+                "item": "Chili Oil",
                 "amount": 1,
                 "unit": "TSP"
             },
             {
-                "item": "garlic cloves, minced",
+                "item": "Garlic Cloves, Minced",
                 "amount": 1,
                 "unit": ""
             },
             {
-                "item": "green onions, chopped",
+                "item": "Green Onions, Chopped",
                 "amount": 1,
                 "unit": ""
             },
             {
-                "item": "cilantro, chopped",
+                "item": "Cilantro, Chopped",
                 "amount": 1,
                 "unit": "TBSP"
             }

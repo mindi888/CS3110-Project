@@ -15,49 +15,49 @@
     "ingredients": {
         "Fish": [
             {
-                "item": "cod fillets (6 Oz each, about 1 inch thick)",
+                "item": "Cod Fillets (6 Oz Each, About 1 Inch Thick)",
                 "amount": 4,
                 "unit": ""
             },
             {
-                "item": "oil or nonstick spray (to grease the dish)",
+                "item": "Oil or Nonstick Spray (To Grease the Dish)",
                 "amount": 1,
                 "unit": "TSP"
             },
             {
-                "item": "paprika",
+                "item": "Paprika",
                 "amount": 0.5,
                 "unit": "TSP"
             }
         ],
         "Sauce": [
             {
-                "item": "unsalted butter, melted",
+                "item": "Unsalted Butter, Melted",
                 "amount": 2,
                 "unit": "TBSP"
             },
             {
-                "item": "lemon juice",
+                "item": "Lemon Juice",
                 "amount": 1,
                 "unit": "TBSP"
             },
             {
-                "item": "minced garlic",
+                "item": "Minced Garlic",
                 "amount": 1,
                 "unit": "TBSP"
             },
             {
-                "item": "sea salt",
+                "item": "Sea Salt",
                 "amount": 0.5,
                 "unit": "TSP"
             },
             {
-                "item": "red pepper flakes",
+                "item": "Red Pepper Flakes",
                 "amount": 0.5,
                 "unit": "TSP"
             },
             {
-                "item": "capers, drained",
+                "item": "Capers, Drained",
                 "amount": 2,
                 "unit": "TBSP"
             }
