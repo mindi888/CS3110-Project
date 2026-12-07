@@ -1,8 +1,8 @@
 # CS 3110 Project — Team 10 (out of 10)
 
-## Dishcovery
-A webpage application that recommends 6 recipes based off a questionaire on
-allergies, dietary restrictions, occasions, cooking time, and amount of servings. 
+<h2><img src="public/images/logo.png" alt="Dishcovery logo" height="40" align="absmiddle"> Dishcovery</h2>
+
+Dishcovery is a recipe recommender website featuring 81 different recipes where it recommends 6 recipes based off a questionaire on allergies, dietary restrictions, occasions, cooking time, and amount of servings. 
 Users can scale servings, save recipes and view each recipes in detail on the web page
 
 ## Team Members
@@ -12,6 +12,19 @@ Users can scale servings, save recipes and view each recipes in detail on the we
 - Daisy Yin (sy866)
 - Claire Yan (cky28)
 - Alicia He (ah2445)
+
+## Screenshots
+
+| Login | Home | Questionnaire |
+| :---: | :---: | :---: |
+| <img src="screenshots/login.png" width="300"> | <img src="screenshots/home.png" width="300"> | <img src="screenshots/question.png" width="300"> |
+| Enter a username to load/save preferences | Start the recipe search | One of the six questions |
+
+| Results | Recipe | Saved recipes |
+| :---: | :---: | :---: |
+| <img src="screenshots/results.png" width="300"> | <img src="screenshots/recipe.png" width="300"> | <img src="screenshots/saved.png" width="300"> |
+| Top 6 recipes ranked by match score | Ingredients and directions | Recipes the user saved |
+
 
 ## Installing Instructions
 Required packages for installing and details of running the program are in the document: **INSTALL.md** 
