@@ -10,7 +10,7 @@
         { "item": "baking soda", "amount": 1, "unit": "TSP" },
         { "item": "baking powder", "amount": 1, "unit": "TSP" },
         { "item": "salt", "amount": 1, "unit": "TSP" }],
-        "Wet" : [ { "item": "butter", "amount": 8, "unit": "TBSP" },
+        "Wet" : [ { "item": "unsalted butter", "amount": 8, "unit": "TBSP" },
         { "item": "white sugar", "amount": 1, "unit": "Cup" },
         { "item": "eggs", "amount": 2, "unit": "" },
         { "item": "bananas", "amount": 3, "unit": "" }, 

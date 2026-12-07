@@ -11,7 +11,7 @@
             {"item": "olive oil", "amount": 1, "unit": "TBSP"},
             {"item": "prosciutto, chopped", "amount": 0.25, "unit": "lbs"},
             {"item": "vodka", "amount": 0.75, "unit": "Cup"},
-            {"item": "butter", "amount": 3, "unit": "TBSP"},
+            {"item": "unsalted butter", "amount": 3, "unit": "TBSP"},
             {"item": "garlic, minced", "amount": 3, "unit": "Cloves"},
             {"item": "tomato paste", "amount": 2, "unit": "TBSP"},
             {"item": "chicken broth", "amount": 0.25, "unit": "Cup"},

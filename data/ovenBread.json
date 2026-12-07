@@ -6,7 +6,7 @@
     "cooking_time_min": 435,
     "servings": 1, 
     "ingredients": {
-        "dough": [
+        "Dough": [
             { "item": "Lukewarm water", "amount": 2, "unit": "Cup"},
             { "item": "Active dry yeast", "amount": 1, "unit": "Envelope"},
             { "item": "All Purpose Flour", "amount": 4, "unit": "Cup"},

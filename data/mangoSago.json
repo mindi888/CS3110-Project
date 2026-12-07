@@ -1,0 +1,28 @@
+{
+    "name": "Mango Sago",
+    "flavor": "sweet",
+    "allergens": ["dairy"],
+    "restrictions": ["vegetarian", "kosher", "vegan", "halal"],
+    "occasions": ["dessert", "snack", "party"],
+    "cooking_time_min": 40,
+    "servings": 4,
+    "ingredients": {
+        "Main": [
+            {"item": "small tapioca pearls", "amount": 0.5, "unit": "Cup"},
+            {"item": "water", "amount": 4, "unit": "Cup"},
+            {"item": "ripe mangos", "amount": 3, "unit": ""},
+            {"item": "unsweetened coconut milk", "amount": 7, "unit": "Oz"},
+            {"item": "sweetened condensed milk or condensed coconut milk", "amount": 0.25, "unit": "Cup"}
+        ]
+    },
+    "directions": [
+        "Bring 4 cups of water to a full boil, add the tapioca, stir, and simmer about 20 minutes until the pearls are translucent. Remove from heat immediately",
+        "If white centers remain, cover and let sit off the heat for 10 more minutes",
+        "Drain the tapioca, rinse with cold water, and keep it in a bowl of cold water",
+        "Peel the mangos and cut into bite size pieces. Set aside 1/4 of the mangos as mix-ins",
+        "Blend the rest of the mango with the coconut milk and condensed milk until smooth and pour into large bowl (Chill at least 1 hour if you want it cold)",
+        "Drain the tapioca pearls and stir it into the mango mixture",
+        "Scoop into bowls and top with the reserved mango chunks"
+    ],
+    "source": "https://thewoksoflife.com/mango-sago/"
+}

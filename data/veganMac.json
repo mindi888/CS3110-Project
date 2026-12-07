@@ -31,7 +31,7 @@
         ],
         "Macaroni": [
             { "item": "vegan butter", "amount": 2.5, "unit": "TBSP"},
-            { "item": "elbow macaroni", "amount": 1, "unit": "box"}
+            { "item": "elbow macaroni", "amount": 1, "unit": "Box"}
         ]
     },
     "directions":

@@ -1,0 +1,39 @@
+{
+    "name": "Bang Bang Tofu",
+    "flavor": "savory",
+    "allergens": ["soy"],
+    "restrictions": ["vegan", "vegetarian", "halal", "kosher"],
+    "occasions": ["lunch", "dinner"],
+    "cooking_time_min": 30,
+    "servings": 4,
+    "ingredients": {
+        "Tofu": [
+            {"item": "extra-firm tofu", "amount": 14, "unit": "Oz"},
+            {"item": "low-sodium tamari", "amount": 1, "unit": "TBSP"},
+            {"item": "tapioca starch", "amount": 1.5, "unit": "TSP"},
+            {"item": "garlic powder", "amount": 0.5, "unit": "TSP"},
+            {"item": "onion powder", "amount": 0.5, "unit": "TSP"},
+            {"item": "paprika", "amount": 0.5, "unit": "TSP"},
+            {"item": "salt", "amount": 0.5, "unit": "TSP"},
+            {"item": "olive oil", "amount": 1, "unit": "TBSP"}
+        ],
+        "Sauce": [
+            {"item": "vegan mayonnaise", "amount": 0.33, "unit": "Cup"},
+            {"item": "sweet chili sauce", "amount": 0.33, "unit": "Cup"},
+            {"item": "low-sodium tamari", "amount": 1, "unit": "TSP"}
+        ],
+        "Optional": [
+            {"item": "sriracha", "amount": 1, "unit": "TBSP"},
+            {"item": "honey", "amount": 1, "unit": "TBSP"}
+        ]
+    },
+    "directions": [
+        "Preheat the air fryer to 380° F",
+        "Drain the tofu, pat dry and cut it into 1-inch pieces",
+        "Toss the tofu with the tamari, then the tapioca starch, spices, and salt. Drizzle with olive oil",
+        "Air fry in an even layer for 12 minutes, shaking halfway",
+        "Whisk the sauce ingredients together until well combined",
+        "Warm the tofu with the sauce in a pan over medium-low heat tossing it until coated. Serve over rice"
+    ],
+    "source": "https://eatwithclarity.com/air-fryer-bang-bang-tofu/"
+}

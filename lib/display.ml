@@ -186,7 +186,7 @@ let show_scored_recipes scored =
         scored);
   line ()
 
-  (* Number-to-text part, moved unchanged from web/main.ml (was format_amount). *)
+(* Number-to-text part, moved unchanged from web/main.ml (was format_amount). *)
 let amount_text x =
   if x <= 0. then ""
   else
@@ -195,15 +195,16 @@ let amount_text x =
     let fractions =
       [
         (0., "");
-        (0.125, "⅛");
-        (0.25, "¼");
-        (1. /. 3., "⅓");
-        (0.375, "⅜");
-        (0.5, "½");
-        (0.625, "⅝");
-        (2. /. 3., "⅔");
-        (0.75, "¾");
-        (0.875, "⅞");
+        (0.0625, "1/16");
+        (0.125, "1/8");
+        (0.25, "1/4");
+        (1. /. 3., "1/3");
+        (0.375, "3/8");
+        (0.5, "1/2");
+        (0.625, "5/8");
+        (2. /. 3., "2/3");
+        (0.75, "3/4");
+        (0.875, "7/8");
         (1., "+1");
       ]
     in
@@ -212,18 +213,25 @@ let amount_text x =
     with
     | Some (_, "+1") -> string_of_int (whole + 1)
     | Some (_, "") when whole > 0 -> string_of_int whole
-    | Some (_, glyph) when glyph <> "" ->
-        if whole = 0 then glyph else string_of_int whole ^ glyph
+    | Some (_, frac) when frac <> "" ->
+        if whole = 0 then frac else string_of_int whole ^ " " ^ frac
     | _ -> Printf.sprintf "%.2g" x
 
 let format_amount (ing : Recipe.ingredient) s =
   let scaled = Recipe.scale ing s in
-  String.trim (amount_text scaled.amount ^ " " ^ scaled.unit)
+  let amount =
+    if scaled.unit = "Oz" || scaled.unit = "lbs" then
+      Printf.sprintf "%g" scaled.amount
+    else amount_text scaled.amount
+  in
+  String.trim (amount ^ " " ^ scaled.unit)
 
 let ingredient_groups r n =
   let ratio = float_of_int n /. float_of_int (max 1 (Recipe.servings r)) in
   let line (ing : Recipe.ingredient) = (format_amount ing ratio, ing.item) in
-  List.map (fun (title, items) -> (title, List.map line items)) (Recipe.get_ing r)
+  List.map
+    (fun (title, items) -> (title, List.map line items))
+    (Recipe.get_ing r)
 
 let site_name url =
   (* moved unchanged from web/main.ml *)

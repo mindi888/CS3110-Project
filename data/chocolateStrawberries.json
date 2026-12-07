@@ -1,0 +1,28 @@
+{
+    "name": "Chocolate Covered Strawberries",
+    "flavor": "sweet",
+    "allergens": ["dairy"],
+    "restrictions": ["vegetarian", "halal", "kosher"],
+    "occasions": ["dessert", "snack", "party"],
+    "cooking_time_min": 35,
+    "servings": 30,
+    "ingredients": {
+        "Main": [
+            {"item": "semi-sweet chocolate chips", "amount": 10, "unit": "Oz"},
+            {"item": "fresh strawberries, stems on", "amount": 2, "unit": "lbs"}
+        ],
+        "Optional": [
+            {"item": "toppings (crushed nuts or coconut)", "amount": 5, "unit": "TBSP"},
+            {"item": "white chocolate, for drizzling", "amount": 7, "unit": "TBSP"}
+        ]
+    },
+    "directions": [
+        "Wash the strawberries and dry them completely",
+        "Line a sheet pan with parchment paper. Put any toppings on small plates",
+        "Melt the chocolate in the microwave in 30-second intervals, stirring each time",
+        "Hold each strawberry by the stem, dip it in the chocolate and roll in toppings if using",
+        "Place on the lined pan. Drizzle with melted white chocolate if desired",
+        "Chill about 15 minutes until the chocolate sets"
+    ],
+    "source": "https://tastesbetterfromscratch.com/gourmet-chocolate-covered-strawberries/"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Key Lime Pie",
+  "flavor": "sweet",
+  "allergens": ["dairy", "gluten"],
+  "restrictions": ["vegetarian", "kosher"],
+  "occasions": ["dessert", "party"],
+  "cooking_time_min": 27,
+  "servings": 10,
+  "ingredients": {
+    "Graham Cracker Crust": [
+      { "item": "graham cracker crumbs", "amount": 1.5, "unit": "Cup" },
+      { "item": "granulated sugar", "amount": 0.3333333333, "unit": "Cup" },
+      { "item": "unsalted butter", "amount": 6, "unit": "TBSP" }
+    ],
+    "Key Lime Filling": [
+      { "item": "sweetened condensed milk", "amount": 28, "unit": "Oz" },
+      { "item": "light sour cream", "amount": 0.5, "unit": "Cup" },
+      { "item": "key lime juice", "amount": 0.75, "unit": "Cup" },
+      { "item": "zest of regular limes", "amount": 2, "unit": "" }
+    ],
+    "Whipped Cream Topping": [
+      { "item": "heavy whipping cream", "amount": 1, "unit": "Cup" },
+      { "item": "powdered sugar", "amount": 0.5, "unit": "Cup" },
+      { "item": "vanilla extract", "amount": 1, "unit": "TSP" }
+    ]
+  },
+  "directions": [
+    "Preheat the oven to 375°F and melt the butter",
+    "Mix the graham cracker crumbs, sugar, and melted butter, then press the mixture into a pie dish.",
+    "Bake the crust for about 7 minutes, then let it cool.",
+    "Reduce the oven temperature to 350°F. Whisk together the condensed milk, sour cream, key lime juice, and lime zest.",
+    "Pour the filling into the crust and bake for about 10 minutes.",
+    "Let the pie cool, then refrigerate it for at least 3 hours.",
+    "Beat the heavy cream and powdered sugar until stiff peaks form, then mix in the vanilla until well combined.",
+    "Spread or pipe the whipped cream over the chilled pie before serving."
+  ],
+  "source": "https://www.momontimeout.com/best-key-lime-pie-recipe/"
+}

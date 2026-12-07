@@ -1,0 +1,42 @@
+{
+  "name": "Frosted Brown Sugar Cinnamon Pop Tarts",
+  "flavor": "sweet",
+  "allergens": ["dairy", "gluten", "eggs"],
+  "restrictions": ["vegetarian", "kosher", "halal"],
+  "occasions": ["breakfast", "snack", "dessert"],
+  "cooking_time_min": 210,
+  "servings": 9,
+  "ingredients": {
+    "Pastry": [
+      { "item": "all-purpose flour", "amount": 2.5, "unit": "Cup" },
+      { "item": "granulated sugar", "amount": 2, "unit": "TSP" },
+      { "item": "salt", "amount": 1, "unit": "TSP" },
+      { "item": "unsalted butter (chilled)", "amount": 1, "unit": "Cup" },
+      { "item": "ice water", "amount": 0.5, "unit": "Cup" }
+    ],
+    "Filling": [
+      { "item": "packed brown sugar", "amount": 0.5, "unit": "Cup" },
+      { "item": "ground cinnamon", "amount": 2, "unit": "TSP" },
+      { "item": "all-purpose flour", "amount": 1, "unit": "TBSP" },
+      { "item": "large egg", "amount": 1, "unit": "" },
+      { "item": "milk", "amount": 2, "unit": "TSP" }
+    ],
+    "Glaze": [
+      { "item": "confectioners' sugar", "amount": 0.75, "unit": "Cup" },
+      { "item": "milk", "amount": 1, "unit": "TBSP" },
+      { "item": "ground cinnamon", "amount": 0.5, "unit": "TSP" },
+      { "item": "vanilla extract", "amount": 0.25, "unit": "TSP" }
+    ]
+  },
+  "directions": [
+    "Mix the flour, sugar, and salt for the pastry, then cut in the cold butter until the mixture is crumbly.",
+    "Add ice water a little at a time until the dough comes together. Divide it into two disks, cover, and chill for at least 2 hours.",
+    "Roll each chilled disk into a rectangle and cut each one into 9 smaller rectangles.",
+    "Mix the brown sugar, cinnamon, and flour for the filling. Beat the egg with the milk to make an egg wash.",
+    "Brush the bottom pastry rectangles with egg wash, add filling while leaving a border, and place the remaining rectangles on top.",
+    "Seal the edges with a fork, poke a few steam holes in the tops, and chill the assembled pastries for about 20 minutes.",
+    "Brush the tops with egg wash and bake until the pastry is golden and cooked through, then cool completely.",
+    "Whisk the confectioners' sugar, milk, cinnamon, and vanilla into a thick glaze and spread it over the cooled pastries."
+  ],
+  "source": "https://sallysbakingaddiction.com/homemade-frosted-brown-sugar-cinnamon-pop-tarts/"
+}

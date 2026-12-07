@@ -1,0 +1,26 @@
+{
+    "name": "Turkey Cheese Sandwich",
+    "flavor": "savory",
+    "allergens": ["gluten", "dairy", "eggs", "poultry"],
+    "restrictions": ["halal"],
+    "occasions": ["lunch"],
+    "cooking_time_min": 7,
+    "servings": 1,
+    "ingredients": {
+        "Sandwich": [
+            {"item": "multigrain or whole-wheat bread slices", "amount": 2, "unit": ""},
+            {"item": "mayonnaise", "amount": 2, "unit": "TBSP"},
+            {"item": "provolone, Swiss, or cheddar slices", "amount": 2, "unit": ""},
+            {"item": "sliced turkey deli meat", "amount": 3, "unit": "Oz"},
+            {"item": "beefsteak tomato, sliced", "amount": 0.5, "unit": ""},
+            {"item": "green leaf or romaine lettuce leaves", "amount": 2, "unit": ""}
+        ]
+    },
+    "directions": [
+        "Slice the tomato into two 1/4-inch slices and tear the lettuce leaves in half",
+        "Toast the bread and spread 1 TBSP mayo on each slice",
+        "Layer the cheese, turkey, and tomato on one slice add the lettuce",
+        "Close with the second slice, mayo side down, and cut in half"
+    ],
+    "source": "https://www.thekitchn.com/turkey-sandwich-recipe-23581301"
+}

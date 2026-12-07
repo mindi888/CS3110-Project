@@ -1,0 +1,27 @@
+{
+    "name": "Sweet Potato Fries",
+    "flavor": "savory",
+    "allergens": [],
+    "restrictions": ["vegan", "vegetarian", "halal", "kosher"],
+    "occasions": ["side dish", "snack"],
+    "cooking_time_min": 24,
+    "servings": 2,
+    "ingredients": {
+        "Main": [
+            {"item": "medium sweet potatoes", "amount": 2, "unit": ""},
+            {"item": "extra virgin olive oil", "amount": 1, "unit": "TBSP"},
+            {"item": "salt", "amount": 0.5, "unit": "TSP"},
+            {"item": "garlic powder", "amount": 0.5, "unit": "TSP"},
+            {"item": "paprika", "amount": 0.5, "unit": "TSP"},
+            {"item": "black pepper", "amount": 0.25, "unit": "TSP"}
+        ]
+    },
+    "directions": [
+        "Preheat the air fryer to 380° F and spray the basket",
+        "Scrub and dry the sweet potatoes, then cut into 1/4-inch sticks",
+        "Toss with the olive oil, salt, garlic powder, paprika, pepper",
+        "Air fry in a single layer for 5 minutes, shake, and cook 5 minutes more. Add 3 to 5 minutes if needed",
+        "Salt to taste and serve with ketchup or a dipping sauce"
+    ],
+    "source": "https://theforkedspoon.com/air-fryer-sweet-potato-fries/"
+}

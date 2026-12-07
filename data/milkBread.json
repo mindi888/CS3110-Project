@@ -19,7 +19,7 @@
             {"item": "yeast", "amount": 1, "unit": "TBSP"},
             {"item": "milk", "amount": 0.5, "unit": "Cup"},
             {"item": "egg", "amount": 1, "unit": ""},
-            {"item": "butter", "amount": 4, "unit": "TBSP"}]
+            {"item": "unsalted butter", "amount": 4, "unit": "TBSP"}]
     },
      "directions": [
         "Combine Tangzhong ingredients into a small saucepan and whisk until no lumps remain",

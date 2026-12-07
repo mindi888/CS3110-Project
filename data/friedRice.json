@@ -10,7 +10,7 @@
         {"item": "oil", "amount": 0.25, "unit": "Cup"},
         {"item": "cooked rice", "amount": 4, "unit": "Cup"},
         {"item": "garlic", "amount": 4, "unit": "Cloves"},
-        {"item": "fresh or frozen vegatables", "amount": 2, "unit": "Cup"},
+        {"item": "fresh or frozen vegetables", "amount": 2, "unit": "Cup"},
         {"item": "salt", "amount": 1, "unit": "TSP"},
         {"item": "pepper", "amount": 1, "unit": "TSP"}],
         "Optional Toppings": [
@@ -23,12 +23,12 @@
     },
      "directions": [
         "In a pan place oil in and heat up until hot",
-        "Add in finely chopped garlic sauté until fragrent, if wanted, add in eggs in this step too",
-        "Put heat on low and add in vegatables and any optional toppings sauté until cooked through",
-        "Take out the vegtables and toppings and set aside",
+        "Add in finely chopped garlic sauté until fragrant, if wanted, add in eggs in this step too",
+        "Put heat on low and add in vegetables and any optional toppings sauté until cooked through",
+        "Take out the vegetables and toppings and set aside",
         "Heat up some oil again and add rice. Add a splash of water if the rice is very hard. Cover and let sit on medium heat for 5 minutes",
-        "Uncover rice, add in toppings and vegatables, and sauté until will incorperated",
-        "Add any seasoning, salt and peper and str fry until well incorperated and to taste"
+        "Uncover rice, add in toppings and vegetables, and sauté until well incorporated",
+        "Add any seasoning, salt and pepper and stir fry until well incorporated and to taste"
      ],
     "source": "Jennifer's Personal Recipe",
     "image": "images/friedRice.jpg"}

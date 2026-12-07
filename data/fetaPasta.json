@@ -7,7 +7,7 @@
     "servings": 4, 
     "ingredients": {
         "Main" : [
-            {"item": "Pasta", "amount": 1, "unit": "box"},
+            {"item": "Pasta", "amount": 1, "unit": "Box"},
             {"item": "Cherry Tomatoes", "amount": 6, "unit": "Cup"},
             {"item": "Feta Cheese", "amount": 1, "unit": "Block"},
             {"item": "Olive Oil", "amount": 5, "unit": "TBSP"},

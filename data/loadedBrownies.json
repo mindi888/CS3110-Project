@@ -8,7 +8,7 @@
     "ingredients": {
         "Cookies": [
             {"item": "flour", "amount": 1.25, "unit": "Cup"},
-            {"item": "butter", "amount": 0.5, "unit": "Cup"},
+            {"item": "unsalted butter", "amount": 0.5, "unit": "Cup"},
             {"item": "white sugar", "amount": 0.75, "unit": "Cup"},
             {"item": "brown sugar", "amount": 0.25, "unit": "Cup"},
             {"item": "egg", "amount": 1, "unit": ""},
@@ -22,7 +22,7 @@
         "Brownies": [
             {"item": "cocoa powder", "amount": 0.75, "unit": "Cup"},
             {"item": "salt", "amount": 0.5, "unit": "TSP"},
-            {"item": "butter", "amount": 10, "unit": "TBSP"},
+            {"item": "unsalted butter", "amount": 10, "unit": "TBSP"},
             {"item": "white sugar", "amount": 1.25, "unit": "Cup"},
             {"item": "eggs", "amount": 2, "unit": ""},
             {"item": "vanilla extract", "amount": 2, "unit": "TSP"},

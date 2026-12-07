@@ -1,0 +1,36 @@
+{
+    "name": "Dutch Baby",
+    "flavor": "sweet",
+    "allergens": ["eggs", "gluten", "dairy"],
+    "restrictions": ["vegetarian", "kosher"],
+    "occasions": ["breakfast", "dessert"],
+    "cooking_time_min": 45,
+    "servings": 4,
+    "ingredients": {
+        "Batter": [
+            {"item": "eggs", "amount": 3, "unit": ""},
+            {"item": "all-purpose flour", "amount": 0.75, "unit": "Cup"},
+            {"item": "whole milk", "amount": 0.75, "unit": "Cup"},
+            {"item": "lemon zest", "amount": 1, "unit": "TSP"},
+            {"item": "granulated sugar", "amount": 2, "unit": "TBSP"},
+            {"item": "salt", "amount": 0.125, "unit": "TSP"},
+            {"item": "vanilla extract", "amount": 0.5, "unit": "TSP"},
+            {"item": "unsalted butter", "amount": 3, "unit": "TBSP"}
+        ],
+        "Toppings": [
+            {"item": "confectioners' sugar", "amount": 2, "unit": "TBSP"}
+        ],
+        "Optional": [
+            {"item": "berries, whipped cream, or maple syrup", "amount": 1, "unit": "Cup"}
+        ]
+    },
+    "directions": [
+        "Blend the eggs for about 45 seconds until frothy. Add the flour, milk, lemon zest, sugar, salt, and vanilla and blend until smooth",
+        "Let the batter rest 15 minutes",
+        "Preheat oven to 400° F. Melt the butter in a 10-inch oven-safe skillet in the oven (about 5 minutes)and brush it up the sides",
+        "Pour the batter into the center of the hot pan",
+        "Bake 15 minutes, then lower to 350° F and bake 10 minutes more until browned",
+        "Cool 5 minutes, dust with confectioners' sugar, add toppings, and serve"
+    ],
+    "source": "https://sallysbakingaddiction.com/dutch-baby-pancake-recipe/"
+}
