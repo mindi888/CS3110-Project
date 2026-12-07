@@ -7,23 +7,23 @@
     "servings": 10, 
     "ingredients": {
         "Dough": [
-            {"item": "all purpose flour", "amount": 2.75, "unit": "Cup"},
-            {"item": "sugar", "amount": 0.25, "unit": "Cup"},
-            {"item": "salt", "amount": 0.5, "unit": "TSP"},
-            {"item": "milk", "amount": 0.75, "unit": "Cup"},
-            {"item": "unsalted butter", "amount": 3, "unit": "TBSP"},
-            {"item": "yeast", "amount": 2.25, "unit": "TSP"},
-            {"item": "egg", "amount": 1, "unit": ""}
+            {"item": "All Purpose Flour", "amount": 2.75, "unit": "Cup"},
+            {"item": "Sugar", "amount": 0.25, "unit": "Cup"},
+            {"item": "Salt", "amount": 0.5, "unit": "TSP"},
+            {"item": "Milk", "amount": 0.75, "unit": "Cup"},
+            {"item": "Unsalted Butter", "amount": 3, "unit": "TBSP"},
+            {"item": "Yeast", "amount": 2.25, "unit": "TSP"},
+            {"item": "Egg", "amount": 1, "unit": ""}
         ],
         "Filling":[
-            {"item": "brown sugar", "amount": 0.33, "unit": "Cup"},
-            {"item": "cinnamon", "amount": 1, "unit": "TBSP"},
-            {"item": "unsalted butter", "amount": 3, "unit": "TBSP"}
+            {"item": "Brown Sugar", "amount": 0.33, "unit": "Cup"},
+            {"item": "Cinnamon", "amount": 1, "unit": "TBSP"},
+            {"item": "Unsalted Butter", "amount": 3, "unit": "TBSP"}
         ],
         "Frosting":[
-            {"item": "cream cheese", "amount": 4, "unit": "Oz"},
-            {"item": "powdered sugar", "amount": 0.66, "unit": "Cup"},
-            {"item": "vanilla extract", "amount": 1, "unit": "TSP"}
+            {"item": "Cream Cheese", "amount": 4, "unit": "Oz"},
+            {"item": "Powdered Sugar", "amount": 0.66, "unit": "Cup"},
+            {"item": "Vanilla Extract", "amount": 1, "unit": "TSP"}
         ]
     },
      "directions": [

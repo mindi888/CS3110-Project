@@ -8,19 +8,19 @@
     "servings": 8,
     "ingredients": {
         "Soup": [
-            {"item": "unsalted butter", "amount": 0.5, "unit": "TBSP"},
-            {"item": "celery ribs, diced", "amount": 2, "unit": ""},
-            {"item": "large carrots, diced", "amount": 3, "unit": ""},
-            {"item": "garlic, minced", "amount": 1, "unit": "Cloves"},
-            {"item": "chicken stock or broth", "amount": 10, "unit": "Cup"},
-            {"item": "salt", "amount": 1, "unit": "TSP"},
-            {"item": "black pepper", "amount": 0.5, "unit": "TSP"},
-            {"item": "dried rosemary", "amount": 0.125, "unit": "TSP"},
-            {"item": "dried thyme", "amount": 0.125, "unit": "TSP"},
-            {"item": "crushed red pepper flakes", "amount": 0.125, "unit": "TSP"},
-            {"item": "dry egg noodles", "amount": 4, "unit": "Cup"},
-            {"item": "rotisserie chicken, shredded", "amount": 3, "unit": "Cup"},
-            {"item": "chicken bouillon", "amount": 1, "unit": "TSP"}
+            {"item": "Unsalted Butter", "amount": 0.5, "unit": "TBSP"},
+            {"item": "Celery Ribs, Diced", "amount": 2, "unit": ""},
+            {"item": "Large Carrots, Diced", "amount": 3, "unit": ""},
+            {"item": "Garlic, Minced", "amount": 1, "unit": "Cloves"},
+            {"item": "Chicken Stock or Broth", "amount": 10, "unit": "Cup"},
+            {"item": "Salt", "amount": 1, "unit": "TSP"},
+            {"item": "Black Pepper", "amount": 0.5, "unit": "TSP"},
+            {"item": "Dried Rosemary", "amount": 0.125, "unit": "TSP"},
+            {"item": "Dried Thyme", "amount": 0.125, "unit": "TSP"},
+            {"item": "Crushed Red Pepper Flakes", "amount": 0.125, "unit": "TSP"},
+            {"item": "Dry Egg Noodles", "amount": 4, "unit": "Cup"},
+            {"item": "Rotisserie Chicken, Shredded", "amount": 3, "unit": "Cup"},
+            {"item": "Chicken Bouillon", "amount": 1, "unit": "TSP"}
         ]
     },
     "directions": [

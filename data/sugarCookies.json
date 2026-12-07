@@ -16,39 +16,39 @@
     "ingredients": {
         "Dry": [
             {
-                "item": "all purpose flour",
+                "item": "All Purpose Flour",
                 "amount": 2.75,
                 "unit": "Cup"
             },
             {
-                "item": "baking soda",
+                "item": "Baking Soda",
                 "amount": 1,
                 "unit": "TSP"
             },
             {
-                "item": "baking powder",
+                "item": "Baking Powder",
                 "amount": 0.5,
                 "unit": "TSP"
             }
         ],
         "Wet": [
             {
-                "item": "unsalted butter, softened",
+                "item": "Unsalted Butter, Softened",
                 "amount": 1,
                 "unit": "Cup"
             },
             {
-                "item": "white sugar",
+                "item": "White Sugar",
                 "amount": 1.5,
                 "unit": "Cup"
             },
             {
-                "item": "eggs",
+                "item": "Eggs",
                 "amount": 1,
                 "unit": ""
             },
             {
-                "item": "vanilla extract",
+                "item": "Vanilla Extract",
                 "amount": 1,
                 "unit": "TSP"
             }

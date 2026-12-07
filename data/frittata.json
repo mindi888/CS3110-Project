@@ -8,22 +8,22 @@
     "servings": 8,
     "ingredients": {
         "Base": [
-            {"item": "eggs", "amount": 8, "unit": ""},
-            {"item": "milk", "amount": 0.5, "unit": "Cup"},
-            {"item": "salt", "amount": 0.5, "unit": "TSP"},
-            {"item": "ground black pepper", "amount": 0.25, "unit": "TSP"},
-            {"item": "sharp cheddar or feta, shredded", "amount": 1, "unit": "Cup"},
-            {"item": "olive oil", "amount": 1, "unit": "TBSP"},
-            {"item": "garlic, minced", "amount": 2, "unit": "Cloves"}
+            {"item": "Eggs", "amount": 8, "unit": ""},
+            {"item": "Milk", "amount": 0.5, "unit": "Cup"},
+            {"item": "Salt", "amount": 0.5, "unit": "TSP"},
+            {"item": "Ground Black Pepper", "amount": 0.25, "unit": "TSP"},
+            {"item": "Sharp Cheddar or Feta, Shredded", "amount": 1, "unit": "Cup"},
+            {"item": "Olive Oil", "amount": 1, "unit": "TBSP"},
+            {"item": "Garlic, Minced", "amount": 2, "unit": "Cloves"}
         ],
         "Vegetables": [
-            {"item": "small red onion, thinly sliced", "amount": 0.5, "unit": ""},
-            {"item": "sweet potato, chopped", "amount": 1, "unit": "Cup"},
-            {"item": "zucchini, sliced", "amount": 1, "unit": "Cup"},
-            {"item": "red bell pepper, chopped", "amount": 0.5, "unit": "Cup"}
+            {"item": "Small Red Onion, Thinly Sliced", "amount": 0.5, "unit": ""},
+            {"item": "Sweet Potato, Chopped", "amount": 1, "unit": "Cup"},
+            {"item": "Zucchini, Sliced", "amount": 1, "unit": "Cup"},
+            {"item": "Red Bell Pepper, Chopped", "amount": 0.5, "unit": "Cup"}
         ],
         "Optional": [
-            {"item": "fresh parsley, chopped, for topping", "amount": 3, "unit": "TBSP"}
+            {"item": "Fresh Parsley, Chopped, for Topping", "amount": 3, "unit": "TBSP"}
         ]
     },
     "directions": [

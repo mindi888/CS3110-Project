@@ -8,10 +8,10 @@
     "servings": 2,
     "ingredients": {
         "Main":[
-        {"item": "plain Greek yogurt (any yogurt will do)", "amount": 0.5, "unit": "Cup"},
-        {"item": "granola", "amount": 0.5, "unit": "Cup"},
-        {"item": "fresh berries", "amount": 0.5, "unit": "Cup"},
-        {"item": "honey or maple syrup", "amount": 1,"unit": "TBSP"}
+        {"item": "Plain Greek Yogurt (Any Yogurt Will Do)", "amount": 0.5, "unit": "Cup"},
+        {"item": "Granola", "amount": 0.5, "unit": "Cup"},
+        {"item": "Fresh Berries", "amount": 0.5, "unit": "Cup"},
+        {"item": "Honey or Maple Syrup", "amount": 1,"unit": "TBSP"}
         ]},
     "directions": [
         "In a glass or bowl, place a layer (1/4 of the total amount) of yogurt at the bottom",

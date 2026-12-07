@@ -8,16 +8,16 @@
     "servings": 10,
     "ingredients": {
         "Espresso Dip": [
-            {"item": "Dutch-processed cocoa powder", "amount": 0.25, "unit": "Cup"},
-            {"item": "brewed espresso", "amount": 1, "unit": "Cup"},
-            {"item": "hard ladyfinger cookies", "amount": 28, "unit": ""}
+            {"item": "Dutch-Processed Cocoa Powder", "amount": 0.25, "unit": "Cup"},
+            {"item": "Brewed Espresso", "amount": 1, "unit": "Cup"},
+            {"item": "Hard Ladyfinger Cookies", "amount": 28, "unit": ""}
         ],
         "Cream": [
-            {"item": "large egg yolks", "amount": 5, "unit": ""},
-            {"item": "white sugar", "amount": 0.5, "unit": "Cup"},
-            {"item": "kosher salt", "amount": 0.25, "unit": "TSP"},
-            {"item": "mascarpone cheese", "amount": 16, "unit": "Oz"},
-            {"item": "heavy cream", "amount": 1.75, "unit": "Cup"}
+            {"item": "Large Egg Yolks", "amount": 5, "unit": ""},
+            {"item": "White Sugar", "amount": 0.5, "unit": "Cup"},
+            {"item": "Kosher Salt", "amount": 0.25, "unit": "TSP"},
+            {"item": "Mascarpone Cheese", "amount": 16, "unit": "Oz"},
+            {"item": "Heavy Cream", "amount": 1.75, "unit": "Cup"}
         ]
     },
     "directions": [

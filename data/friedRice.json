@@ -7,17 +7,17 @@
     "servings": 4, 
     "ingredients": {
         "Rice": [
-        {"item": "oil", "amount": 0.25, "unit": "Cup"},
-        {"item": "cooked rice", "amount": 4, "unit": "Cup"},
-        {"item": "garlic", "amount": 4, "unit": "Cloves"},
-        {"item": "fresh or frozen vegetables", "amount": 2, "unit": "Cup"},
-        {"item": "salt", "amount": 1, "unit": "TSP"},
-        {"item": "pepper", "amount": 1, "unit": "TSP"}],
+        {"item": "Oil", "amount": 0.25, "unit": "Cup"},
+        {"item": "Cooked Rice", "amount": 4, "unit": "Cup"},
+        {"item": "Garlic", "amount": 4, "unit": "Cloves"},
+        {"item": "Fresh or Frozen Vegetables", "amount": 2, "unit": "Cup"},
+        {"item": "Salt", "amount": 1, "unit": "TSP"},
+        {"item": "Pepper", "amount": 1, "unit": "TSP"}],
         "Optional Toppings": [
-        {"item": "eggs", "amount": 4, "unit": ""},   
-        {"item": "spam or any meat of choice", "amount": 1, "unit": "Cup"},
-        {"item": "soy sauce", "amount": 3, "unit": "TBSP"},
-        {"item": "spring onions", "amount": 2, "unit": ""}
+        {"item": "Eggs", "amount": 4, "unit": ""},   
+        {"item": "Spam or Any Meat of Choice", "amount": 1, "unit": "Cup"},
+        {"item": "Soy Sauce", "amount": 3, "unit": "TBSP"},
+        {"item": "Spring Onions", "amount": 2, "unit": ""}
         ]
 
     },

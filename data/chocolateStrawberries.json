@@ -8,12 +8,12 @@
     "servings": 30,
     "ingredients": {
         "Main": [
-            {"item": "semi-sweet chocolate chips", "amount": 10, "unit": "Oz"},
-            {"item": "fresh strawberries, stems on", "amount": 2, "unit": "lbs"}
+            {"item": "Semi-Sweet Chocolate Chips", "amount": 10, "unit": "Oz"},
+            {"item": "Fresh Strawberries, Stems on", "amount": 2, "unit": "lbs"}
         ],
         "Optional": [
-            {"item": "toppings (crushed nuts or coconut)", "amount": 5, "unit": "TBSP"},
-            {"item": "white chocolate, for drizzling", "amount": 7, "unit": "TBSP"}
+            {"item": "Toppings (Crushed Nuts or Coconut)", "amount": 5, "unit": "TBSP"},
+            {"item": "White Chocolate, for Drizzling", "amount": 7, "unit": "TBSP"}
         ]
     },
     "directions": [

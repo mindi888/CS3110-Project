@@ -8,10 +8,10 @@
     "servings": 1,
     "ingredients": {
         "Sandwich": [
-            {"item": "thick brioche bread slices", "amount": 2, "unit": ""},
-            {"item": "large fresh strawberries", "amount": 4, "unit": ""},
-            {"item": "cream cheese", "amount": 2, "unit": "TBSP"},
-            {"item": "double cream or crème fraîche", "amount": 1, "unit": "TBSP"}
+            {"item": "Thick Brioche Bread Slices", "amount": 2, "unit": ""},
+            {"item": "Large Fresh Strawberries", "amount": 4, "unit": ""},
+            {"item": "Cream Cheese", "amount": 2, "unit": "TBSP"},
+            {"item": "Double Cream or Crème Fraîche", "amount": 1, "unit": "TBSP"}
         ]
     },
     "directions": [

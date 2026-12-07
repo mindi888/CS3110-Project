@@ -7,16 +7,16 @@
     "servings": 2, 
     "ingredients": {
         "Main":[
-            { "item": "eggs", "amount": 4, "unit": ""},
-            { "item": "tomatoes", "amount": 4, "unit": ""},
-            { "item": "green onions", "amount": 1, "unit": ""},
-            { "item": "white pepper", "amount": 1, "unit": "TSP"},
-            { "item": "salt", "amount": 1, "unit": "TSP"},
-            { "item": "sugar", "amount": 1, "unit": "TSP"},
-            { "item": "soy sauce", "amount": 1, "unit": "TBSP"},
-            { "item": "water", "amount": 0.25, "unit": "Cup"},
-            { "item": "potato starch", "amount": 1, "unit": "TSP"},
-            { "item": "oil", "amount": 3, "unit": "TBSP"}
+            { "item": "Eggs", "amount": 4, "unit": ""},
+            { "item": "Tomatoes", "amount": 4, "unit": ""},
+            { "item": "Green Onions", "amount": 1, "unit": ""},
+            { "item": "White Pepper", "amount": 1, "unit": "TSP"},
+            { "item": "Salt", "amount": 1, "unit": "TSP"},
+            { "item": "Sugar", "amount": 1, "unit": "TSP"},
+            { "item": "Soy Sauce", "amount": 1, "unit": "TBSP"},
+            { "item": "Water", "amount": 0.25, "unit": "Cup"},
+            { "item": "Potato Starch", "amount": 1, "unit": "TSP"},
+            { "item": "Oil", "amount": 3, "unit": "TBSP"}
         ]
     },
      "directions": [

@@ -8,20 +8,20 @@
     "servings": 4,
     "ingredients": {
         "Meat":[
-            {"item": "beef stew meat", "amount": 1, "unit": "lbs"},
-            {"item": "cooking wine", "amount": 0.25, "unit": "Cup"},
-            {"item": "salt", "amount": 0.5, "unit": "TSP"},
-            {"item": "sugar", "amount": 0.5, "unit": "TSP"},
-            {"item": "white pepper", "amount": 0.5, "unit": "TSP"},
-            {"item": "ginger powder", "amount": 0.5, "unit": "TSP"},
-            {"item": "vegetable oil", "amount": 2, "unit": "TBSP"}
+            {"item": "Beef Stew Meat", "amount": 1, "unit": "lbs"},
+            {"item": "Cooking Wine", "amount": 0.25, "unit": "Cup"},
+            {"item": "Salt", "amount": 0.5, "unit": "TSP"},
+            {"item": "Sugar", "amount": 0.5, "unit": "TSP"},
+            {"item": "White Pepper", "amount": 0.5, "unit": "TSP"},
+            {"item": "Ginger Powder", "amount": 0.5, "unit": "TSP"},
+            {"item": "Vegetable Oil", "amount": 2, "unit": "TBSP"}
         ],
         "Curry":[
-            {"item": "onion", "amount": 1, "unit": ""},
-            {"item": "carrot", "amount": 4, "unit": ""},
-            {"item": "potato", "amount": 2, "unit": ""},
-            {"item": "water", "amount": 3, "unit": "Cup"},
-            {"item": "Japanese curry paste (Golden Curry Brand)", "amount": 2, "unit": "Cubes"}
+            {"item": "Onion", "amount": 1, "unit": ""},
+            {"item": "Carrot", "amount": 4, "unit": ""},
+            {"item": "Potato", "amount": 2, "unit": ""},
+            {"item": "Water", "amount": 3, "unit": "Cup"},
+            {"item": "Japanese Curry Paste (Golden Curry Brand)", "amount": 2, "unit": "Cubes"}
         ]
     },
     "directions": [

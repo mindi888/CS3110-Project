@@ -8,22 +8,22 @@
     "servings": 8,
     "ingredients": {
         "Pasta": [
-            {"item": "ziti noodles", "amount": 1, "unit": "lbs"}
+            {"item": "Ziti Noodles", "amount": 1, "unit": "lbs"}
         ],
         "Sauce": [
-            {"item": "loose Italian sausage", "amount": 1.5, "unit": "lbs"},
-            {"item": "garlic, minced", "amount": 4, "unit": "Cloves"},
-            {"item": "crushed tomatoes", "amount": 28, "unit": "Oz"},
-            {"item": "salt", "amount": 1, "unit": "TSP"},
-            {"item": "sugar", "amount": 1.5, "unit": "TSP"},
-            {"item": "crushed red pepper flakes", "amount": 0.25, "unit": "TSP"},
-            {"item": "heavy cream", "amount": 1, "unit": "Cup"},
-            {"item": "pecorino Romano, grated", "amount": 0.33, "unit": "Cup"},
-            {"item": "fresh basil, chopped", "amount": 0.33, "unit": "Cup"}
+            {"item": "Loose Italian Sausage", "amount": 1.5, "unit": "lbs"},
+            {"item": "Garlic, Minced", "amount": 4, "unit": "Cloves"},
+            {"item": "Crushed Tomatoes", "amount": 28, "unit": "Oz"},
+            {"item": "Salt", "amount": 1, "unit": "TSP"},
+            {"item": "Sugar", "amount": 1.5, "unit": "TSP"},
+            {"item": "Crushed Red Pepper Flakes", "amount": 0.25, "unit": "TSP"},
+            {"item": "Heavy Cream", "amount": 1, "unit": "Cup"},
+            {"item": "Pecorino Romano, Grated", "amount": 0.33, "unit": "Cup"},
+            {"item": "Fresh Basil, Chopped", "amount": 0.33, "unit": "Cup"}
         ],
         "Topping": [
-            {"item": "whole milk mozzarella, shredded", "amount": 2, "unit": "Cup"},
-            {"item": "pecorino Romano, grated", "amount": 3, "unit": "TBSP"}
+            {"item": "Whole Milk Mozzarella, Shredded", "amount": 2, "unit": "Cup"},
+            {"item": "Pecorino Romano, Grated", "amount": 3, "unit": "TBSP"}
         ]
     },
     "directions": [

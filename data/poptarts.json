@@ -8,24 +8,24 @@
   "servings": 9,
   "ingredients": {
     "Pastry": [
-      { "item": "all-purpose flour", "amount": 2.5, "unit": "Cup" },
-      { "item": "granulated sugar", "amount": 2, "unit": "TSP" },
-      { "item": "salt", "amount": 1, "unit": "TSP" },
-      { "item": "unsalted butter (chilled)", "amount": 1, "unit": "Cup" },
-      { "item": "ice water", "amount": 0.5, "unit": "Cup" }
+      { "item": "All-Purpose Flour", "amount": 2.5, "unit": "Cup" },
+      { "item": "Granulated Sugar", "amount": 2, "unit": "TSP" },
+      { "item": "Salt", "amount": 1, "unit": "TSP" },
+      { "item": "Unsalted Butter (Chilled)", "amount": 1, "unit": "Cup" },
+      { "item": "Ice Water", "amount": 0.5, "unit": "Cup" }
     ],
     "Filling": [
-      { "item": "packed brown sugar", "amount": 0.5, "unit": "Cup" },
-      { "item": "ground cinnamon", "amount": 2, "unit": "TSP" },
-      { "item": "all-purpose flour", "amount": 1, "unit": "TBSP" },
-      { "item": "large egg", "amount": 1, "unit": "" },
-      { "item": "milk", "amount": 2, "unit": "TSP" }
+      { "item": "Packed Brown Sugar", "amount": 0.5, "unit": "Cup" },
+      { "item": "Ground Cinnamon", "amount": 2, "unit": "TSP" },
+      { "item": "All-Purpose Flour", "amount": 1, "unit": "TBSP" },
+      { "item": "Large Egg", "amount": 1, "unit": "" },
+      { "item": "Milk", "amount": 2, "unit": "TSP" }
     ],
     "Glaze": [
-      { "item": "confectioners' sugar", "amount": 0.75, "unit": "Cup" },
-      { "item": "milk", "amount": 1, "unit": "TBSP" },
-      { "item": "ground cinnamon", "amount": 0.5, "unit": "TSP" },
-      { "item": "vanilla extract", "amount": 0.25, "unit": "TSP" }
+      { "item": "Confectioners' Sugar", "amount": 0.75, "unit": "Cup" },
+      { "item": "Milk", "amount": 1, "unit": "TBSP" },
+      { "item": "Ground Cinnamon", "amount": 0.5, "unit": "TSP" },
+      { "item": "Vanilla Extract", "amount": 0.25, "unit": "TSP" }
     ]
   },
   "directions": [

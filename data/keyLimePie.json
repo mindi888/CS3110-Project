@@ -8,20 +8,20 @@
   "servings": 10,
   "ingredients": {
     "Graham Cracker Crust": [
-      { "item": "graham cracker crumbs", "amount": 1.5, "unit": "Cup" },
-      { "item": "granulated sugar", "amount": 0.3333333333, "unit": "Cup" },
-      { "item": "unsalted butter", "amount": 6, "unit": "TBSP" }
+      { "item": "Graham Cracker Crumbs", "amount": 1.5, "unit": "Cup" },
+      { "item": "Granulated Sugar", "amount": 0.3333333333, "unit": "Cup" },
+      { "item": "Unsalted Butter", "amount": 6, "unit": "TBSP" }
     ],
     "Key Lime Filling": [
-      { "item": "sweetened condensed milk", "amount": 28, "unit": "Oz" },
-      { "item": "light sour cream", "amount": 0.5, "unit": "Cup" },
-      { "item": "key lime juice", "amount": 0.75, "unit": "Cup" },
-      { "item": "zest of regular limes", "amount": 2, "unit": "" }
+      { "item": "Sweetened Condensed Milk", "amount": 28, "unit": "Oz" },
+      { "item": "Light Sour Cream", "amount": 0.5, "unit": "Cup" },
+      { "item": "Key Lime Juice", "amount": 0.75, "unit": "Cup" },
+      { "item": "Zest of Regular Limes", "amount": 2, "unit": "" }
     ],
     "Whipped Cream Topping": [
-      { "item": "heavy whipping cream", "amount": 1, "unit": "Cup" },
-      { "item": "powdered sugar", "amount": 0.5, "unit": "Cup" },
-      { "item": "vanilla extract", "amount": 1, "unit": "TSP" }
+      { "item": "Heavy Whipping Cream", "amount": 1, "unit": "Cup" },
+      { "item": "Powdered Sugar", "amount": 0.5, "unit": "Cup" },
+      { "item": "Vanilla Extract", "amount": 1, "unit": "TSP" }
     ]
   },
   "directions": [

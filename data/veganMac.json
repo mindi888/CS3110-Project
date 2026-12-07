@@ -7,31 +7,31 @@
     "servings": 8, 
     "ingredients": {
         "Cheese Sauce": [
-            { "item": "carrot", "amount": 1, "unit": "" },
-            { "item": "yukon gold potatoes", "amount":0.5, "unit": "lbs" },
-            { "item": "raw cashews", "amount": 0.75, "unit": "Cup" },
-            { "item": "water", "amount": 2, "unit": "Cup" },
-            { "item": "nutritional yeast", "amount": 0.5, "unit": "Cup" },
-            { "item": "garlic powder", "amount": 1, "unit": "TSP" },
-            { "item": "onion powder", "amount": 0.5, "unit": "TSP" },
-            { "item": "smoked paprika", "amount": 0.5, "unit": "TSP" },
-            { "item": "cayenne powder", "amount": 0.125, "unit": "TSP" },
-            { "item": "turmeric", "amount": 0.125, "unit": "TSP" },
-            { "item": "soy sauce", "amount": 3, "unit": "TSP" },
-            { "item": "dill pickle brine", "amount": 1.5, "unit": "TBSP" },
-            { "item": "extra virgin olive oil", "amount": 2.5, "unit": "TBSP" },
-            { "item": "salt", "amount": 0.5, "unit": "TSP" },
-            { "item": "pepper", "amount": 0.5, "unit": "TSP" }
+            { "item": "Carrot", "amount": 1, "unit": "" },
+            { "item": "Yukon Gold Potatoes", "amount":0.5, "unit": "lbs" },
+            { "item": "Raw Cashews", "amount": 0.75, "unit": "Cup" },
+            { "item": "Water", "amount": 2, "unit": "Cup" },
+            { "item": "Nutritional Yeast", "amount": 0.5, "unit": "Cup" },
+            { "item": "Garlic Powder", "amount": 1, "unit": "TSP" },
+            { "item": "Onion Powder", "amount": 0.5, "unit": "TSP" },
+            { "item": "Smoked Paprika", "amount": 0.5, "unit": "TSP" },
+            { "item": "Cayenne Powder", "amount": 0.125, "unit": "TSP" },
+            { "item": "Turmeric", "amount": 0.125, "unit": "TSP" },
+            { "item": "Soy Sauce", "amount": 3, "unit": "TSP" },
+            { "item": "Dill Pickle Brine", "amount": 1.5, "unit": "TBSP" },
+            { "item": "Extra Virgin Olive Oil", "amount": 2.5, "unit": "TBSP" },
+            { "item": "Salt", "amount": 0.5, "unit": "TSP" },
+            { "item": "Pepper", "amount": 0.5, "unit": "TSP" }
         ],
         "Crispy Topping": [
-            { "item": "vegan butter", "amount": 2.5, "unit": "TBSP"},
-            { "item": "panko breadcrumbs", "amount": 0.75, "unit": "Cup"},
-            { "item": "nutritional yeast", "amount": 1, "unit": "TBSP"},
-            { "item": "smoked paprika", "amount": 0.125, "unit": "TSP" }
+            { "item": "Vegan Butter", "amount": 2.5, "unit": "TBSP"},
+            { "item": "Panko Breadcrumbs", "amount": 0.75, "unit": "Cup"},
+            { "item": "Nutritional Yeast", "amount": 1, "unit": "TBSP"},
+            { "item": "Smoked Paprika", "amount": 0.125, "unit": "TSP" }
         ],
         "Macaroni": [
-            { "item": "vegan butter", "amount": 2.5, "unit": "TBSP"},
-            { "item": "elbow macaroni", "amount": 1, "unit": "Box"}
+            { "item": "Vegan Butter", "amount": 2.5, "unit": "TBSP"},
+            { "item": "Elbow Macaroni", "amount": 1, "unit": "Box"}
         ]
     },
     "directions":

@@ -8,24 +8,24 @@
     "servings": 6,
     "ingredients": {
         "Sauce": [
-            {"item": "olive oil", "amount": 1, "unit": "TBSP"},
-            {"item": "prosciutto, chopped", "amount": 0.25, "unit": "lbs"},
-            {"item": "vodka", "amount": 0.75, "unit": "Cup"},
-            {"item": "unsalted butter", "amount": 3, "unit": "TBSP"},
-            {"item": "garlic, minced", "amount": 3, "unit": "Cloves"},
-            {"item": "tomato paste", "amount": 2, "unit": "TBSP"},
-            {"item": "chicken broth", "amount": 0.25, "unit": "Cup"},
-            {"item": "crushed tomatoes", "amount": 28, "unit": "Oz"},
-            {"item": "heavy cream", "amount": 1, "unit": "Cup"}
+            {"item": "Olive Oil", "amount": 1, "unit": "TBSP"},
+            {"item": "Prosciutto, Chopped", "amount": 0.25, "unit": "lbs"},
+            {"item": "Vodka", "amount": 0.75, "unit": "Cup"},
+            {"item": "Unsalted Butter", "amount": 3, "unit": "TBSP"},
+            {"item": "Garlic, Minced", "amount": 3, "unit": "Cloves"},
+            {"item": "Tomato Paste", "amount": 2, "unit": "TBSP"},
+            {"item": "Chicken Broth", "amount": 0.25, "unit": "Cup"},
+            {"item": "Crushed Tomatoes", "amount": 28, "unit": "Oz"},
+            {"item": "Heavy Cream", "amount": 1, "unit": "Cup"}
         ],
         "Seasonings": [
-            {"item": "dried basil", "amount": 0.75, "unit": "TSP"},
-            {"item": "dried oregano", "amount": 0.5, "unit": "TSP"},
-            {"item": "red pepper flakes", "amount": 0.25, "unit": "TSP"}
+            {"item": "Dried Basil", "amount": 0.75, "unit": "TSP"},
+            {"item": "Dried Oregano", "amount": 0.5, "unit": "TSP"},
+            {"item": "Red Pepper Flakes", "amount": 0.25, "unit": "TSP"}
         ],
         "Pasta": [
-            {"item": "penne", "amount": 1, "unit": "lbs"},
-            {"item": "reserved pasta water", "amount": 1, "unit": "Cup"}
+            {"item": "Penne", "amount": 1, "unit": "lbs"},
+            {"item": "Reserved Pasta Water", "amount": 1, "unit": "Cup"}
         ]
     },
     "directions": [

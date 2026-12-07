@@ -8,23 +8,23 @@
     "servings": 8,
     "ingredients": {
         "Beef": [
-            {"item": "beef chuck roast", "amount": 3.5, "unit": "lbs"},
-            {"item": "kosher salt", "amount": 3, "unit": "TSP"},
-            {"item": "black pepper, to taste", "amount": 0, "unit": ""},
-            {"item": "neutral oil", "amount": 2, "unit": "TBSP"}
+            {"item": "Beef Chuck Roast", "amount": 3.5, "unit": "lbs"},
+            {"item": "Kosher Salt", "amount": 3, "unit": "TSP"},
+            {"item": "Black Pepper, to Taste", "amount": 0, "unit": ""},
+            {"item": "Neutral Oil", "amount": 2, "unit": "TBSP"}
         ],
         "Braise": [
-            {"item": "large sweet onion, chopped", "amount": 1, "unit": ""},
-            {"item": "leeks, sliced", "amount": 2, "unit": ""},
-            {"item": "garlic, chopped", "amount": 4, "unit": "Cloves"},
-            {"item": "large carrots, chopped", "amount": 3, "unit": ""},
-            {"item": "tomato paste", "amount": 2, "unit": "TBSP"},
-            {"item": "red wine", "amount": 2, "unit": "Cup"},
-            {"item": "low-sodium beef broth", "amount": 2, "unit": "Cup"},
-            {"item": "tamari", "amount": 2, "unit": "TBSP"},
-            {"item": "Dijon mustard", "amount": 2, "unit": "TSP"},
-            {"item": "dried bay leaves", "amount": 2, "unit": ""},
-            {"item": "fresh thyme sprigs", "amount": 10, "unit": ""}
+            {"item": "Large Sweet Onion, Chopped", "amount": 1, "unit": ""},
+            {"item": "Leeks, Sliced", "amount": 2, "unit": ""},
+            {"item": "Garlic, Chopped", "amount": 4, "unit": "Cloves"},
+            {"item": "Large Carrots, Chopped", "amount": 3, "unit": ""},
+            {"item": "Tomato Paste", "amount": 2, "unit": "TBSP"},
+            {"item": "Red Wine", "amount": 2, "unit": "Cup"},
+            {"item": "Low-Sodium Beef Broth", "amount": 2, "unit": "Cup"},
+            {"item": "Tamari", "amount": 2, "unit": "TBSP"},
+            {"item": "Dijon Mustard", "amount": 2, "unit": "TSP"},
+            {"item": "Dried Bay Leaves", "amount": 2, "unit": ""},
+            {"item": "Fresh Thyme Sprigs", "amount": 10, "unit": ""}
         ]
     },
     "directions": [

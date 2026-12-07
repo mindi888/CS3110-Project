@@ -8,13 +8,13 @@
     "servings": 15,
     "ingredients": {
         "Pudding": [
-            {"item": "sweetened condensed milk", "amount": 14, "unit": "Oz"},
-            {"item": "ice-cold water", "amount": 1.5, "unit": "Cup"},
-            {"item": "instant vanilla pudding mix", "amount": 3.4, "unit": "Oz"},
-            {"item": "cold heavy cream", "amount": 3, "unit": "Cup"}
+            {"item": "Sweetened Condensed Milk", "amount": 14, "unit": "Oz"},
+            {"item": "Ice-Cold Water", "amount": 1.5, "unit": "Cup"},
+            {"item": "Instant Vanilla Pudding Mix", "amount": 3.4, "unit": "Oz"},
+            {"item": "Cold Heavy Cream", "amount": 3, "unit": "Cup"}
         ],
         "Layers": [
-            {"item": "sliced ripe bananas", "amount": 4, "unit": "Cup"},
+            {"item": "Sliced Ripe Bananas", "amount": 4, "unit": "Cup"},
             {"item": "Nilla Wafers", "amount": 1, "unit": "Box"}
         ]
     },

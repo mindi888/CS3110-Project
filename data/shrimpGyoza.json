@@ -16,79 +16,79 @@
     "ingredients": {
         "Filling": [
             {
-                "item": "cabbage, finely chopped",
+                "item": "Cabbage, Finely Chopped",
                 "amount": 1,
                 "unit": "Cup"
             },
             {
-                "item": "salt (for the cabbage)",
+                "item": "Salt (For the Cabbage)",
                 "amount": 0.5,
                 "unit": "TSP"
             },
             {
-                "item": "scallions, finely chopped",
+                "item": "Scallions, Finely Chopped",
                 "amount": 4,
                 "unit": ""
             },
             {
-                "item": "garlic cloves, minced",
+                "item": "Garlic Cloves, Minced",
                 "amount": 2,
                 "unit": ""
             },
             {
-                "item": "shrimp, peeled and finely chopped",
+                "item": "Shrimp, Peeled and Finely Chopped",
                 "amount": 8,
                 "unit": "Oz"
             },
             {
-                "item": "dried baby shrimp",
+                "item": "Dried Baby Shrimp",
                 "amount": 1,
                 "unit": "TBSP"
             },
             {
-                "item": "soy sauce",
+                "item": "Soy Sauce",
                 "amount": 0.5,
                 "unit": "TSP"
             },
             {
-                "item": "sesame oil",
+                "item": "Sesame Oil",
                 "amount": 1,
                 "unit": "TSP"
             },
             {
-                "item": "sugar",
+                "item": "Sugar",
                 "amount": 0.5,
                 "unit": "TSP"
             },
             {
-                "item": "potato starch or corn starch",
+                "item": "Potato Starch or Corn Starch",
                 "amount": 0.5,
                 "unit": "TBSP"
             },
             {
-                "item": "salt",
+                "item": "Salt",
                 "amount": 0.25,
                 "unit": "TSP"
             },
             {
-                "item": "black pepper",
+                "item": "Black Pepper",
                 "amount": 0.25,
                 "unit": "TSP"
             }
         ],
         "Wrapping and Frying": [
             {
-                "item": "2 inch wonton or gyoza wrappers",
+                "item": "2 Inch Wonton or Gyoza Wrappers",
                 "amount": 18,
                 "unit": ""
             },
             {
-                "item": "neutral oil",
+                "item": "Neutral Oil",
                 "amount": 1,
                 "unit": "TBSP"
             },
             {
-                "item": "water",
+                "item": "Water",
                 "amount": 0.25,
                 "unit": "Cup"
             }

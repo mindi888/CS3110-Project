@@ -8,19 +8,19 @@
     "servings": 4,
     "ingredients": {
         "Main": [
-        {"item": "baked potato", "amount": 4, "unit": ""},
-        {"item": "unsalted butter (non-dairy is fine too)", "amount": 4, "unit": "TBSP"},
-        {"item": "sour cream or greek yogurt or non-dairy option", "amount": 8, "unit": "TBSP"},
-        {"item": "shredded cheddar cheese (non-dairy cheese is fine too)", "amount": 10, "unit": "TBSP"},
-        {"item": "chopped green onions", "amount": 1, "unit": "TBSP"},
-        {"item": "salt", "amount": 4, "unit": "TSP"},
-        {"item": "black pepper", "amount": 4, "unit": "TSP"},
-        {"item": "olive oil", "amount": 1, "unit": "TBSP"}
+        {"item": "Baked Potato", "amount": 4, "unit": ""},
+        {"item": "Unsalted Butter (Non-Dairy is Fine Too)", "amount": 4, "unit": "TBSP"},
+        {"item": "Sour Cream or Greek Yogurt or Non-Dairy Option", "amount": 8, "unit": "TBSP"},
+        {"item": "Shredded Cheddar Cheese (Non-Dairy Cheese is Fine Too)", "amount": 10, "unit": "TBSP"},
+        {"item": "Chopped Green Onions", "amount": 1, "unit": "TBSP"},
+        {"item": "Salt", "amount": 4, "unit": "TSP"},
+        {"item": "Black Pepper", "amount": 4, "unit": "TSP"},
+        {"item": "Olive Oil", "amount": 1, "unit": "TBSP"}
         ],
         "Optional": [
-        {"item": "bacon", "amount": 4, "unit": "Strips"},
-        {"item": "salsa or diced tomatoes", "amount": 4, "unit": "TBSP"},
-        {"item": "chives", "amount": 1, "unit": "TBSP"}
+        {"item": "Bacon", "amount": 4, "unit": "Strips"},
+        {"item": "Salsa or Diced Tomatoes", "amount": 4, "unit": "TBSP"},
+        {"item": "Chives", "amount": 1, "unit": "TBSP"}
         ]
     },
     "directions": [

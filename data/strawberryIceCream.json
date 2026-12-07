@@ -8,12 +8,12 @@
   "servings": 12,
   "ingredients": {
     "Main": [
-      { "item": "chopped strawberries", "amount": 2, "unit": "Cup" },
-      { "item": "sugar, divided", "amount": 1, "unit": "Cup" },
-      { "item": "heavy cream", "amount": 2, "unit": "Cup" },
-      { "item": "whole milk", "amount": 1, "unit": "Cup" },
-      { "item": "vanilla extract", "amount": 0.5, "unit": "TSP" },
-      { "item": "salt", "amount": 0.0625, "unit": "TSP" }
+      { "item": "Chopped Strawberries", "amount": 2, "unit": "Cup" },
+      { "item": "Sugar, Divided", "amount": 1, "unit": "Cup" },
+      { "item": "Heavy Cream", "amount": 2, "unit": "Cup" },
+      { "item": "Whole Milk", "amount": 1, "unit": "Cup" },
+      { "item": "Vanilla Extract", "amount": 0.5, "unit": "TSP" },
+      { "item": "Salt", "amount": 0.0625, "unit": "TSP" }
     ]
   },
   "directions": [

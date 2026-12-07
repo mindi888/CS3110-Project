@@ -13,74 +13,74 @@
     "ingredients": {
         "Pork Marinade": [
             {
-                "item": "ground pork",
+                "item": "Ground Pork",
                 "amount": 1,
                 "unit": "lbs"
             },
             {
-                "item": "dark soy sauce",
+                "item": "Dark Soy Sauce",
                 "amount": 1,
                 "unit": "TSP"
             },
             {
-                "item": "light soy sauce",
+                "item": "Light Soy Sauce",
                 "amount": 1,
                 "unit": "TSP"
             },
             {
-                "item": "Shaoxing wine",
+                "item": "Shaoxing Wine",
                 "amount": 1,
                 "unit": "TSP"
             },
             {
-                "item": "sugar",
+                "item": "Sugar",
                 "amount": 0.5,
                 "unit": "TSP"
             },
             {
-                "item": "corn starch",
+                "item": "Corn Starch",
                 "amount": 1,
                 "unit": "TSP"
             }
         ],
         "Noodles": [
             {
-                "item": "neutral oil",
+                "item": "Neutral Oil",
                 "amount": 2,
                 "unit": "TBSP"
             },
             {
-                "item": "shiitake mushrooms",
+                "item": "Shiitake Mushrooms",
                 "amount": 6,
                 "unit": ""
             },
             {
-                "item": "thick wheat noodles (or udon)",
+                "item": "Thick Wheat Noodles (Or Udon)",
                 "amount": 14,
                 "unit": "Oz"
             },
             {
-                "item": "dark soy sauce",
+                "item": "Dark Soy Sauce",
                 "amount": 2,
                 "unit": "TBSP"
             },
             {
-                "item": "light soy sauce",
+                "item": "Light Soy Sauce",
                 "amount": 2,
                 "unit": "TBSP"
             },
             {
-                "item": "sugar",
+                "item": "Sugar",
                 "amount": 1,
                 "unit": "TSP"
             },
             {
-                "item": "white pepper",
+                "item": "White Pepper",
                 "amount": 0.5,
                 "unit": "TSP"
             },
             {
-                "item": "baby bok choy",
+                "item": "Baby Bok Choy",
                 "amount": 4,
                 "unit": ""
             }
