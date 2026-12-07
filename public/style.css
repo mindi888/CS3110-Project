@@ -272,6 +272,12 @@ h1 em::after {
   transform: rotate(1deg);
 }
 
+.hero-gif {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
 .illustration-frame {
   width: 100%;
   height: 100%;
@@ -516,7 +522,7 @@ h1 em::after {
 }
 
 .illustration-frame--small {
-  height: 170px;
+  height: 270px;
   border-radius: 12px 15px 11px 14px;
 }
 
@@ -1490,7 +1496,7 @@ h1 em::after {
 .question-layout {
   width: min(1080px, 100%);
   min-height: 590px;
-  grid-template-columns: minmax(0, 760px) 210px;
+  grid-template-columns: minmax(0, 700px) 300px;
   gap: 80px;
   padding-top: 62px;
 }
@@ -1664,7 +1670,7 @@ h1 em::after {
   height: 220px;
   padding: 13px;
   border-radius: 0;
-  background-color: #e5e1d9;
+  background-color: #c9efe9;
   background-image: radial-gradient(#151515 0.75px, transparent 0.75px);
   background-size: 8px 8px;
 }
@@ -2101,4 +2107,26 @@ h1 em::after {
   .directions-panel {
     padding: 45px 0 0;
   }
+}
+
+
+
+.question-img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  image-rendering: pixelated;
+}
+
+/* Hide the placeholder sprig once a question has real art. */
+.illustration-frame:has(.question-img:not([hidden])) .placeholder-sprig {
+  display: none;
+}
+
+/* Home button logo (replaces the old λ mark). */
+.brand-logo {
+  width: 40px;
+  height: 40px;
+  display: block;
+  image-rendering: pixelated;
 }
