@@ -7,11 +7,11 @@ Users can scale servings, save recipes and view each recipes in detail on the we
 
 ## Team Members
 
-- Mindi Hu (mh2637)
-- Jennifer Wu (xjw2)
-- Daisy Yin (sy866)
-- Claire Yan (cky28)
 - Alicia He (ah2445)
+- Claire Yan (cky28)
+- Daisy Yin (sy866)
+- Jennifer Wu (xjw2)
+- Mindi Hu (mh2637)
 
 ## Screenshots
 
