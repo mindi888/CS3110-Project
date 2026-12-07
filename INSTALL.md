@@ -100,6 +100,6 @@ opam switch remove dishcovery
 
 ## Installation check on a fresh clone and fresh OPAM switch
 
-- Tester (not the author): TODO
-- Operating system: TODO
-- OCaml version: TODO
+- Tester (not the author): Alicia He
+- Operating system: Windows 11
+- OCaml version: 5.3.0
