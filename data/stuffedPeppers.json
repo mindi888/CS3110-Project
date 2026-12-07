@@ -24,9 +24,7 @@
             {"item": "shredded cheese", "amount": 1, "unit": "Cup"}
         ],
         "Optional": [
-            {"item": "jalapeño, chopped", "amount": 1, "unit": ""},
-            {"item": "fresh parsley, for garnish", "amount": 0, "unit": ""},
-            {"item": "red pepper flakes, for garnish", "amount": 0, "unit": ""}
+            {"item": "jalapeño, chopped", "amount": 1, "unit": ""}
         ]
     },
     "directions": [
@@ -37,7 +35,7 @@
         "Add the garlic for 1 minute, then add the beef and cook until no pink remains",
         "Stir in the tomatoes, seasonings, and rice. Remove from heat and mix in half the cheese",
         "Fill each pepper and top with the remaining cheese",
-        "Bake 15 to 20 minutes until the peppers are tender and the cheese is bubbly. Garnish and serve"
+        "Bake 15 to 20 minutes until the peppers are tender and the cheese is bubbly and serve"
     ],
     "source": "https://www.chilipeppermadness.com/recipes/stuffed-peppers/"
 }

@@ -20,10 +20,6 @@
             {"item": "hot sauce", "amount": 0.5, "unit": "Cup"},
             {"item": "butter or non-dairy butter", "amount": 2, "unit": "TBSP"},
             {"item": "lemon juice", "amount": 0.5, "unit": "TBSP"}
-        ],
-        "Optional": [
-            {"item": "ranch or blue cheese dressing", "amount": 0, "unit": ""},
-            {"item": "carrot and celery sticks", "amount": 0, "unit": ""}
         ]
     },
     "directions": [

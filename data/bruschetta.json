@@ -14,7 +14,7 @@
         "Topping": [
             {"item": "Roma tomatoes, diced", "amount": 8, "unit": ""},
             {"item": "fresh basil, chopped", "amount": 0.33, "unit": "Cup"},
-            {"item": "fresh mozzerlla", "amount": 1, "unit": "Oz"},
+            {"item": "fresh mozzarella", "amount": 1, "unit": "Oz"},
             {"item": "garlic, minced", "amount": 2, "unit": "Cloves"},
             {"item": "balsamic vinegar", "amount": 1, "unit": "TBSP"},
             {"item": "extra-virgin olive oil", "amount": 2, "unit": "TSP"},
@@ -27,7 +27,7 @@
         "Brush the bread slices on both sides with olive oil and toast on a baking sheet 5 to 10 minutes, flipping halfway",
         "Toss the tomatoes, basil and garlic in a bowl",
         "Mix in the balsamic vinegar, remaining olive oil, salt, and pepper",
-        "Place a slice of fresh mozzerlla onto the toasted bread",
+        "Place a slice of fresh mozzarella onto the toasted bread",
         "Spoon the tomato mixture onto cheese and serve right away"
     ],
     "source": "https://www.allrecipes.com/recipe/54165/balsamic-bruschetta/"

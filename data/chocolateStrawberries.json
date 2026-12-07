@@ -12,8 +12,8 @@
             {"item": "fresh strawberries, stems on", "amount": 2, "unit": "lbs"}
         ],
         "Optional": [
-            {"item": "toppings (crushed nuts or coconut)", "amount": 0, "unit": ""},
-            {"item": "white chocolate, for drizzling", "amount": 0, "unit": ""}
+            {"item": "toppings (crushed nuts or coconut)", "amount": 5, "unit": "TBSP"},
+            {"item": "white chocolate, for drizzling", "amount": 7, "unit": "TBSP"}
         ]
     },
     "directions": [

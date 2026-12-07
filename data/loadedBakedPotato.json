@@ -9,9 +9,9 @@
     "ingredients": {
         "Main": [
         {"item": "baked potato", "amount": 4, "unit": ""},
-        {"item": "butter (non dairy is fine too)", "amount": 4, "unit": "TBSP"},
-        {"item": "sour cream or greek yogurt or nondairy option", "amount": 8, "unit": "TBSP"},
-        {"item": "shredded cheddar cheese (no dairy cheese is fine too)", "amount": 10, "unit": "TBSP"},
+        {"item": "butter (non-dairy is fine too)", "amount": 4, "unit": "TBSP"},
+        {"item": "sour cream or greek yogurt or non-dairy option", "amount": 8, "unit": "TBSP"},
+        {"item": "shredded cheddar cheese (non-dairy cheese is fine too)", "amount": 10, "unit": "TBSP"},
         {"item": "chopped green onions", "amount": 1, "unit": "TBSP"},
         {"item": "salt", "amount": 4, "unit": "TSP"},
         {"item": "black pepper", "amount": 4, "unit": "TSP"},
