@@ -1,7 +1,11 @@
 open Recipebook
 
+(** [db] is a lazily opened connection to the SQLite database file [users.db].
+    The database connection is not opened until it is first used. *)
 let db = lazy (Sqlite3.db_open "users.db")
 
+(** [create_tables ()] creates the [user_preferences] and [saved_recipes] tables
+    in [users.db] if they do not already exist. *)
 let create_tables () =
   let users_sql =
     {|
@@ -28,6 +32,8 @@ let create_tables () =
   ignore (Sqlite3.exec (Lazy.force db) users_sql);
   ignore (Sqlite3.exec (Lazy.force db) saved_sql)
 
+(** [user_exists username] is [true] if [username] exists in the
+    [user_preferences] table, and [false] otherwise. *)
 let user_exists username =
   let sql = "SELECT username FROM user_preferences WHERE username = ?;" in
   let stmt = Sqlite3.prepare (Lazy.force db) sql in
@@ -43,6 +49,8 @@ let user_exists username =
   ignore (Sqlite3.finalize stmt);
   result
 
+(** [create_user username] inserts [username] into the [user_preferences] table
+    if that username does not already exist. *)
 let create_user username =
   let sql = "INSERT OR IGNORE INTO user_preferences (username) VALUES (?);" in
   let stmt = Sqlite3.prepare (Lazy.force db) sql in
@@ -51,25 +59,38 @@ let create_user username =
   ignore (Sqlite3.step stmt);
   ignore (Sqlite3.finalize stmt)
 
+(** [get_or_create_user username] ensures that [username] exists in the
+    database. If the user does not already exist, a new user is created. *)
 let get_or_create_user username =
   if not (user_exists username) then create_user username
 
+(** [string_of_flavor flavor] converts [flavor] into the string representation
+    stored in the database. [Some Sweet] becomes ["Sweet"], [Some Savory]
+    becomes ["Savory"], and [None] becomes ["Either"]. *)
 let string_of_flavor = function
   | Some Recipe.Sweet -> "Sweet"
   | Some Recipe.Savory -> "Savory"
   | None -> "Either"
 
+(** [flavor_of_string s] converts the database string [s] into its corresponding
+    flavor option. ["Sweet"] becomes [Some Recipe.Sweet], ["Savory"] becomes
+    [Some Recipe.Savory], and any other string becomes [None]. *)
 let flavor_of_string = function
   | "Sweet" -> Some Recipe.Sweet
   | "Savory" -> Some Recipe.Savory
   | _ -> None
 
+(** [string_of_restriction restriction] converts [restriction] into the
+    lowercase string representation stored in the database. *)
 let string_of_restriction = function
   | Recipe.Kosher -> "kosher"
   | Recipe.Vegan -> "vegan"
   | Recipe.Vegetarian -> "vegetarian"
   | Recipe.Halal -> "halal"
 
+(** [restriction_of_string s] converts the database string [s] into the
+    corresponding [Recipe.restriction] variant. Raises [Failure] if [s] does not
+    represent a known restriction. *)
 let restriction_of_string = function
   | "kosher" -> Recipe.Kosher
   | "vegan" -> Recipe.Vegan
@@ -77,6 +98,8 @@ let restriction_of_string = function
   | "halal" -> Recipe.Halal
   | _ -> failwith "Unknown restriction"
 
+(** [string_of_allergen allergen] converts [allergen] into the lowercase string
+    representation stored in the database. *)
 let string_of_allergen = function
   | Recipe.Gluten -> "gluten"
   | Recipe.Dairy -> "dairy"
@@ -89,6 +112,9 @@ let string_of_allergen = function
   | Recipe.Poultry -> "poultry"
   | Recipe.Soy -> "soy"
 
+(** [allergen_of_string s] converts the database string [s] into the
+    corresponding [Recipe.allergen] variant. Raises [Failure] if [s] does not
+    represent a known allergen. *)
 let allergen_of_string = function
   | "gluten" -> Recipe.Gluten
   | "dairy" -> Recipe.Dairy
@@ -102,6 +128,8 @@ let allergen_of_string = function
   | "soy" -> Recipe.Soy
   | _ -> failwith "Unknown allergen"
 
+(** [string_of_occasion occasion] converts [occasion] into the string
+    representation stored in the database. *)
 let string_of_occasion = function
   | Recipe.Snack -> "snack"
   | Recipe.SideDish -> "side dish"
@@ -111,6 +139,9 @@ let string_of_occasion = function
   | Recipe.Party -> "party"
   | Recipe.Breakfast -> "breakfast"
 
+(** [occasion_of_string s] converts the database string [s] into the
+    corresponding [Recipe.occasion] variant. Raises [Failure] if [s] does not
+    represent a known occasion. *)
 let occasion_of_string = function
   | "snack" -> Recipe.Snack
   | "side dish" -> Recipe.SideDish
@@ -121,9 +152,19 @@ let occasion_of_string = function
   | "breakfast" -> Recipe.Breakfast
   | _ -> failwith "Unknown occasion"
 
+(** [list_to_string lst] joins all strings in [lst] using commas. For example,
+    [["vegan"; "halal"]] becomes ["vegan,halal"]. *)
 let list_to_string lst = String.concat "," lst
+
+(** [string_to_list s] splits the comma-separated string [s] into a list of
+    strings. If [s] is empty, it returns the empty list. *)
 let string_to_list s = if s = "" then [] else String.split_on_char ',' s
 
+(** [save_preferences username answers] stores the preference values from
+    [answers] for [username] in the [user_preferences] table. The stored fields
+    are flavor, restrictions, allergens, time, serving, and occasion. Any
+    previously stored preferences for [username] are replaced by the new values.
+    Requires: [username] already exists in the [user_preferences] table. *)
 let save_preferences username answers =
   let sql =
     {|
@@ -178,6 +219,9 @@ let save_preferences username answers =
   ignore (Sqlite3.step stmt);
   ignore (Sqlite3.finalize stmt)
 
+(** [delete_user username] removes [username] from the database. It first
+    deletes all saved recipes associated with [username], then deletes the
+    user's row from [user_preferences]. *)
 let delete_user username =
   let delete_saved = "DELETE FROM saved_recipes WHERE username = ?;" in
   let stmt1 = Sqlite3.prepare (Lazy.force db) delete_saved in
@@ -191,6 +235,10 @@ let delete_user username =
   ignore (Sqlite3.step stmt2);
   ignore (Sqlite3.finalize stmt2)
 
+(** [load_preferences username] returns [Some answers] reconstructed from the
+    saved preference values for [username]. Returns [None] if the user does not
+    exist, the preference fields have not been fully saved, or the stored row
+    cannot be converted into an [Answers.answers] value. *)
 let load_preferences username =
   let sql =
     {|
@@ -238,6 +286,9 @@ let load_preferences username =
   ignore (Sqlite3.finalize stmt);
   result
 
+(** [save_recipe username recipe_name] saves [recipe_name] for [username] in the
+    [saved_recipes] table. If the same user has already saved the same recipe,
+    the database is unchanged. *)
 let save_recipe username recipe_name =
   let sql =
     "INSERT OR IGNORE INTO saved_recipes (username, recipe_name) VALUES (?, ?);"
@@ -248,6 +299,9 @@ let save_recipe username recipe_name =
   ignore (Sqlite3.step stmt);
   ignore (Sqlite3.finalize stmt)
 
+(** [remove_saved_recipe username recipe_name] removes [recipe_name] from the
+    saved recipes belonging to [username]. If the recipe is not currently saved
+    by that user, the database is unchanged. *)
 let remove_saved_recipe username recipe_name =
   let sql =
     "DELETE FROM saved_recipes WHERE username = ? AND recipe_name = ?;"
@@ -258,6 +312,10 @@ let remove_saved_recipe username recipe_name =
   ignore (Sqlite3.step stmt);
   ignore (Sqlite3.finalize stmt)
 
+(** [load_saved_recipes username] returns a list containing the names of all
+    recipes saved by [username]. The recipes are returned in the order they are
+    read from the database. If [username] has no saved recipes, the result is
+    the empty list. *)
 let load_saved_recipes username =
   let sql = "SELECT recipe_name FROM saved_recipes WHERE username = ?;" in
   let stmt = Sqlite3.prepare (Lazy.force db) sql in

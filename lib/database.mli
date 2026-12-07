@@ -29,5 +29,14 @@ val load_preferences : string -> Answers.answers option
     [username], or [None] if no saved preferences exist. *)
 
 val save_recipe : string -> string -> unit
+(** [save_recipe username recipe_name] saves [recipe_name] for [username]. If
+    that recipe is already saved by the user, the database is unchanged. *)
+
 val remove_saved_recipe : string -> string -> unit
+(** [remove_saved_recipe username recipe_name] removes [recipe_name] from
+    [username]'s saved recipes. If the recipe is not currently saved, the
+    database is unchanged. *)
+
 val load_saved_recipes : string -> string list
+(** [load_saved_recipes username] returns the names of all recipes saved by
+    [username]. If the user has no saved recipes, it returns the empty list. *)

@@ -3,6 +3,8 @@ open Recipebook
 (** Prints a row of 52 dashes. It's a divider so the screen looks tidy. *)
 let line () = print_endline (String.make 52 '-')
 
+(** [welcome ()] prints the welcome message and divider lines for the terminal
+    interface. *)
 let welcome () =
   line ();
   print_endline "  Welcome to your personalized recipe book!";
@@ -82,6 +84,9 @@ let rec ask_multi q options =
         ask_multi q options
       end
 
+(** [ask_restart ()] asks whether the user wants to start over. Returns [true]
+    for "y" or "yes" and [false] for "n", "no", or end of input. Invalid input
+    causes the question to be asked again. *)
 let rec ask_restart () =
   print_string "Start over? (y/n): ";
   flush stdout;
@@ -95,6 +100,9 @@ let rec ask_restart () =
           print_endline "Please type y or n.";
           ask_restart ())
 
+(** [ask_yes_no prompt] displays [prompt] and asks for a yes-or-no response.
+    Returns [true] for "y" or "yes" and [false] for "n", "no", or end of input.
+    Invalid input causes the prompt to be asked again. *)
 let rec ask_yes_no prompt =
   print_string prompt;
   flush stdout;
@@ -108,6 +116,9 @@ let rec ask_yes_no prompt =
           print_endline "Please type y or n.";
           ask_yes_no prompt)
 
+(** [get_username ()] asks the user for a username, ensures that the user exists
+    in the database, and returns the username. Exits the program if input ends.
+*)
 let get_username () =
   print_string "Enter username: ";
   flush stdout;
@@ -117,6 +128,10 @@ let get_username () =
       Database.get_or_create_user username;
       username
 
+(** [collect_answers username] asks the user all preference questions and
+    constructs an [Answers.answers] value. If the user chooses to save the
+    answers, they are stored in the database for [username]. Returns the
+    collected answers. *)
 let collect_answers username =
   let allergens = ask_multi Questions.allergens_q Answers.allergens_options in
   let flavor = ask_single Questions.flavor_q Answers.flavor_options in
@@ -135,6 +150,9 @@ let collect_answers username =
 
   answers
 
+(** [delete_account username] asks the user to confirm deletion of [username].
+    If confirmed, removes the user's account and saved data from the database
+    and returns [true]. Otherwise returns [false]. *)
 let delete_account username =
   if
     ask_yes_no
@@ -146,6 +164,9 @@ let delete_account username =
     true)
   else false
 
+(** [final_answers ()] initializes the database tables, asks for a username, and
+    returns the answers that should be used. If saved preferences exist, the
+    user may choose to reuse them; otherwise new answers are collected. *)
 let final_answers () =
   Database.create_tables ();
 
@@ -170,6 +191,9 @@ let show_recipe_names rs =
         rs);
   line ()
 
+(** [show_scored_recipes scored] prints the recipes in [scored] in ranked order,
+    including each recipe's score and score explanation. If [scored] is empty,
+    prints a message saying that no recipes matched. *)
 let show_scored_recipes scored =
   print_newline ();
   line ();
