@@ -3,7 +3,7 @@
 <h2><img src="public/images/logo.png" alt="Dishcovery logo" height="40" align="absmiddle"> Dishcovery</h2>
 
 Dishcovery is a recipe recommender website featuring 81 different recipes where it recommends 6 recipes based off a questionaire on allergies, dietary restrictions, occasions, cooking time, and amount of servings. 
-Users can scale servings, save recipes and view each recipes in detail on the web page
+Users can scale servings, save recipes and view each recipes in detail on the web page.
 
 ## Team Members
 
@@ -65,5 +65,5 @@ kill %1
 If you run the backend normally in its own terminal, use Ctrl+C to stop it.
 
 ## Credit
-Recipes that are pulled from the web are cited with a url link under the tag `source`
-AI usage is detailed in MS3 Report 
+Recipes that are pulled from the web are cited with a url link under the tag `source`.
+AI usage is detailed in MS3 Report.
