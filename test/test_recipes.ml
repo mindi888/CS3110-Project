@@ -78,6 +78,8 @@ let testMac =
 
 let ing item amount unit = { Recipe.item; amount; unit }
 
+(**[ing_eq a b] checks that the ingredient object is equal. Amount error is less
+   than < 1e-6*)
 let ing_eq (a : Recipe.ingredient) (b : Recipe.ingredient) =
   a.item = b.item && a.unit = b.unit && Float.abs (a.amount -. b.amount) < 1e-6
 
@@ -98,12 +100,41 @@ let testConversion =
     ( "smallest value is not 0 for eggs" >:: fun _ ->
       assert_equal ~cmp:ing_eq (ing "egg" 1. "")
         (Recipe.scale (ing "egg" 1. "") 0.5) );
-    ( "make sure that the scaled amount is not 0" >:: fun _ ->
+    ( "scaled amount is not 0" >:: fun _ ->
       assert_equal ~cmp:ing_eq (ing "salt" 0.0625 "Cup")
         (Recipe.scale (ing "salt" 1. "Cup") (1. /. 24.)) );
     ( "increase with a repeating fraction" >:: fun _ ->
       assert_equal ~cmp:ing_eq (ing "salt" 1.5 "Cup")
         (Recipe.scale (ing "salt" 1. "Cup") (35. /. 24.)) );
+    ( "Oz is rounded to 2 decimal places" >:: fun _ ->
+      assert_equal ~cmp:ing_eq
+        (ing "chocolate" 0.38 "Oz")
+        (Recipe.scale (ing "chocolate" 3. "Oz") (1. /. 8.)) );
+    ( "lbs scaled by 1/24, should have smallest value 0.125" >:: fun _ ->
+      assert_equal ~cmp:ing_eq
+        (ing "chocolate" 0.125 "lbs")
+        (Recipe.scale (ing "chocolate" 1. "lbs") (1. /. 24.)) );
+    ( "Cloves round to a whole number" >:: fun _ ->
+      assert_equal ~cmp:ing_eq (ing "garlic" 2. "Cloves")
+        (Recipe.scale (ing "garlic" 3. "Cloves") 0.5) );
+    ( "Box never go below 1" >:: fun _ ->
+      assert_equal ~cmp:ing_eq (ing "pasta" 1. "Box")
+        (Recipe.scale (ing "pasta" 1. "Box") 0.5) );
+    ( "Change in 1/3 gives decimal 0.33" >:: fun _ ->
+      assert_equal ~cmp:ing_eq (ing "sugar" 0.33 "Cup")
+        (Recipe.scale (ing "sugar" 1. "Cup") (1. /. 3.)) );
+    ( "Change in 2/3 gives decimal 0.66" >:: fun _ ->
+      assert_equal ~cmp:ing_eq (ing "sugar" 0.66 "Cup")
+        (Recipe.scale (ing "sugar" 2. "Cup") (1. /. 3.)) );
+    ( "whole part stays the same but fraction is correctly rounded" >:: fun _ ->
+      assert_equal ~cmp:ing_eq (ing "flour" 1.66 "Cup")
+        (Recipe.scale (ing "flour" 1. "Cup") (5. /. 3.)) );
+    ( "fraction close to 1 rounds up to next whole" >:: fun _ ->
+      assert_equal ~cmp:ing_eq (ing "flour" 2. "Cup")
+        (Recipe.scale (ing "flour" 1. "Cup") 1.9) );
+    ( "scaling by 1 changes nothing" >:: fun _ ->
+      assert_equal ~cmp:ing_eq (ing "vanilla" 1.5 "TSP")
+        (Recipe.scale (ing "vanilla" 1.5 "TSP") 1.) );
   ]
 
 let tests = "test suite" >::: testMatcha @ testMac @ testConversion
