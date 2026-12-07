@@ -1,0 +1,43 @@
+{
+    "name": "Crispy Rice Spicy Salmon",
+    "flavor": "savory",
+    "allergens": ["fish", "eggs", "soy", "gluten", "sesame"],
+    "restrictions": ["halal", "kosher"],
+    "occasions": ["snack", "party", "dinner"],
+    "cooking_time_min": 100,
+    "servings": 7,
+    "ingredients": {
+        "Crispy Rice": [
+            {"item": "cooked sushi rice", "amount": 2.5, "unit": "Cup"},
+            {"item": "kosher salt", "amount": 0.5, "unit": "TSP"},
+            {"item": "rice vinegar", "amount": 2, "unit": "TBSP"},
+            {"item": "sugar", "amount": 1, "unit": "TBSP"},
+            {"item": "oil, for frying", "amount": 2, "unit": "Cup"}
+        ],
+        "Spicy Salmon": [
+            {"item": "sushi-grade salmon", "amount": 8, "unit": "Oz"},
+            {"item": "Kewpie mayonnaise", "amount": 2, "unit": "TBSP"},
+            {"item": "green onions, sliced", "amount": 2, "unit": "TBSP"},
+            {"item": "lime juice", "amount": 2, "unit": "TSP"},
+            {"item": "sriracha", "amount": 1, "unit": "TBSP"},
+            {"item": "toasted sesame oil", "amount": 1, "unit": "TSP"},
+            {"item": "low-sodium soy sauce", "amount": 1, "unit": "TSP"}
+        ],
+        "Optional": [
+            {"item": "avocado, mashed", "amount": 1, "unit": ""},
+            {"item": "wasabi paste", "amount": 1, "unit": "TSP"},
+            {"item": "jalapeño (sliced)", "amount": 1, "unit": ""},
+            {"item": "toasted sesame seeds", "amount": 1, "unit": "TBSP"}
+        ]
+    },
+    "directions": [
+        "Heat the salt, rice vinegar, and sugar until dissolved in a small pan and mix into the cooked rice",
+        "Press the rice evenly into a plastic-lined 9x5 loaf pan, cover, and chill at least 1 hour",
+        "Finely dice the salmon and mix with the mayo, lime juice, sriracha, sesame oil, soy sauce, and green onions until full coated. Refrigerate",
+        "Cut the chilled rice into 15 pieces with a wet knife",
+        "Fry the rice pieces in oil in a nonstick pan, 3 to 4 minutes per side, until golden. Drain on paper towels",
+        "(Optional) Mash the avocado with the wasabi and a pinch of salt and spread on each rice cake",
+        "Top each rice cake with a spoonful of spicy salmon and garnish as desired"
+    ],
+    "source": "https://www.littlespicejar.com/crispy-rice-spicy-salmon/"
+}

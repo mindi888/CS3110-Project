@@ -31,15 +31,14 @@ val ask_restart : unit -> bool
     no. It keeps asking until the user types y or n. *)
 
 val format_amount : Recipe.ingredient -> float -> string
-(** [format_amount ing s] is [ing]'s amount and unit after [Recipe.scale ing s],
-    written the way a recipe would, e.g. ["1½ cups"] or ["2"]. Amounts not close
-    to an eighth or a third use two significant digits. *)
+(** [format_amount ing s] is [ing]'s amount and unit writen into a fraction
+    after it is been scaled by [s]. *)
 
 val ingredient_groups :
   Recipe.recipe -> int -> (string * (string * string) list) list
 (** [ingredient_groups r n] is each ingredient section of [r] scaled from
-    [Recipe.servings r] to [n] servings, as [(title, [(amount, item)])], e.g.
-    [[("Sauce", [("1½ cups", "flour"); ("2", "eggs")])]]. *)
+    [Recipe.servings r] to [n] servings, as [(group, [(ammount "unit", item)])]
+*)
 
 val site_name : string -> string
 (** [site_name url] is the website in [url] without "https://", "http://" or

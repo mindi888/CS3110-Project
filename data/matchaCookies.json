@@ -7,16 +7,16 @@
     "cooking_time_min": 35,
     "servings": 24, 
     "ingredients": {
-        "dry": [{ "item": "all purpose flour", "amount": 1.33, "unit": "Cup" },
+        "Dry": [{ "item": "all purpose flour", "amount": 1.33, "unit": "Cup" },
         { "item": "matcha powder", "amount": 1.25, "unit": "TBSP" },
         { "item": "baking soda", "amount": 0.5, "unit": "TSP" },
         { "item": "salt", "amount": 0.5, "unit": "TSP" }],
-        "wet" : [ { "item": "butter", "amount": 8, "unit": "TBSP" },
+        "Wet" : [ { "item": "unsalted butter", "amount": 8, "unit": "TBSP" },
         { "item": "brown sugar", "amount": 0.25, "unit": "Cup" },
         { "item": "white sugar", "amount": 0.33, "unit": "Cup" },
         { "item": "egg", "amount": 1, "unit": "" },
         { "item": "Vanilla Extract", "amount": 1, "unit": "TSP" }],
-        "optional topping": [
+        "Optional Topping": [
              { "item": "White Chocolate Chips", "amount": 0.5, "unit": "Cup"},
              { "item": "Dark Chocolate Chips", "amount": 0.5, "unit": "Cup"}
         ]

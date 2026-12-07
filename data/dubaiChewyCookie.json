@@ -1,0 +1,38 @@
+{
+    "name": "Dubai Chewy Cookie",
+    "flavor": "sweet",
+    "allergens": ["gluten", "dairy", "nuts", "sesame"],
+    "restrictions": [],
+    "occasions": ["dessert", "snack", "party"],
+    "cooking_time_min": 40,
+    "servings": 7,
+    "ingredients": {
+        "Filling": [
+            {"item": "kadayif (shredded phyllo), chopped", "amount": 1.25, "unit": "Cup"},
+            {"item": "pistachio cream", "amount": 0.5, "unit": "Cup"},
+            {"item": "tahini", "amount": 1, "unit": "TBSP"},
+            {"item": "unsalted butter", "amount": 1.5, "unit": "TBSP"},
+            {"item": "salt, pinch", "amount": 0, "unit": ""}
+        ],
+        "Chocolate Shell": [
+            {"item": "marshmallows", "amount": 4, "unit": "Cup"},
+            {"item": "cocoa powder, plus extra for dusting", "amount": 2, "unit": "TBSP"},
+            {"item": "unsalted butter", "amount": 2.5, "unit": "TBSP"},
+            {"item": "neutral oil", "amount": 3, "unit": "TBSP"}
+        ],
+        "Optional": [
+            {"item": "milk powder", "amount": 1, "unit": "TBSP"}
+        ]
+    },
+    "directions": [
+        "Melt 1.5 TBSP butter in a non-stick pan over low heat and toast the kadayif until deep golden and crunchy. Set aside to cool",
+        "Mix the toasted kadayif with the pistachio cream, tahini, and a pinch of salt",
+        "Scoop the filling and shape into balls. Place on a parchment-lined sheet and freeze until firm, about 20 minutes",
+        "Melt the remaining butter and the marshmallows in a non-stick pan over low heat, constantly stirring",
+        "When the marshmallows soften, stir in the cocoa powder and milk powder (optional) until smooth",
+        "Pour the mixture onto parchment or a lightly oiled board (~2 TBSP)",
+        "With oiled hands (~1 TBSP), divide it into equal pieces and press each into a flat round",
+        "Wrap each round around a frozen filling ball and pinch closed. Dust generously with cocoa powder"
+    ],
+    "source": "https://iamafoodblog.com/dubai-chewy-cookie/"
+}

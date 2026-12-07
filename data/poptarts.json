@@ -2,30 +2,30 @@
   "name": "Frosted Brown Sugar Cinnamon Pop Tarts",
   "flavor": "sweet",
   "allergens": ["dairy", "gluten", "eggs"],
-  "restrictions": ["vegetarian"],
+  "restrictions": ["vegetarian", "kosher", "halal"],
   "occasions": ["breakfast", "snack", "dessert"],
   "cooking_time_min": 210,
   "servings": 9,
   "ingredients": {
     "Pastry": [
-      { "item": "all-purpose flour, plus more as needed", "amount": 2.5, "unit": "Cup" },
-      { "item": "granulated sugar", "amount": 2, "unit": "tsp" },
-      { "item": "salt", "amount": 1, "unit": "tsp" },
-      { "item": "unsalted butter, chilled and cubed", "amount": 1, "unit": "Cup" },
-      { "item": "ice water, plus more as needed", "amount": 0.5, "unit": "Cup" }
+      { "item": "all-purpose flour", "amount": 2.5, "unit": "Cup" },
+      { "item": "granulated sugar", "amount": 2, "unit": "TSP" },
+      { "item": "salt", "amount": 1, "unit": "TSP" },
+      { "item": "unsalted butter (chilled)", "amount": 1, "unit": "Cup" },
+      { "item": "ice water", "amount": 0.5, "unit": "Cup" }
     ],
     "Filling": [
       { "item": "packed brown sugar", "amount": 0.5, "unit": "Cup" },
-      { "item": "ground cinnamon", "amount": 2, "unit": "tsp" },
+      { "item": "ground cinnamon", "amount": 2, "unit": "TSP" },
       { "item": "all-purpose flour", "amount": 1, "unit": "TBSP" },
       { "item": "large egg", "amount": 1, "unit": "" },
-      { "item": "milk", "amount": 2, "unit": "tsp" }
+      { "item": "milk", "amount": 2, "unit": "TSP" }
     ],
     "Glaze": [
       { "item": "confectioners' sugar", "amount": 0.75, "unit": "Cup" },
-      { "item": "milk, plus more as needed", "amount": 1, "unit": "TBSP" },
-      { "item": "ground cinnamon", "amount": 0.5, "unit": "tsp" },
-      { "item": "vanilla extract", "amount": 0.25, "unit": "tsp" }
+      { "item": "milk", "amount": 1, "unit": "TBSP" },
+      { "item": "ground cinnamon", "amount": 0.5, "unit": "TSP" },
+      { "item": "vanilla extract", "amount": 0.25, "unit": "TSP" }
     ]
   },
   "directions": [

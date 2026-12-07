@@ -1,0 +1,48 @@
+{
+    "name": "Fish Tacos",
+    "flavor": "savory",
+    "allergens": ["fish", "dairy", "eggs"],
+    "restrictions": ["halal", "kosher"],
+    "occasions": ["dinner", "lunch", "party"],
+    "cooking_time_min": 55,
+    "servings": 24,
+    "ingredients": {
+        "Fish": [
+            {"item": "small corn tortillas", "amount": 24, "unit": ""},
+            {"item": "tilapia", "amount": 1.5, "unit": "lbs"},
+            {"item": "ground cumin", "amount": 0.5, "unit": "TSP"},
+            {"item": "cayenne pepper", "amount": 0.5, "unit": "TSP"},
+            {"item": "salt", "amount": 1, "unit": "TSP"},
+            {"item": "black pepper", "amount": 0.25, "unit": "TSP"},
+            {"item": "olive oil", "amount": 1, "unit": "TBSP"},
+            {"item": "unsalted butter", "amount": 1, "unit": "TBSP"}
+        ],
+        "Toppings": [
+            {"item": "small purple cabbage, shredded", "amount": 0.5, "unit": ""},
+            {"item": "avocados, sliced", "amount": 2, "unit": ""},
+            {"item": "red onion, diced", "amount": 0.5, "unit": ""},
+            {"item": "cilantro, bunch", "amount": 0.5, "unit": ""},
+            {"item": "cotija cheese, grated", "amount": 1, "unit": "Cup"},
+            {"item": "lime, cut into wedges", "amount": 1, "unit": ""}
+        ],
+        "Sauce": [
+            {"item": "sour cream", "amount": 0.5, "unit": "Cup"},
+            {"item": "mayonnaise", "amount": 0.33, "unit": "Cup"},
+            {"item": "lime juice", "amount": 2, "unit": "TBSP"},
+            {"item": "garlic powder", "amount": 1, "unit": "TSP"},
+            {"item": "sriracha", "amount": 1, "unit": "TSP"}
+        ],
+        "Optional": [
+            {"item": "Roma tomatoes, diced", "amount": 2, "unit": ""}
+        ]
+    },
+    "directions": [
+        "Preheat oven to 375° F and line a baking sheet with parchment",
+        "Mix the cumin, cayenne, salt, and pepper and sprinkle over both sides of the fish",
+        "Drizzle the fish with olive oil, dot with butter, and bake 20 to 25 minutes",
+        "Whisk the sour cream, mayo, lime juice, garlic powder, and sriracha until smooth",
+        "Toast the tortillas in a dry skillet over medium-high heat",
+        "Fill each tortilla with fish and toppings, sprinkle with cotija, drizzle with sauce, and serve with lime wedges"
+    ],
+    "source": "https://natashaskitchen.com/fish-tacos-recipe/"
+}

@@ -1,0 +1,29 @@
+{
+    "name": "Mashed Potatoes",
+    "flavor": "savory",
+    "allergens": ["dairy"],
+    "restrictions": ["vegetarian", "halal", "kosher"],
+    "occasions": ["dinner", "side dish", "party"],
+    "cooking_time_min": 35,
+    "servings": 10,
+    "ingredients": {
+        "Main": [
+            {"item": "russet or Yukon gold potatoes", "amount": 4, "unit": "lbs"},
+            {"item": "salted butter, melted", "amount": 0.33, "unit": "Cup"},
+            {"item": "milk or cream", "amount": 1, "unit": "Cup"},
+            {"item": "salt, to taste", "amount": 0, "unit": ""},
+            {"item": "black pepper, to taste", "amount": 0, "unit": ""}
+        ],
+        "Optional": [
+            {"item": "garlic", "amount": 3, "unit": "Cloves"}
+        ]
+    },
+    "directions": [
+        "Peel and quarter the potatoes and put them in a pot of cold salted water with the garlic (optional)",
+        "Bring to a boil and cook uncovered about 15 minutes until fork-tender. Drain well",
+        "Warm the milk, hot to the touch",
+        "Add the butter to the potatoes and mash, slowly pouring in the warm milk until smooth",
+        "Season with salt and pepper and serve hot"
+    ],
+    "source": "https://www.spendwithpennies.com/how-to-make-mashed-potatoes/"
+}

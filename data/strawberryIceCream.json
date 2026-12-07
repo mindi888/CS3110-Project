@@ -2,8 +2,8 @@
   "name": "Strawberry Ice Cream",
   "flavor": "sweet",
   "allergens": ["dairy"],
-  "restrictions": ["vegetarian"],
-  "occasions": ["snack", "dessert"],
+  "restrictions": ["vegetarian", "kosher"],
+  "occasions": ["snack", "dessert", "party"],
   "cooking_time_min": 40,
   "servings": 12,
   "ingredients": {
@@ -12,8 +12,8 @@
       { "item": "sugar, divided", "amount": 1, "unit": "Cup" },
       { "item": "heavy cream", "amount": 2, "unit": "Cup" },
       { "item": "whole milk", "amount": 1, "unit": "Cup" },
-      { "item": "vanilla extract", "amount": 0.5, "unit": "tsp" },
-      { "item": "salt", "amount": 1, "unit": "dash" }
+      { "item": "vanilla extract", "amount": 0.5, "unit": "TSP" },
+      { "item": "salt", "amount": 0.0625, "unit": "TSP" }
     ]
   },
   "directions": [

@@ -7,7 +7,7 @@
     "eggs"
   ],
   "restrictions": [
-    "vegetarian"
+    "vegetarian", "kosher"
   ],
   "occasions": [
     "snack",
@@ -18,30 +18,32 @@
   "ingredients": {
     "Cookies": [
       { "item": "all-purpose flour", "amount": 2.25, "unit": "Cup" },
-      { "item": "baking powder", "amount": 0.5, "unit": "tsp" },
-      { "item": "baking soda", "amount": 0.25, "unit": "tsp" },
+      { "item": "baking powder", "amount": 0.5, "unit": "TSP" },
+      { "item": "baking soda", "amount": 0.25, "unit": "TSP" },
       { "item": "cornstarch", "amount": 1, "unit": "TBSP" },
-      { "item": "salt", "amount": 0.5, "unit": "tsp" },
-      { "item": "unsalted butter, room temperature", "amount": 0.5, "unit": "Cup" },
+      { "item": "salt", "amount": 0.5, "unit": "TSP" },
+      { "item": "unsalted butter", "amount": 0.5, "unit": "Cup" },
       { "item": "granulated sugar", "amount": 1,  "unit": "Cup" },
-      { "item": "egg, room temperature", "amount": 1, "unit": "" },
-      { "item": "sour cream, room temperature", "amount": 0.25, "unit": "Cup" },
-      { "item": "vanilla extract", "amount": 1.5, "unit": "tsp" },
-      { "item": "almond extract (optional)", "amount": 0.25, "unit": "tsp" }
+      { "item": "egg", "amount": 1, "unit": "" },
+      { "item": "sour cream", "amount": 0.25, "unit": "Cup" },
+      { "item": "vanilla extract", "amount": 1.5, "unit": "TSP" },
+      { "item": "almond extract (optional)", "amount": 0.25, "unit": "TSP" }
     ],
     "Buttercream": [
-      { "item": "butter, room temperature", "amount": 0.5, "unit": "Cup" },
+      { "item": "unsalted butter", "amount": 0.5, "unit": "Cup" },
       { "item": "powdered sugar", "amount": 2, "unit": "Cup" },
-      { "item": "vanilla extract", "amount": 1, "unit": "tsp" },
-      { "item": "milk, plus more if needed", "amount": 2, "unit": "TBSP" },
-      { "item": "food coloring (optional)", "amount": 0, "unit": "" },
-      { "item": "sprinkles (optional)", "amount": 0, "unit": "" }
+      { "item": "vanilla extract", "amount": 1, "unit": "TSP" },
+      { "item": "milk, plus more if needed", "amount": 2, "unit": "TBSP" }],
+    "Optional" : [
+      { "item": "food coloring", "amount": 0.0625, "unit": "TSP" },
+      { "item": "sprinkles", "amount": 5, "unit": "TBSP" }
     ]
   },
   "directions": [
+    "Make sure that butter is softened, not completely melted",
     "Whisk the flour, baking powder, baking soda, cornstarch, and salt together in a bowl.",
     "Cream the butter and granulated sugar until light and fluffy, then mix in the egg, vanilla, almond extract if using, and sour cream.",
-    "Mix the dry ingredients into the wet ingredients just until a dough forms. Shape into a disk, cover, and chill for 1 hour.",
+    "Mix the flour mixture into the butter-sugar mixture just until a dough forms. Shape into a disk, cover, and chill for 1 hour.",
     "Preheat the oven to 375°F. Roll the dough out, cut it into round cookies, and place them on parchment-lined baking sheets.",
     "Bake for about 8 to 9 minutes, then let the cookies cool completely.",
     "Beat the butter for the frosting, then mix in powdered sugar, vanilla, and milk until smooth. Add food coloring if desired.",

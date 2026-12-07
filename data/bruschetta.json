@@ -1,0 +1,34 @@
+{
+    "name": "Balsamic Bruschetta",
+    "flavor": "savory",
+    "allergens": ["gluten", "dairy"],
+    "restrictions": ["vegetarian", "halal", "kosher"],
+    "occasions": ["party", "snack", "side dish"],
+    "cooking_time_min": 20,
+    "servings": 8,
+    "ingredients": {
+        "Bread": [
+            {"item": "French bread loaf, sliced 1/4 inch", "amount": 1, "unit": ""},
+            {"item": "extra-virgin olive oil", "amount": 1, "unit": "TBSP"}
+        ],
+        "Topping": [
+            {"item": "Roma tomatoes, diced", "amount": 8, "unit": ""},
+            {"item": "fresh basil, chopped", "amount": 0.33, "unit": "Cup"},
+            {"item": "fresh mozzarella", "amount": 1, "unit": "Oz"},
+            {"item": "garlic, minced", "amount": 2, "unit": "Cloves"},
+            {"item": "balsamic vinegar", "amount": 1, "unit": "TBSP"},
+            {"item": "extra-virgin olive oil", "amount": 2, "unit": "TSP"},
+            {"item": "kosher salt", "amount": 0.25, "unit": "TSP"},
+            {"item": "black pepper", "amount": 0.25, "unit": "TSP"}
+        ]
+    },
+    "directions": [
+        "Preheat oven to 400° F",
+        "Brush the bread slices on both sides with olive oil and toast on a baking sheet 5 to 10 minutes, flipping halfway",
+        "Toss the tomatoes, basil and garlic in a bowl",
+        "Mix in the balsamic vinegar, remaining olive oil, salt, and pepper",
+        "Place a slice of fresh mozzarella onto the toasted bread",
+        "Spoon the tomato mixture onto cheese and serve right away"
+    ],
+    "source": "https://www.allrecipes.com/recipe/54165/balsamic-bruschetta/"
+}

@@ -1,0 +1,37 @@
+{
+    "name": "Greek Salad",
+    "flavor": "savory",
+    "allergens": ["dairy"],
+    "restrictions": ["vegetarian", "halal", "kosher"],
+    "occasions": ["lunch", "side dish"],
+    "cooking_time_min": 15,
+    "servings": 4,
+    "ingredients": {
+        "Dressing": [
+            {"item": "extra-virgin olive oil", "amount": 0.25, "unit": "Cup"},
+            {"item": "red wine vinegar", "amount": 3, "unit": "TBSP"},
+            {"item": "garlic, minced", "amount": 1, "unit": "Cloves"},
+            {"item": "dried oregano", "amount": 0.5, "unit": "TSP"},
+            {"item": "Dijon mustard", "amount": 0.25, "unit": "TSP"},
+            {"item": "sea salt", "amount": 0.25, "unit": "TSP"},
+            {"item": "black pepper", "amount": 1, "unit": "TSP"}
+        ],
+        "Salad": [
+            {"item": "English cucumber", "amount": 1, "unit": ""},
+            {"item": "green bell pepper", "amount": 1, "unit": ""},
+            {"item": "cherry tomatoes", "amount": 2, "unit": "Cup"},
+            {"item": "feta cheese", "amount": 5, "unit": "Oz"},
+            {"item": "red onion", "amount": 0.33, "unit": "Cup"},
+            {"item": "pitted Kalamata olives", "amount": 0.33, "unit": "Cup"},
+            {"item": "fresh mint leaves", "amount": 0.33, "unit": "Cup"}
+        ]
+    },
+    "directions": [
+        "Whisk the olive oil, vinegar, garlic, oregano, mustard, salt, and pepper together",
+        "Chop all salad ingredients into bite size pieces",
+        "Arrange the cucumber, bell pepper, tomatoes, feta, red onion, and olives on a platter",
+        "Drizzle with the dressing and toss gently",
+        "Sprinkle with oregano, top with mint, season to taste, and serve"
+    ],
+    "source": "https://www.loveandlemons.com/greek-salad/"
+}

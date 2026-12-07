@@ -1,0 +1,38 @@
+{
+    "name": "Crab Rangoons",
+    "flavor": "savory",
+    "allergens": ["shellfish", "fish", "dairy", "gluten", "eggs", "soy", "sesame"],
+    "restrictions": ["halal"],
+    "occasions": ["snack", "party", "side dish"],
+    "cooking_time_min": 40,
+    "servings": 25,
+    "ingredients": {
+        "Filling": [
+            {"item": "imitation crab sticks or crab claw meat", "amount": 6, "unit": "Oz"},
+            {"item": "cream cheese", "amount": 8, "unit": "Oz"},
+            {"item": "garlic, grated", "amount": 1, "unit": "Cloves"},
+            {"item": "scallions, finely chopped", "amount": 2, "unit": "TBSP"},
+            {"item": "light soy sauce", "amount": 2, "unit": "TSP"},
+            {"item": "toasted sesame oil", "amount": 1, "unit": "TSP"},
+            {"item": "sugar", "amount": 0.5, "unit": "TSP"},
+            {"item": "garlic powder", "amount": 0.5, "unit": "TSP"}
+        ],
+        "Wrapping": [
+            {"item": "square wonton wrappers", "amount": 12, "unit": "Oz"},
+            {"item": "cooking spray or neutral oil, for frying", "amount": 0, "unit": ""}
+        ],
+        "Optional": [
+            {"item": "MSG", "amount": 0.5, "unit": "TSP"}
+        ]
+    },
+    "directions": [
+        "Squeeze excess liquid from the crab (or drain crab meat and check for shells), chop into 1/2 inch chunks, and shred with two forks",
+        "Mix the crab with the softened cream cheese, garlic, scallions, soy sauce, sugar, sesame oil, garlic powder, and MSG (optional) until well combined",
+        "Place a scant tablespoon of filling in the center of a wonton wrapper and wet all four edges with water",
+        "Fold in half into a triangle, press out the air, and seal. Fold the two opposite corners into the center and pinch together",
+        "Air fry: heat the air fryer to 330° F, spray the basket and rangoons, and cook in a single layer for 3 to 4 minutes until golden",
+        "Deep fry: heat 2 to 3 cups of oil to 350° F and fry 2 to 4 at a time for about 2 minutes until light golden. Drain on a rack or paper towels",
+        "Serve hot with sweet chili sauce"
+    ],
+    "source": "https://www.reddit.com/r/recipes/s/NL3fnpW3hB"
+}
