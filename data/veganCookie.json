@@ -6,7 +6,7 @@
     "cooking_time_min": 90,
     "servings": 9, 
     "ingredients": {
-        "dough": [{ "item": "vegan butter", "amount": 0.5, "unit": "Cup" }, 
+        "Dough": [{ "item": "vegan butter", "amount": 0.5, "unit": "Cup" }, 
         { "item": "cane sugar", "amount": 0.66, "unit": "Cup" },
         { "item": "lemon zest", "amount": 2.5, "unit": "TSP" },
         { "item": "ground flaxseed", "amount": 1, "unit": "TBSP" },
@@ -15,7 +15,7 @@
         { "item": "all purpose flour", "amount": 1, "unit": "Cup" },
         { "item": "salt", "amount": 0.25, "unit": "TSP" },
         { "item": "baking powder", "amount": 0.5, "unit": "TSP" }],
-        "mix-ins": [{ "item": "FROZEN chopped raspberries", "amount": 6, "unit": "TBSP" }]
+        "Mix-ins": [{ "item": "FROZEN chopped raspberries", "amount": 6, "unit": "TBSP" }]
     },
     "directions":
     ["Mix flaxseed and water and set aside for at least 5 min until thickened",

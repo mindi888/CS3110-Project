@@ -6,7 +6,7 @@
     "cooking_time_min": 35,
     "servings":6, 
     "ingredients": {
-        "main": [{ "item": "silken tofu", "amount": 16, "unit": "Oz" },
+        "Main": [{ "item": "silken tofu", "amount": 16, "unit": "Oz" },
         { "item": "ground Sichuan peppercorns", "amount": 1.5, "unit": "TBSP" },
         { "item": "green onions", "amount": 2, "unit": "" },
         { "item": "garlic cloves", "amount": 3, "unit": "" },

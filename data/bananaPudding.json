@@ -15,7 +15,7 @@
         ],
         "Layers": [
             {"item": "sliced ripe bananas", "amount": 4, "unit": "Cup"},
-            {"item": "Nilla Wafers", "amount": 1, "unit": "box"}
+            {"item": "Nilla Wafers", "amount": 1, "unit": "Box"}
         ]
     },
     "directions": [

@@ -11,14 +11,14 @@
             {"item": "sugar", "amount": 0.25, "unit": "Cup"},
             {"item": "salt", "amount": 0.5, "unit": "TSP"},
             {"item": "milk", "amount": 0.75, "unit": "Cup"},
-            {"item": "butter", "amount": 3, "unit": "TBSP"},
+            {"item": "unsalted butter", "amount": 3, "unit": "TBSP"},
             {"item": "yeast", "amount": 2.25, "unit": "TSP"},
             {"item": "egg", "amount": 1, "unit": ""}
         ],
         "Filling":[
             {"item": "brown sugar", "amount": 0.33, "unit": "Cup"},
             {"item": "cinnamon", "amount": 1, "unit": "TBSP"},
-            {"item": "butter", "amount": 3, "unit": "TBSP"}
+            {"item": "unsalted butter", "amount": 3, "unit": "TBSP"}
         ],
         "Frosting":[
             {"item": "cream cheese", "amount": 4, "unit": "Oz"},

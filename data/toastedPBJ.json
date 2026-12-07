@@ -9,7 +9,7 @@
     "ingredients": {
         "Sandwich": [
             {"item": "bread slices", "amount": 2, "unit": ""},
-            {"item": "butter, softened", "amount": 2, "unit": "TSP"},
+            {"item": "unsalted butter, softened", "amount": 2, "unit": "TSP"},
             {"item": "peanut butter", "amount": 4, "unit": "TBSP"},
             {"item": "jam", "amount": 4, "unit": "TBSP"}
         ]

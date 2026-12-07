@@ -18,7 +18,7 @@
         ],
         "Buffalo Sauce": [
             {"item": "hot sauce", "amount": 0.5, "unit": "Cup"},
-            {"item": "butter or non-dairy butter", "amount": 2, "unit": "TBSP"},
+            {"item": "unsalted butter or non-dairy butter", "amount": 2, "unit": "TBSP"},
             {"item": "lemon juice", "amount": 0.5, "unit": "TBSP"}
         ]
     },

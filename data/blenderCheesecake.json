@@ -6,7 +6,7 @@
     "cooking_time_min": 60,
     "servings": 4, 
     "ingredients": {
-        "all" : [
+        "All" : [
             {"item": "Cream cheese", "amount": 1.33, "unit": "Cup"},
             {"item": "eggs", "amount": 2, "unit": ""},
             {"item": "heavy cream", "amount": 0.75, "unit": "Cup"},

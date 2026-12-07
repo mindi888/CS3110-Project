@@ -19,7 +19,7 @@
             {"item": "chicken thighs (bite-size pieces)", "amount": 1.5, "unit": "lbs"}
         ],
         "Curry": [
-            {"item": "ghee or butter", "amount": 2, "unit": "TBSP"},
+            {"item": "ghee or unsalted butter", "amount": 2, "unit": "TBSP"},
             {"item": "tomato puree", "amount": 1, "unit": "Cup"},
             {"item": "heavy cream", "amount": 1, "unit": "Cup"},
             {"item": "sugar", "amount": 1, "unit": "TBSP"},

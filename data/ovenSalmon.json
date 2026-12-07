@@ -14,7 +14,7 @@
             {"item": "Salt", "amount": 1, "unit": "TSP"},
             {"item": "Lemon Pepper", "amount": 1, "unit": "TBSP"},
             {"item": "Paprika", "amount": 1, "unit": "TBSP"},
-            {"item": "Butter", "amount": 4, "unit": "TSP"}
+            {"item": "unsalted butter", "amount": 4, "unit": "TSP"}
         ]
     },
      "directions": [

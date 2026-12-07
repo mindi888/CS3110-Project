@@ -8,7 +8,7 @@
     "servings": 8,
     "ingredients": {
         "Soup": [
-            {"item": "butter", "amount": 0.5, "unit": "TBSP"},
+            {"item": "unsalted butter", "amount": 0.5, "unit": "TBSP"},
             {"item": "celery ribs, diced", "amount": 2, "unit": ""},
             {"item": "large carrots, diced", "amount": 3, "unit": ""},
             {"item": "garlic, minced", "amount": 1, "unit": "Cloves"},
